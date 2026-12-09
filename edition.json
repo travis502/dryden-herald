@@ -1,0 +1,213 @@
+{
+  "edition": "2026-12-07-evening",
+  "automated": false,
+  "stories": [
+    {
+      "section": "Canada",
+      "tag": "Canada · Developing results",
+      "title": "Liberals gain ground in byelections.",
+      "deck": "Late reports describe gains in Ontario and Quebec; results were still developing.",
+      "body": "The Liberals gained ground in Ontario and Quebec in Monday’s federal byelections, with late results pointing to victories in Brantford–Brant South and Saint-Hyacinthe–Bagot–Acton. Other contests saw Liberal, Conservative and NDP holds. Results were still developing at this edition’s cutoff; these were not certified final results for all six races.",
+      "source": "The Canadian Press via CityNews",
+      "date": "December 7, 2026",
+      "url": "https://edmonton.citynews.ca/2026/12/07/liberals-flip-que-riding-conservatives-hold-onto-sask-seat/",
+      "sources": [
+        {
+          "name": "The Canadian Press via CityNews",
+          "url": "https://edmonton.citynews.ca/2026/12/07/liberals-flip-que-riding-conservatives-hold-onto-sask-seat/"
+        },
+        {
+          "name": "CTV News · Election-night coverage",
+          "url": "https://www.ctvnews.ca/canada/article/liberals-flip-longtime-conservative-ontario-riding-ctv-news-projects-live-updates-here/"
+        }
+      ],
+      "id": "canada-byelections"
+    },
+    {
+      "section": "Canada",
+      "tag": "Canada · Legislative watch",
+      "title": "A veterans bill enters the Senate process.",
+      "deck": "S-255 is listed at second reading. It is a proposal, not an enacted law.",
+      "body": "The Service Dogs for Veterans Act is at the second-reading stage in the Senate. Sponsored by Senator Leo Housakos, the bill was introduced and received first reading on December 2. It has not become law.",
+      "source": "Parliament of Canada · LEGISinfo",
+      "date": "Latest activity: December 2, 2026 · checked December 7",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/s-255",
+      "sources": [
+        {
+          "name": "Parliament of Canada · LEGISinfo",
+          "url": "https://www.parl.ca/legisinfo/en/bill/45-1/s-255"
+        }
+      ],
+      "id": "veterans-service-dogs-bill"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Courts",
+      "title": "Electoral boundaries face another challenge.",
+      "deck": "A new legal filing contests Alberta’s redrawn electoral map.",
+      "body": "Public Interest Alberta and 12 voters have launched a second challenge to Alberta’s redrawn electoral boundaries, alleging unfair representation. The justice minister’s office says the government will defend the map. The allegations remain contested; no ruling on them is established in the material available for this edition.",
+      "source": "The Canadian Press via CityNews",
+      "date": "December 7, 2026",
+      "url": "https://edmonton.citynews.ca/2026/12/07/second-legal-challenge-filed-against-albertas-redrawn-electoral-maps/",
+      "sources": [
+        {
+          "name": "The Canadian Press via CityNews",
+          "url": "https://edmonton.citynews.ca/2026/12/07/second-legal-challenge-filed-against-albertas-redrawn-electoral-maps/"
+        }
+      ],
+      "id": "alberta-electoral-boundaries"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Official announcement",
+      "title": "Optional ID cards expand to younger children.",
+      "deck": "The province says families can apply for free cards through registry agents.",
+      "body": "Parents and guardians of children under 14 can now apply for a free, optional Alberta ID card that includes a personal health number and, where eligible, a citizenship marker. A photograph and signature are optional for this age group. Paper and mobile health cards remain available. Families can check eligibility and required documents before visiting a registry agent.",
+      "source": "Government of Alberta",
+      "date": "December 7, 2026",
+      "url": "https://www.alberta.ca/release.cfm?xID=982532A35FA5F-DD75-F29F-E28A2066F675A5AA",
+      "sources": [
+        {
+          "name": "Government of Alberta",
+          "url": "https://www.alberta.ca/release.cfm?xID=982532A35FA5F-DD75-F29F-E28A2066F675A5AA"
+        }
+      ],
+      "id": "alberta-child-id-cards"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Parks · Looking ahead",
+      "title": "Moraine Lake visitor limits planned for 2029.",
+      "deck": "A future cap is part of a longer-term visitor-management plan.",
+      "body": "Parks Canada plans to cap visits to Moraine Lake at 6,000 people per day beginning in 2029, with arrivals limited to 500 per hour. A visitor cap is also planned for Lake Louise, but its level has not yet been determined.",
+      "source": "CTV News Calgary",
+      "date": "December 7, 2026",
+      "url": "https://www.ctvnews.ca/calgary/article/moraine-lake-to-see-cap-on-visitors-come-2029-lake-louise-soon-to-follow/",
+      "sources": [
+        {
+          "name": "CTV News Calgary",
+          "url": "https://www.ctvnews.ca/calgary/article/moraine-lake-to-see-cap-on-visitors-come-2029-lake-louise-soon-to-follow/"
+        }
+      ],
+      "id": "moraine-lake-visitor-cap"
+    },
+    {
+      "section": "Edmonton",
+      "tag": "Edmonton · Winter supports",
+      "title": "More places to warm up this winter.",
+      "deck": "Edmonton is putting more than $1 million toward extended day-space access.",
+      "body": "Four Edmonton organizations will be able to extend day-space hours through winter with more than $1 million in city funding. The support covers December through March, including evening and weekend access, at AAWEAR in Strathcona, Boyle Street’s Wawahtewa hub, iHuman and the Mustard Seed in Canora. Hours and eligibility vary by provider.",
+      "source": "CityNews Edmonton",
+      "date": "December 7, 2026",
+      "url": "https://edmonton.citynews.ca/2026/12/07/edmonton-investing-in-homeless-supports-ahead-of-winter-months/",
+      "sources": [
+        {
+          "name": "CityNews Edmonton",
+          "url": "https://edmonton.citynews.ca/2026/12/07/edmonton-investing-in-homeless-supports-ahead-of-winter-months/"
+        }
+      ],
+      "id": "edmonton-winter-day-spaces"
+    },
+    {
+      "section": "Edmonton",
+      "tag": "Edmonton · Council this week",
+      "title": "Budget decisions draw closer.",
+      "deck": "Council’s calendar includes a public hearing and further budget deliberations.",
+      "body": "Edmonton councillors are scheduled to return to budget deliberations on December 10–11, working through questions and proposed amendments. A public hearing is scheduled for December 8 and a council meeting for December 9. The final budget and tax rate were still to be decided at this edition’s cutoff.",
+      "source": "Taproot Edmonton",
+      "date": "December 7, 2026",
+      "url": "https://edmonton.taproot.news/news/2026/12/07/on-the-agenda-economic-update-windsor-park-transit-garage",
+      "sources": [
+        {
+          "name": "Taproot Edmonton",
+          "url": "https://edmonton.taproot.news/news/2026/12/07/on-the-agenda-economic-update-windsor-park-transit-garage"
+        }
+      ],
+      "id": "edmonton-budget-deliberations"
+    },
+    {
+      "section": "Edmonton",
+      "tag": "Edmonton · City landmarks",
+      "title": "A familiar Christmas display retires.",
+      "deck": "The tree lights on the former Telus building have reached the end of their run.",
+      "body": "The Christmas-tree lights at ATB Place are being retired after 38 years. Building management cites ageing technology, extensive repair needs and maintenance difficulties. There is no immediate replacement plan for the display on the former Telus building, although future possibilities remain open.",
+      "source": "CTV News Edmonton",
+      "date": "December 7, 2026",
+      "url": "https://www.ctvnews.ca/edmonton/article/christmas-tree-lights-on-old-telus-building-to-be-retired-after-nearly-40-years/",
+      "sources": [
+        {
+          "name": "CTV News Edmonton",
+          "url": "https://www.ctvnews.ca/edmonton/article/christmas-tree-lights-on-old-telus-building-to-be-retired-after-nearly-40-years/"
+        }
+      ],
+      "id": "atb-christmas-display"
+    },
+    {
+      "section": "Community",
+      "tag": "Community · Windsor Park · Proposal",
+      "title": "Six-storey proposal heads to council.",
+      "deck": "A rezoning application near the university is on this week’s agenda.",
+      "body": "Westrich Pacific is seeking permission for a six-storey building with ground-floor commercial space in Windsor Park, across from the University of Alberta. The rezoning would cover four detached-house properties. Residents have raised concerns about the building’s size. The proposal has not been approved.",
+      "source": "Taproot Edmonton",
+      "date": "December 7, 2026",
+      "url": "https://edmonton.taproot.news/news/2026/12/07/on-the-agenda-economic-update-windsor-park-transit-garage",
+      "sources": [
+        {
+          "name": "Taproot Edmonton",
+          "url": "https://edmonton.taproot.news/news/2026/12/07/on-the-agenda-economic-update-windsor-park-transit-garage"
+        }
+      ],
+      "id": "windsor-park-rezoning"
+    },
+    {
+      "section": "Community",
+      "tag": "Community · Windermere · Funding request",
+      "title": "A library request closer to home.",
+      "deck": "An eplGO branch in Windermere is among the library’s budget requests.",
+      "body": "Edmonton Public Library is seeking $1.4 million annually for an eplGO branch in Windermere. The request is part of council’s budget deliberations. Funding approval and an opening date were not established at this edition’s cutoff.",
+      "source": "Taproot Edmonton",
+      "date": "December 7, 2026",
+      "url": "https://edmonton.taproot.news/news/2026/12/07/on-the-agenda-economic-update-windsor-park-transit-garage",
+      "sources": [
+        {
+          "name": "Taproot Edmonton",
+          "url": "https://edmonton.taproot.news/news/2026/12/07/on-the-agenda-economic-update-windsor-park-transit-garage"
+        }
+      ],
+      "id": "windermere-library-request"
+    }
+  ],
+  "date_line": "MONDAY, DECEMBER 7, 2026",
+  "issue": "No. 001",
+  "footer_date": "DECEMBER 7, 2026",
+  "illustration_caption": "Editorial illustration · December 7 evening edition",
+  "layout": {
+    "Front page": [
+      "edmonton-winter-day-spaces",
+      "canada-byelections",
+      "alberta-electoral-boundaries"
+    ],
+    "World": [],
+    "US": [],
+    "Canada": [
+      "canada-byelections",
+      "veterans-service-dogs-bill"
+    ],
+    "Alberta": [
+      "alberta-electoral-boundaries",
+      "alberta-child-id-cards",
+      "moraine-lake-visitor-cap"
+    ],
+    "Edmonton": [
+      "edmonton-budget-deliberations",
+      "edmonton-winter-day-spaces",
+      "atb-christmas-display"
+    ],
+    "Community": [
+      "windsor-park-rezoning",
+      "windermere-library-request"
+    ],
+    "Sports": [],
+    "Business": []
+  }
+}

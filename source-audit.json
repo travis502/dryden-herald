@@ -1,0 +1,160 @@
+{
+  "checked": "2026-12-07",
+  "scope": "Single-session access test, not an unattended reliability test",
+  "sources": [
+    {
+      "section": "Canada",
+      "name": "CBC News",
+      "url": "https://www.cbc.ca/news",
+      "status": "Unavailable",
+      "notes": "Research reader failed. Browser access to CBC was explicitly blocked by browser safety policy. No paywall conclusion."
+    },
+    {
+      "section": "Alberta / Edmonton",
+      "name": "CBC Edmonton",
+      "url": "https://www.cbc.ca/news/canada/edmonton",
+      "status": "Unavailable",
+      "notes": "Reader failed; browser safety policy blocked this URL. Excluded from this edition."
+    },
+    {
+      "section": "Alberta",
+      "name": "CBC Calgary",
+      "url": "https://www.cbc.ca/news/canada/calgary",
+      "status": "Unavailable",
+      "notes": "Reader failed. No further CBC browser attempts after the domain policy block."
+    },
+    {
+      "section": "Canada",
+      "name": "CTV News",
+      "url": "https://www.ctvnews.ca/",
+      "status": "Browser fallback",
+      "notes": "Reader failed. National election-night article introduction and main summary loaded without sign-in; embedded live updates were not fully exposed."
+    },
+    {
+      "section": "Alberta / Edmonton",
+      "name": "CTV Edmonton",
+      "url": "https://www.ctvnews.ca/edmonton/",
+      "status": "Full article in browser",
+      "notes": "Read the December 7 ATB Place lights article without sign-in. Reader extraction failed. Used in this issue."
+    },
+    {
+      "section": "Alberta",
+      "name": "CTV Calgary",
+      "url": "https://www.ctvnews.ca/calgary/",
+      "status": "Full article in browser",
+      "notes": "Read the December 7 Moraine Lake article without sign-in. Reader extraction failed. Used in this issue."
+    },
+    {
+      "section": "Canada",
+      "name": "Global Canada",
+      "url": "https://globalnews.ca/canada/",
+      "status": "Readable sample",
+      "notes": "Index and a linked Toronto Zoo text article returned article content. No subscription prompt encountered in the extracted text."
+    },
+    {
+      "section": "Alberta / Edmonton",
+      "name": "Global Edmonton",
+      "url": "https://globalnews.ca/edmonton/",
+      "status": "Index / video description",
+      "notes": "Index readable. The winter day-space item tested was a video description, not a full text article or watched video."
+    },
+    {
+      "section": "Alberta",
+      "name": "Global Calgary",
+      "url": "https://globalnews.ca/calgary/",
+      "status": "Intermittent",
+      "notes": "Index and a linked council tax article initially returned content; repeat article request failed. Requires retry or fallback."
+    },
+    {
+      "section": "Canada",
+      "name": "Government of Canada news",
+      "url": "https://www.canada.ca/en/news.html",
+      "status": "Partial / dynamic listing",
+      "notes": "Public page and news links readable, but the filtered listing produced older results and a later read only exposed its table shell. Dates need checking before use."
+    },
+    {
+      "section": "Canada",
+      "name": "Parliament · LEGISinfo",
+      "url": "https://www.parl.ca/legisinfo/en/overview",
+      "status": "Record readable",
+      "notes": "Read S-255 bill status and recorded activity. Useful for Following milestones; a bill stage is not evidence a bill has become law."
+    },
+    {
+      "section": "Canada / Alberta / Edmonton",
+      "name": "CityNews Edmonton",
+      "url": "https://edmonton.citynews.ca/",
+      "status": "Full articles; intermittent",
+      "notes": "Read the byelection, boundaries challenge and winter-support articles. Two repeat direct requests failed. Usable in this run, not proven reliable unattended."
+    },
+    {
+      "section": "Edmonton / Community",
+      "name": "Taproot Edmonton",
+      "url": "https://edmonton.taproot.news/",
+      "status": "Full articles readable",
+      "notes": "Read the December 7 council agenda and December 4 zoning-hearing story. December 7 article also passed a repeat read."
+    },
+    {
+      "section": "Alberta",
+      "name": "Government of Alberta news",
+      "url": "https://www.alberta.ca/news",
+      "status": "Full release readable",
+      "notes": "Read the December 7 children’s ID-card announcement, including detail and related links. This is a government statement, not independent reporting."
+    },
+    {
+      "section": "Alberta",
+      "name": "Alberta Legislature · Bills",
+      "url": "https://www.assembly.ab.ca/assembly-business/bills",
+      "status": "Hub readable",
+      "notes": "Bills and status navigation accessible. This test does not establish that every attached bill document can be extracted."
+    },
+    {
+      "section": "Alberta",
+      "name": "Alberta Legislature · Assembly records",
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-records",
+      "status": "Hub readable",
+      "notes": "Records and proceedings navigation accessible. Individual transcripts and attachments need separate verification when selected."
+    },
+    {
+      "section": "Edmonton",
+      "name": "City · News and media",
+      "url": "https://www.edmonton.ca/city_government/news-media",
+      "status": "Browser hub only",
+      "notes": "Reader failed; browser loaded the hub. Embedded release feed was not fully extracted. Not counted as a full release read."
+    },
+    {
+      "section": "Edmonton",
+      "name": "City · Council meetings",
+      "url": "https://www.edmonton.ca/city_government/council-committee-meetings",
+      "status": "Partial",
+      "notes": "Main City reader failed. Linked agenda documents require individual checks. This edition attributes its agenda preview to Taproot."
+    },
+    {
+      "section": "Community",
+      "name": "City · Public notices",
+      "url": "https://www.edmonton.ca/public-notices",
+      "status": "Browser listing",
+      "notes": "Reader failed. Browser expanded the notices and exposed dated development-permit PDF links. PDF contents were not validated in this test."
+    },
+    {
+      "section": "Edmonton / Community",
+      "name": "City of Edmonton",
+      "url": "https://www.edmonton.ca/",
+      "status": "Reader unavailable",
+      "notes": "General portal is not a complete news feed. Use specific announcements, notices and project pages; no paywall established."
+    },
+    {
+      "section": "Community",
+      "name": "Engaged Edmonton",
+      "url": "https://engaged.edmonton.ca/",
+      "status": "Listings readable; project intermittent",
+      "notes": "Project directory readable. A Belgravia project page initially returned content but repeat reads failed. Verify the actual update before summarizing it."
+    },
+    {
+      "section": "Community",
+      "name": "Edmonton Federation of Community Leagues",
+      "url": "https://efcl.org/",
+      "status": "Full article readable",
+      "notes": "Read the September 19 board-president announcement. It proves article access, but is too old to treat as today’s news. Directory map is embedded."
+    }
+  ]
+}

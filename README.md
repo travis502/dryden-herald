@@ -67,4 +67,3 @@ Following remains saved only in the current browser and origin. The ChatGPT Site
 Run a local HTTP server from this folder to preview; do not open `index.html` as a `file://` URL because browsers restrict JSON fetches there. Example: `python -m http.server 8765`, then open http://localhost:8765/.
 
 The original ChatGPT Sites version remains separate and must not be deleted or changed as part of publishing here. Publication rights for the Grok Bot team depend on their existing GitHub access; public visibility does not grant write access.
-
