@@ -1,211 +1,447 @@
 {
-  "edition": "2026-12-07-evening",
+  "edition": "2026-12-09-evening",
   "automated": false,
   "stories": [
     {
-      "section": "Canada",
-      "tag": "Canada · Developing results",
-      "title": "Liberals gain ground in byelections.",
-      "deck": "Late reports describe gains in Ontario and Quebec; results were still developing.",
-      "body": "The Liberals gained ground in Ontario and Quebec in Monday’s federal byelections, with late results pointing to victories in Brantford–Brant South and Saint-Hyacinthe–Bagot–Acton. Other contests saw Liberal, Conservative and NDP holds. Results were still developing at this edition’s cutoff; these were not certified final results for all six races.",
-      "source": "The Canadian Press via CityNews",
-      "date": "December 7, 2026",
-      "url": "https://edmonton.citynews.ca/2026/12/07/liberals-flip-que-riding-conservatives-hold-onto-sask-seat/",
+      "section": "Edmonton",
+      "tag": "Edmonton · Front page · Provincial announcement",
+      "title": "Province accepts plan to redevelop the old Royal Alberta Museum instead of demolishing it",
+      "deck": "The Alberta government says a $10 million grant will support preservation, and the developer's partnership anticipates investing $50 million.",
+      "body": "The Alberta government says it has accepted a proposal to redevelop the former Royal Alberta Museum building in Glenora instead of demolishing it. The province announced the decision on Dec 9, 2026.\n\nThe proposal comes from ALTA, a partnership of Beljan Development, Reimagine Architects, PCL and the Métis Settlements Development Corporation. The province says it has entered into a lease agreement with Beljan Development and that final details of the lease and the redevelopment plans will be worked out. The government's news release does not give the lease's length. Infrastructure Minister Martin Long's remarks, as reported by CBC, refer to a 99-year lease.\n\nOn money, the province says that instead of an estimated $40 million to demolish the building, it \"will allocate $10 million of those savings to a grant to support preservation.\" Long told Postmedia the grant is paid over four years, with $7 million in the first year and $1 million a year for the next three, according to the Edmonton Journal. CBC reports Long said the province's capital contribution is capped at $10 million and that the province gets \"a fixed portion of the rental revenue.\" The release says Beljan and its partners \"anticipate investing $50 million.\"\n\nCBC and CTV report that under the lease Beljan will be responsible for ongoing operating and maintenance costs. The release does not say this. CTV reports the province had been spending $700,000 a year to maintain the empty building.\n\nThe province says the plans include a \"vibrant, year-round destination featuring space for a public market, restaurants, cafés, performing arts venues, fitness and recreational facilities, and health and wellness services,\" along with educational and coworking spaces. No tenants have been named. The release says the project \"will preserve the building's historic character.\"\n\nNo opening date has been set. Officials told CBC the developer is expected to take possession in the spring and that redevelopment work is expected to get underway soon.\n\nThe building was purpose-built as a museum in 1965. The museum closed to the public in December 2015 and a new Royal Alberta Museum opened downtown in 2018. The old building has been vacant since. The province announced in August 2024 that it would demolish the building, according to CBC and Global News, and in July 2025 it asked for expressions of interest. The release says it received six submissions, evaluated three that qualified using publicly available criteria, and selected the highest-ranking.\n\nThe building is on the City of Edmonton's Inventory of Historic Resources, which the City describes as \"a list of heritage resources that merit conservation, but are not legally protected.\" Government House, next door, has been a designated Provincial Historic Resource since June 7, 1985. That designation covers Government House, not the museum building. The release does not say whether the lease or grant will require heritage protections.\n\nPremier Danielle Smith said in the release: \"Albertans told us they wanted to see this landmark preserved, and we listened.\" Long said at the news conference, as reported by CBC: \"For taxpayers, this provides better value than spending an estimated $40 million to demolish the building, while also giving the building a long and viable future.\" That is the minister's view of the value. The release does not say how the $40 million estimate was calculated.\n\nIvan Beljan of Beljan Development said in the release: \"We're excited to build on its legacy and create something that feels both familiar and new, revitalizing this historic community.\" Sarah Hoffman, the NDP MLA for Edmonton-Glenora, said outside the building, according to the Edmonton Journal: \"This is really good news.\"",
+      "source": "Government of Alberta · news release",
+      "date": "December 9, 2026 · checked December 9",
+      "url": "https://www.alberta.ca/announcements.cfm?xID=982638F88D8F7-A642-5302-04BB9753A6C0DB7B",
       "sources": [
         {
-          "name": "The Canadian Press via CityNews",
+          "name": "Government of Alberta, news release, \"A new chapter for the former Royal Alberta Museum,\" Dec 9, 2026 (a government statement, not independent reporting)",
+          "url": "https://www.alberta.ca/announcements.cfm?xID=982638F88D8F7-A642-5302-04BB9753A6C0DB7B"
+        },
+        {
+          "name": "City of Edmonton open data, Register and Inventory of Historic Resources",
+          "url": "https://data.edmonton.ca/resource/jgsn-dhai.csv"
+        },
+        {
+          "name": "City of Edmonton, Historic Resources: Register and Inventory",
+          "url": "https://www.edmonton.ca/city_government/edmonton_archives/historic-resources-inventory-register"
+        },
+        {
+          "name": "Alberta Register of Historic Places, Government House entry",
+          "url": "https://hermis.alberta.ca/ARHP/Details.aspx?DeptID=1&ObjectID=4665-0394"
+        },
+        {
+          "name": "Government of Alberta, archived page \"Glenora building - former Royal Alberta Museum\" (closing date), via Internet Archive",
+          "url": "https://web.archive.org/web/20181112233121/https:/www.alberta.ca/glenora-building.aspx"
+        },
+        {
+          "name": "CBC News, Wallis Snowdon, \"New chapter for old RAM: Province approves $50M private redevelopment plan,\" Dec 9, 2026",
+          "url": "https://www.cbc.ca/news/canada/edmonton/ram-old-building-redevelopment-edmonton-9.7454025"
+        },
+        {
+          "name": "CTV News Edmonton, Karyn Mulcahy, \"Old RAM to be transformed into space for markets, coworking, fitness, and restaurants,\" Dec 9, 2026",
+          "url": "https://www.ctvnews.ca/edmonton/article/old-ram-to-be-transformed-into-space-for-markets-coworking-fitness-and-restaurants/"
+        },
+        {
+          "name": "Global News, \"Former Royal Alberta Museum saved from demolition by private developers,\" Dec 9, 2026",
+          "url": "https://globalnews.ca/news/12185864/former-royal-alberta-museum-redevelopment/"
+        },
+        {
+          "name": "CityNews Edmonton, \"Old Royal Alberta Museum to be redeveloped, not demolished: Province,\" Dec 9, 2026",
+          "url": "https://edmonton.citynews.ca/2026/12/09/old-royal-alberta-museum-to-be-redeveloped-not-demolished-province/"
+        },
+        {
+          "name": "Edmonton Journal / Edmonton Sun (Postmedia), Matthew Black, \"Province, proponent reach deal to revamp Royal Alberta Museum site,\" Dec 9, 2026",
+          "url": "https://edmontonsun.com/edmonton-news/alberta-politics/province-proponent-reach-deal-to-revamp-royal-alberta-museum-site"
+        }
+      ],
+      "id": "002-01-old-ram-redevelopment"
+    },
+    {
+      "section": "Edmonton",
+      "tag": "Edmonton · City Council · Bylaw",
+      "title": "Edmonton council passes new fireworks rules; buyers will need a City permit",
+      "deck": "After a 90-day implementation period ending March 9, 2027, only Retail Sales (Major) businesses will be allowed to sell fireworks. Possession and vehicle rules took effect Dec 9, 2026.",
+      "body": "Edmonton City Council passed changes to its fireworks rules on Wednesday, Dec 9, 2026. Bylaw 21613 amends four bylaws: Public Spaces, Business Licence, Community Standards and Traffic.\n\nUnder the changes, following a 90-day implementation period, only businesses licensed in the Retail Sales (Major) category will be permitted to sell fireworks to consumers. Retail Sales (Minor) businesses may not, and the City says convenience-store sales will no longer be permitted.\n\nSellers must check that the buyer has a valid fireworks permit from Edmonton Fire Rescue Services and that the products match the permit. They must also take the buyer's ID, record each sale within 24 hours and keep the record for two years. They may not sell to anyone under 18, and an employee under 18 may not conduct or approve a sale. The City says the change \"closes a regulatory gap by eliminating the ability of adults to buy fireworks without a permit.\"\n\nThe City says rules on public possession, private property and vehicle transport take effect immediately. It says retailers have a 90-day period, ending March 9, 2027, to update their processes before enforcement of the permit-verification requirements begins. Fireworks must not be within reach of a vehicle's occupants, and discharging fireworks from a vehicle on a highway is prohibited. The City says a permit is not needed to transport properly stored fireworks. On private property, discharging fireworks without a permit is prohibited, and owners or occupiers can also be liable for discharges by people living at or visiting the property. The City says the changes do not affect approved displays by certified professionals with valid permits.\n\nFines under the bylaw:\n\n$2,000: selling at a convenience store; selling to a buyer without a valid permit; supplying fireworks not specified on the permit; selling to a person under 18; letting an employee under 18 make a sale; selling to a consumer at a Retail Sales (Minor) business; discharging fireworks in a designated high fire hazard location.\n\n$1,000: failing to record a transaction; failing to keep the record for two years; discharging fireworks from a vehicle on a highway.\n\nThe council report says general fines go up to $10,000, and the City release says fines range \"from $1,000 to $10,000 in serious cases.\" The City's fireworks page says fine amounts double for repeat offences. Criminal charges are also possible, according to the City.\n\nThe City says the updates follow \"a significant increase in fireworks-related complaints, emergency calls and property fires in recent years, as well as feedback from residents and community organizations.\" The council report says City Administration considered a sales ban but proposed permit-checked sales instead, because \"a small number of specialized fireworks retailers would have faced business impacts, including potential closure.\" The City says it cut the permit approval timeline from 10 days to five. Its fireworks page lists a consumer firework permit at $100.\n\nAlso at council: a tax subclass for derelict non-residential properties\n\nCouncil also passed Charter Bylaw 21497, according to the City, which says a non-residential derelict tax subclass was established in December 2026. The City received no petitions. The bylaw creates a derelict tax subclass for non-residential property. The bylaw covers non-residential properties, or portions of properties, with a building that shows \"serious signs of neglect,\" is dilapidated, falling into significant disrepair or uninhabitable, and has been unoccupied for the full year before the tax year.\n\nThe City says the subclass comes into effect for the 2028 assessment season. No higher tax rate has been set. The bylaw creates the subclass and sets no rate. A City Administration report from March 2026 recommended keeping the normal non-residential rate at first, with a higher rate \"by 2030 or perhaps sooner.\" Any rate would be set in the annual tax rate bylaw. City estimates, which the City called preliminary, put the number of candidate properties at about 20, with a combined 2026 assessment of about $29 million.\n\nA separate bylaw, 21583, expanded the residential derelict subclass to the whole city. Council passed it on Sept 8, 2026. It takes effect Dec 31, 2026, for the 2027 tax year.",
+      "source": "City of Edmonton · news release and Bylaw 21613",
+      "date": "December 9, 2026 · checked December 9",
+      "url": "https://pub-edmonton.escribemeetings.com/filestream.ashx?DocumentId=319690",
+      "sources": [
+        {
+          "name": "City of Edmonton, news release, \"City bylaw amendments strengthen fireworks safety measures across Edmonton,\" Dec 9, 2026 (a City statement; read in a reprint by Public Technologies because the City's own link returned an error)",
+          "url": "https://www.pubt.io/view/6DBFE16ECF66B132DFA16340FDD8D24CE19250D7"
+        },
+        {
+          "name": "City of Edmonton, Bylaw 21613 (Attachment 1 to report CS03670), Dec 9, 2026 council agenda version",
+          "url": "https://pub-edmonton.escribemeetings.com/filestream.ashx?DocumentId=319690"
+        },
+        {
+          "name": "City of Edmonton, council report CS03670, Bylaw 21613, Nov 30, 2026",
+          "url": "https://pub-edmonton.escribemeetings.com/filestream.ashx?DocumentId=319689"
+        },
+        {
+          "name": "City of Edmonton, Firework Permits and Safety",
+          "url": "https://www.edmonton.ca/Fireworks"
+        },
+        {
+          "name": "City of Edmonton, Charter Bylaw 21497, Dec 9, 2026 council agenda version",
+          "url": "https://pub-edmonton.escribemeetings.com/filestream.ashx?DocumentId=319628"
+        },
+        {
+          "name": "City of Edmonton, council report FS03505rev, Charter Bylaw 21497, Dec 9, 2026",
+          "url": "https://pub-edmonton.escribemeetings.com/filestream.ashx?DocumentId=319627"
+        },
+        {
+          "name": "City of Edmonton, Addendum Attachment 2, Petitions Update",
+          "url": "https://pub-edmonton.escribemeetings.com/filestream.ashx?DocumentId=319629"
+        },
+        {
+          "name": "City of Edmonton, report FCS02921, Derelict Non-residential Tax Subclass, Executive Committee, Mar 26, 2026",
+          "url": "https://pub-edmonton.escribemeetings.com/filestream.ashx?DocumentId=292284"
+        },
+        {
+          "name": "City of Edmonton, Bylaw 21583, Residential Assessment and Supplementary Assessment Subclass Bylaw, Amendment No. 2 (passed Sept 8, 2026)",
+          "url": "https://pub-edmonton.escribemeetings.com/filestream.ashx?DocumentId=313861"
+        },
+        {
+          "name": "City of Edmonton, Derelict Residential Tax Subclasses",
+          "url": "https://www.edmonton.ca/residential_neighbourhoods/property_tax_assessment/derelict-residential-tax-subclass"
+        },
+        {
+          "name": "CityNews Edmonton, \"Edmonton passes bylaw changes regarding sale of fireworks,\" Dec 9, 2026",
+          "url": "https://edmonton.citynews.ca/2026/12/09/edmonton-passes-bylaw-changes-regarding-sale-of-fireworks/"
+        },
+        {
+          "name": "CTV News Edmonton, Hannah Kavanagh, \"New fireworks bylaws take effect immediately in Edmonton,\" Dec 9, 2026",
+          "url": "https://www.ctvnews.ca/edmonton/article/starting-now-edmonton-is-cracking-down-on-buying-selling-and-setting-off-fireworks/"
+        }
+      ],
+      "id": "002-02-fireworks-bylaw"
+    },
+    {
+      "section": "Canada",
+      "tag": "Canada · Byelections · Update and correction",
+      "title": "Liberals flip two seats in byelections; NDP takes Laurier–Sainte-Marie",
+      "deck": "Elections Canada's preliminary results show Liberal gains in Ontario and Quebec and an NDP gain in Montreal.",
+      "body": "Correction: Edition No. 001 (Dec 7, 2026) ran this story as \"Liberals gain ground in byelections.\" That headline summarized a mixed night by its good half. The Liberals gained two seats and lost one, Laurier–Sainte-Marie, to the NDP. The story left out that NDP gain. Its sentence 'Other contests saw Liberal, Conservative and NDP holds' named three real holds but left out the NDP gain in Laurier–Sainte-Marie. Edition No. 001 also used an unsourced 'Late reports' in its deck and the relative date 'Monday's'.\n\nThe Liberals flipped two seats and lost one in the six federal byelections held Dec 7, 2026, according to Elections Canada's preliminary results. The Liberals held Scarborough North, the Conservatives held Yorkton–Melville and the NDP retained Rosemont–La Petite-Patrie. Among the six seats, that is a net gain of one for the Liberals.\n\nBrantford–Brant South (Ontario): Liberal Joy O'Donnell won with 17,592 votes (44.5%), ahead of Conservative Kevin Davis with 13,650 (34.5%). The seat had been held by the Conservatives.\n\nSaint-Hyacinthe–Bagot–Acton (Quebec): Liberal Chantal Soucy won with 15,832 votes (47.3%), ahead of the Bloc Québécois's Caroline Emond with 11,667 (34.9%). The seat was formerly held by the Bloc Québécois.\n\nLaurier–Sainte-Marie (Montreal): the NDP's Nimâ Machouf won with 11,801 votes (42.6%), ahead of Liberal Guy Cormier with 10,001 (36.1%). The margin is 1,800 votes. The seat had been held by Liberal Steven Guilbeault.\n\nRosemont–La Petite-Patrie (Montreal): the NDP's Pierre Céré won with 15,554 votes (44.3%), ahead of Liberal Jean-Sébastien Vallée with 9,398 (26.8%).\n\nScarborough North (Ontario): Liberal James Li won with 11,299 votes (73.0%), ahead of Conservative Dameon Halstead with 2,596 (16.8%).\n\nYorkton–Melville (Saskatchewan): Conservative Nelson Pohl won with 14,580 votes (62.6%), ahead of Liberal Aaron Kienle with 6,594 (28.3%).\n\nWhat \"preliminary\" means: Elections Canada describes preliminary results as \"unofficial results from election night.\" Validated results are official results validated by each returning officer. Elections Canada's results page says \"The validated results will be posted as they become available.\" Elections Canada's results site was unavailable Wednesday, and it could not be confirmed whether validated results have been posted. Results are preliminary and unofficial until validated by Elections Canada.",
+      "source": "Elections Canada preliminary results, as reported by Pushbuild and The Political Record",
+      "date": "December 9, 2026 · results as of December 8, 8:48 AM MT · checked December 9",
+      "url": "https://pushbuild.com/apis/elections/ca/by-elections-2026-12-07/",
+      "sources": [
+        {
+          "name": "The Canadian Press via CityNews, \"Liberals takes seats from BQ and Conservatives in series of byelections Monday night,\" Dec 7, 2026",
           "url": "https://edmonton.citynews.ca/2026/12/07/liberals-flip-que-riding-conservatives-hold-onto-sask-seat/"
         },
         {
-          "name": "CTV News · Election-night coverage",
-          "url": "https://www.ctvnews.ca/canada/article/liberals-flip-longtime-conservative-ontario-riding-ctv-news-projects-live-updates-here/"
+          "name": "CBC News, John Paul Tasker, \"Liberals pull off upset with byelection wins in Conservative and Bloc ridings, but lose one to NDP,\" Dec 8, 2026",
+          "url": "https://www.cbc.ca/news/politics/liberals-pull-off-upset-with-byelection-wins-in-conservative-and-bloc-ridings-but-lose-one-to-ndp-9.7452122"
+        },
+        {
+          "name": "The Canadian Press via Global News, David Baxter, \"Liberals takes seats from Conservatives, Bloc in hotly watched byelections,\" Dec 8, 2026",
+          "url": "https://globalnews.ca/news/12183250/byelections-2026-results/"
+        },
+        {
+          "name": "Pushbuild, by-election results (republished from Elections Canada), read as of Dec 9, 2026, 12:26 PM MT",
+          "url": "https://pushbuild.com/apis/elections/ca/by-elections-2026-12-07/"
+        },
+        {
+          "name": "The Political Record, by-election pages (republished from Elections Canada; per-riding pages for all six ridings)",
+          "url": "https://politicalrecord.ca/by-election/laurier-sainte-marie-2026-12-07/"
         }
       ],
       "id": "canada-byelections"
     },
     {
       "section": "Canada",
+      "tag": "Canada · Economy · Interest rates",
+      "title": "Bank of Canada raises its key interest rate to 2.75%",
+      "deck": "The Bank says inflation is \"too high and cost pressures are still elevated.\" It is the second increase in a row.",
+      "body": "The Bank of Canada raised its target for the overnight rate by 25 basis points (0.25 percentage points) to 2.75% on Wednesday, Dec 9, 2026. The Bank announced the decision at 8:45 AM MT. It also set the Bank Rate at 3% and the deposit rate at 2.70%.\n\nThe previous overnight rate target was 2.5%, set on Oct 28, 2026, by another 25-basis-point increase. \"This is our second consecutive increase,\" Governor Tiff Macklem said in his opening statement at the press conference.\n\nThe Bank gave this reason in its news release: \"The economy has proven resilient while inflation is too high and cost pressures are still elevated. In this context, Governing Council decided to increase the policy rate by a further 25 basis points. This removes the monetary policy stimulus that the economy previously needed and reduces the risk that cost pressures spread broadly and become persistent inflation.\"\n\nThese figures are the Bank's own assessment. It says consumer price inflation was 3.1% in October, or 2.2% excluding gasoline, and that Canada's economy grew 2.2% in the third quarter. The Bank puts the unemployment rate at \"around 6½%\" and says employment rose in November.\n\nLooking ahead, the Bank says: \"Economic growth is likely to slow in the fourth quarter as exports are dragged down by new US tariffs. The Bank still expects growth to pick up early next year.\" It also says \"Important uncertainties remain about trade, developments in the Middle East, and how businesses will respond to higher costs.\"\n\nMacklem said: \"Today's increase, combined with October's, brings the policy interest rate to the middle of our neutral zone that neither stimulates nor restricts economic activity.\" He also said: \"Many Canadians are already having trouble keeping up with the cost of living. They don't need the added burden of high inflation.\"\n\nThe Bank's next scheduled announcement of the overnight rate target is Jan 27, 2027. Its next Monetary Policy Report will be released at the same time.",
+      "source": "Bank of Canada · news release",
+      "date": "December 9, 2026 · checked December 9",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "sources": [
+        {
+          "name": "Bank of Canada, news release, \"Bank of Canada raises the policy rate by 25 basis points to 2¾%,\" Dec 9, 2026 (a Bank statement of its own decision)",
+          "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+        },
+        {
+          "name": "Bank of Canada, Governor Tiff Macklem, \"Monetary Policy Decision Press Conference Opening Statement,\" Dec 9, 2026",
+          "url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/"
+        },
+        {
+          "name": "Bank of Canada, Interest Rate Announcement, Dec 9, 2026 (09:45 ET)",
+          "url": "https://www.bankofcanada.ca/2026/12/interest-rate-announcement-december-9-2026/"
+        },
+        {
+          "name": "Bank of Canada, news release, \"Bank of Canada raises the policy rate by 25 basis points to 2½%,\" Oct 28, 2026 (previous rate)",
+          "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/"
+        }
+      ],
+      "id": "002-04-bank-of-canada-rate"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Politics · United Conservative Party",
+      "title": "UCP president Rob Smith resigns, citing divisions in the party",
+      "deck": "Premier Danielle Smith, who is not related to him, says she told him she wanted him to stay.",
+      "body": "Rob Smith resigned as president of the United Conservative Party (UCP) and from its board of directors in a letter sent Tuesday, Dec 8, 2026. The letter says: \"Effective immediately, I resign as President and from the UCP Board of Directors.\" Smith had been party president since 2023. He is not related to Premier Danielle Smith.\n\nIn the letter, which The Canadian Press published in full, Smith writes: \"There remain significant divisions within our party. Acknowledging those divisions is not an act of disloyalty. It is a necessary first step toward addressing them.\" He also writes: \"I cannot continue working to achieve that resolution given the hypocrisy, mendacity, false narratives, and gaslighting I see as our present condition.\" The letter as published gives no specifics for those words.\n\nSmith's letter points to a board meeting. He writes that he was committed to achieving three requirements \"until last Thursday's board meeting, which violated each of them beyond repair for me.\" CBC reports that the board met on Thursday, Dec 3, and passed resolutions including rule changes that make it harder for constituency associations to trigger a leadership review. CBC also reports that the Nov 28 board election at the party's annual general meeting in Calgary was won in all eight open seats by a slate called Team Unity.\n\nSmith's letter also addresses the Oct 19 referendum. He writes that he respects \"the democratic decision made by Albertans on Question 10,\" but that moving forward \"must not come at the expense of alienating the 520,233 Albertans who supported Option 2.\" CBC describes Option 2 as a vote to pursue a binding independence vote. The 520,233 figure is from Smith's letter, as published by The Canadian Press. He also writes: \"I leave with no desire to undermine our party.\"\n\nThe party confirmed the resignation. UCP spokesman Dave Prisco said in an email to CBC: \"We'd like to thank Mr. Smith for his service to the party and wish him all the best in his future endeavours.\" He added: \"Mr. Smith has expressed unhappiness with the direction our party members chose during the recent board elections. The UCP is committed to upholding the democratic mandate Albertans expressed on Oct. 19 to remain in Canada.\"\n\nThe Canadian Press says Smith resigned saying he didn't feel the premier and eight new board members elected last month are willing to work with the existing board. Premier Smith responded on Wednesday, Dec 9, according to The Canadian Press: \"He has a perspective, and I can just say that's not the case.\" She also said, according to the same report: \"I told him I wanted him to stay.\" Speaking about board races in general, she said: \"When people don't end up getting their preferred candidate, sometimes they have hurt feelings.\" The Canadian Press also quotes her saying: \"The members have control over the UCP.\"\n\nNDP Leader Naheed Nenshi said on Dec 9, according to The Canadian Press: \"When the president of your party says your party is full of liars, thieves and corruption, that's probably an issue.\" Those are Nenshi's words. The letter as published does not use them.\n\nNo successor has been named. CBC reports: \"It is not yet clear who will be chosen to become the next UCP president.\" The party's governance page lists the president's position as \"VACANT.\"",
+      "source": "The Canadian Press via Global News · CBC News",
+      "date": "December 9, 2026 · checked December 9",
+      "url": "https://globalnews.ca/news/12184541/united-conservative-party-president-rob-smith-resigns-cites-agm-board-election-results/",
+      "sources": [
+        {
+          "name": "Rob Smith's resignation letter, full text as published by The Canadian Press on Global News (a published copy, not from the UCP)",
+          "url": "https://globalnews.ca/news/12184541/united-conservative-party-president-rob-smith-resigns-cites-agm-board-election-results/"
+        },
+        {
+          "name": "United Conservative Party, governance page (board list; undated snapshot)",
+          "url": "https://unitedconservative.ca/governance/"
+        },
+        {
+          "name": "CBC News, Jason Markusoff, Dec 8, 2026",
+          "url": "https://www.cbc.ca/news/canada/calgary/rob-smith-ucp-president-resigns-9.7453247"
+        },
+        {
+          "name": "The Canadian Press via Global News, Dec 9, 2026 (premier's and Nenshi's remarks)",
+          "url": "https://globalnews.ca/news/12185865/danielle-smith-ucp-president-quits/"
+        }
+      ],
+      "id": "002-05-ucp-president-resigns"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Justice · Police oversight",
+      "title": "Alberta review says police-charging decisions are slow and often not transparent",
+      "deck": "Retired judge Peter Martin made six recommendations. The justice minister's office says it accepted the report but will keep the Crown's pre-charge assessment.",
+      "body": "A review by retired judge Peter Martin, K.C., concludes that how Alberta decides whether to charge police officers after serious-injury and death investigations is not timely and often not transparent. The report is dated May 21, 2026, and was posted on Alberta's Open Government website on Nov 16, 2026. CBC and The Canadian Press report it was posted without a formal announcement.\n\nMartin was asked by the Alberta ministers of Justice and of Public Safety and Emergency Services to review how the Alberta Serious Incident Response Team (ASIRT) and the Alberta Crown Prosecution Service (ACPS) handle these cases. ASIRT investigates incidents where a police officer's conduct may have caused serious injury or death. If ASIRT's executive director finds reasonable and probable grounds to believe an offence was committed, the file goes to ACPS, which decides whether to authorize charges. When ACPS declines, the public statement gives no reasons, the report says.\n\nMartin writes: \"ASIRT, as structured, is, in fact, independent. But the current protocol to decide whether use of force by a police officer should result in criminal charges is not at all timely and is often not transparent.\" He adds: \"Upon review, I conclude the current practice should not be allowed to continue. Decisions whether to charge need to be prompt and transparent.\" He writes that \"It was not uncommon to wait two years, and even longer, from the date of an incident for a decision as to whether the subject officer would be charged with a criminal offence.\"\n\nMartin says he is not judging individual decisions: \"I am not passing judgment on the validity or appropriateness of the prosecution decisions in these cases; that is not my mandate.\" He also writes: \"Almost all sources I spoke with praised the thoroughness and quality of ASIRT's investigations.\" The report cites criticism from the Alberta Criminal Trial Lawyers' Association's policing committee, which used the words \"perverse, negligent, and/or biased.\" Those are the association's words, not Martin's finding.\n\nThe report makes six recommendations. Recommendation 5 is an alternative to recommendations 2 and 3.\n\n1. Complete investigations with dispatch, with expert reports needed for the charging decision finished in no more than 45 days.\n\n2. Give ASIRT's executive director 60 days to decide whether there are reasonable and probable grounds, with a one-time 30-day extension.\n\n3. Give ACPS 60 days to decide whether to authorize charges.\n\n4. Have the Calgary and Edmonton ACPS offices each designate two senior prosecutors for ASIRT files.\n\n5. Alternatively, have ASIRT's executive director decide whether to charge, with the file going to ACPS only if charges are laid.\n\n6. Post a clear statement, on the ASIRT website, for every case resolved without charges, saying which charges were considered and why they were not supported or not in the public interest.\n\nMartin writes that he was advised that some of his recommendations had been implemented after his draft report, and that he understands recommendations 2 and 3 were among them.\n\nThere is no government news release. Officials with Justice Minister Mickey Amery's office told CBC on Dec 8 that \"Alberta's government is taking steps to help ensure that police oversight is timelier and more transparent.\" According to The Canadian Press, a statement from the minister's office on Dec 9 said it accepted the report and will form a working group on coordination between ASIRT and ACPS. It said the government will maintain \"the existing pre-charge assessment process\", with the Crown providing an independent assessment of the evidence. It said prosecutors will explain decisions when charges are not pursued when that is considered appropriate. CBC reports the ministry will work toward a \"flexible, best-efforts 60-day service target\" for Crown reviews. The Canadian Press reports that not all recommendations are being considered. The statements are not signed by the minister, and the sources include no direct quote from Amery.\n\nThe Police Review Commission (PRC), which has overseen ASIRT since Dec 1, 2025, said in an emailed statement reported by The Canadian Press: \"The PRC fully supports Justice Martin's call for increased accountability and urgency in investigations of alleged police misconduct.\" It says it has adopted some recommendations, including a 60-day period for charging decisions.\n\nTom Engel, chair of the Criminal Trial Lawyers' Association's policing committee, told CBC: \"It upsets the public, it upsets the people who are affected by the actions of the officers and it upsets the officers who have to wait years for a resolution.\"",
+      "source": "Open Government Alberta · Martin review (May 21, 2026)",
+      "date": "December 9, 2026 · checked December 9",
+      "url": "https://open.alberta.ca/publications/alberta-serious-incident-response-team-review",
+      "sources": [
+        {
+          "name": "Peter Martin, K.C., Alberta Serious Incident Response Team: A Review, May 21, 2026 (PDF, 42 pages)",
+          "url": "https://open.alberta.ca/dataset/cb97da29-c310-4fe6-b2fa-f7974d48dcf8/resource/d5c646d6-6cc6-49d1-b494-f5aba1269874/download/jus-alberta-serious-incident-response-team-review-2026-05-21.pdf"
+        },
+        {
+          "name": "Open Government Alberta, record for the review (publication dates, publisher)",
+          "url": "https://open.alberta.ca/publications/alberta-serious-incident-response-team-review"
+        },
+        {
+          "name": "Government of Alberta, news list, Dec 4 to Dec 9, 2026, read for a release (none found)",
+          "url": "https://www.alberta.ca/news"
+        },
+        {
+          "name": "CBC News, Wallis Snowdon, Dec 8, 2026 (updated Dec 9); source of the statements from Amery's office, ministry and Engel",
+          "url": "https://www.cbc.ca/news/canada/edmonton/alta-police-asirt-martin-review-9.7453179"
+        },
+        {
+          "name": "The Canadian Press, \"Independent review warns Alberta police oversight changes needed to keep public trust,\" Dec 9, 2026 (read at Winnipeg Free Press); source of the Dec 9 statement from Amery's office and the PRC statement",
+          "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/09/independent-review-warns-alberta-police-oversight-changes-needed-to-keep-public-trust"
+        }
+      ],
+      "id": "002-06-police-prosecutions-review"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Military · Single-source report",
+      "title": "Unreleased military inquiry into 2020 death at CFB Wainwright found safety failures, Global reports",
+      "deck": "The findings come from Global News's reading of a report that has never been made public. National Defence has not commented on the report, according to Global.",
+      "body": "National Defence confirms that Cpl. James Choi, 29, of the Royal Westminster Regiment, died on Oct 31, 2020, of a gunshot wound sustained while training at CFB Wainwright. In May 2021 the Canadian Forces charged a member with one count of negligence. In March 2023 the Department of National Defence (DND) said military prosecutors decided not to pursue the charge.\n\nGlobal News reports on a previously undisclosed military board of inquiry into the death, citing documents. Separately, Global says it obtained court-martial documents. DND's policy is that board of inquiry reports are not, as a general rule, released to the public. What follows about the inquiry's contents is Global's account.\n\nAccording to Global, the board completed its report on Aug 27, 2021. Global says the board named four contributing factors: an unsafe system for telling soldiers from targets, using glow sticks that looked the same colour through night-vision equipment; poor communication and a lack of awareness of other soldiers' movements; insufficient training; and the base's distance from specialist trauma care. Global reports the board made 12 recommendations. Global says Eyre, then Chief of the Defence Staff, approved the inquiry's findings on June 23, 2022, and supported 10 of the 12 recommendations.\n\nGlobal quotes the report as saying: \"The Board believes that despite the extensive safety protocols employed on Canadian Army field firing ranges, it is inevitable that accidents similar to the Cpl Choi incident will occur at some point in the future.\"\n\nGlobal reports that DND responded to one of its 15 questions and has not said whether the recommendations were put in place. It says Choi's family declined to comment. Global also reports that Choi's parents and grandmother filed a civil lawsuit in October 2022. Global says the allegations in that claim have not been proven in court.\n\nSeparately, DND says four members were killed and 39 injured in a fire at CFB Wainwright on Oct 17, 2026, during live-fire training by 3rd Battalion, Princess Patricia's Canadian Light Infantry. Global reports a board of inquiry into that fire has yet to convene. Defence Minister David McGuinty told Global: \"I wasn't in the office, of course, at the time, and I cannot draw a line that connects what took place then with what took place recently in Alberta.\"",
+      "source": "Global News (single source for the inquiry's contents) · National Defence",
+      "date": "December 9, 2026 · checked December 9",
+      "url": "https://globalnews.ca/news/12185496/james-choi-cfb-wainwright/",
+      "sources": [
+        {
+          "name": "Global News, Ashleigh Stewart, \"Unreleased military inquiry reveals safety failures years before Wainwright fire,\" Dec 9, 2026 (the only source for the inquiry's contents)",
+          "url": "https://globalnews.ca/news/12185496/james-choi-cfb-wainwright/"
+        },
+        {
+          "name": "National Defence, news release, Nov 1, 2020, identifying Cpl. James Choi",
+          "url": "https://www.canada.ca/en/department-national-defence/news/2020/11/canadian-armed-forces-identifies-soldier-killed-while-training-in-wainwright-alta.html"
+        },
+        {
+          "name": "National Defence, news release, Oct 31, 2020",
+          "url": "https://www.canada.ca/en/department-national-defence/news/2020/10/canadian-soldier-killed-while-training-in-wainwright-alta.html"
+        },
+        {
+          "name": "National Defence, news release, Oct 18, 2026, on the Oct 17 fire",
+          "url": "https://www.canada.ca/en/department-national-defence/news/2026/10/four-canadian-armed-forces-members-killed-during-training-in-cfb-wainwright.html"
+        },
+        {
+          "name": "National Defence, Reports and Publications, policy on boards of inquiry",
+          "url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications.html"
+        },
+        {
+          "name": "The Canadian Press via CBC, May 13, 2021 (charge)",
+          "url": "https://www.cbc.ca/news/canada/edmonton/soldier-charged-alberta-base-live-fire-death-training-exercise-1.6025010"
+        },
+        {
+          "name": "The Canadian Press via CBC, Mar 7, 2023 (charge not pursued)",
+          "url": "https://www.cbc.ca/news/canada/edmonton/military-shooting-death-alberta-1.6770888"
+        }
+      ],
+      "id": "002-07-wainwright-inquiry"
+    },
+    {
+      "section": "Community",
+      "tag": "Community · Southwest Edmonton",
+      "title": "Terwillegar's Holiday Spectacular is Saturday, Dec 12; Duchess Bake Shop to open a Keswick location",
+      "deck": "The community league's event runs from 1 to 4 PM MT. The bakery has announced no opening date.",
+      "body": "Terwillegar Holiday Spectacular\n\nThe Terwillegar Community League is holding its annual TCL Holiday Spectacular on Saturday, Dec 12, 2026, from 1 to 4 PM MT at Terwillegar Community Church, 1751 Town Centre Blvd NW.\n\nThe league says there will be \"free photos with Santa, crafts for kids, cookie decorating and much more.\" Its home page calls the event \"Fun for the whole family!\" The league's pages do not give an admission price or say whether the crafts and cookie decorating are free.\n\nThe league serves South Terwillegar, Terwillegar Towne, Magrath and Mactaggart. Its event post is dated Aug 31, 2026. The event is still listed on the league's home page as of Dec 9, 2026.\n\nDuchess Bake Shop in Keswick\n\nDuchess Bake Shop announced on social media on Tuesday, Dec 8, that it is opening a new location in Keswick, a neighbourhood in southwest Edmonton, according to CTV News Edmonton. CTV quotes the post as saying: \"Hey, Keswick. We're moving in.\" CTV reports the post said the opening is \"coming very soon\" and that the business has not yet revealed a location or opening date.\n\nThe business has not announced an address. A LinkedIn post by Cantiro, a residential developer, and an undated leasing brochure from Avison Young, the leasing agent, both say Duchess is coming to Keswick Square, at the southwest corner of Ellerslie Road and 170 Street. Duchess Bake Shop job ads call the planned shop \"Little Duchess Keswick.\"",
+      "source": "Terwillegar Community League · CTV News Edmonton",
+      "date": "December 9, 2026 · checked December 9",
+      "url": "https://www.terwillegar.org/news-article.php?id=243",
+      "sources": [
+        {
+          "name": "Terwillegar Community League, \"TCL Holiday Spectacular 2026\" (posted Aug 31, 2026)",
+          "url": "https://www.terwillegar.org/news-article.php?id=243"
+        },
+        {
+          "name": "Terwillegar Community League, home page",
+          "url": "https://www.terwillegar.org/"
+        },
+        {
+          "name": "CTV News Edmonton, Alex Antoneshyn, \"'We're moving in': Duchess Bake Shop to open store in southwest,\" Dec 9, 2026",
+          "url": "https://www.ctvnews.ca/edmonton/article/were-moving-in-duchess-bake-shop-to-open-store-in-southwest/"
+        },
+        {
+          "name": "Cantiro Homes, LinkedIn post (a developer's marketing post, not from Duchess Bake Shop)",
+          "url": "https://www.linkedin.com/posts/cantirohomes_evokeliving-keswick-nowleasing-activity-7517986206198943744-jE-v"
+        },
+        {
+          "name": "Avison Young, Keswick Square leasing brochure (undated; a landlord's marketing material)",
+          "url": "https://images1.showcase.com/d2/2M79IrkAnEUqTy32LI9HYC14FxYKP9r12DpPRkwsNcI/document.pdf"
+        },
+        {
+          "name": "Duchess Bake Shop job ad, \"Supervisor - Little Duchess Keswick\" (via Workopolis)",
+          "url": "https://www.workopolis.com/jobsearch/viewjob/NNCE8idA8-VIgY1C9utDJIcqSyyL8EVQwpedaJzDcUWJnfvUoipcHJsf9REzzcQX"
+        }
+      ],
+      "id": "002-08-community"
+    },
+    {
+      "section": "Canada",
       "tag": "Canada · Legislative watch",
-      "title": "A veterans bill enters the Senate process.",
-      "deck": "S-255 is listed at second reading. It is a proposal, not an enacted law.",
-      "body": "The Service Dogs for Veterans Act is at the second-reading stage in the Senate. Sponsored by Senator Leo Housakos, the bill was introduced and received first reading on December 2. It has not become law.",
-      "source": "Parliament of Canada · LEGISinfo",
-      "date": "Latest activity: December 2, 2026 · checked December 7",
+      "title": "Senate passes bills C-42 and C-222; House passes spending bill C-44",
+      "deck": "C-42 and C-222 passed the Senate without amendment on Dec 8, 2026, and await royal assent. Senate bill S-255 on service dogs for veterans is in second-reading debate.",
+      "body": "The Senate passed two bills at third reading on Tuesday, Dec 8, 2026, without amendment. As of Dec 9, LEGISinfo lists both as awaiting royal assent, so neither is law.\n\nBill C-42, titled the Grocery and Housing Affordability Act, is a government bill. LEGISinfo's summary says it \"amends the Income Tax Act to increase the maximum annual Canada Groceries and Essentials Benefit amounts by 50% for the 2026-2027 benefit year. It also provides for the repeal of the Prohibition on the Purchase of Residential Property by Non-Canadians Act on 1 January 2029, and makes related amendments to the Budget Implementation Act, 2022, No. 1 and the Prohibition on the Purchase of Residential Property by Non-Canadians Regulations.\"\n\nBill C-222, titled the Relieving Grieving Parents of an Administrative Burden Act (Evan's Law), is a private member's bill sponsored by Liberal MP Terry Beech. It amends the Employment Insurance Act and the Canada Labour Code. Under it, a person receiving employment insurance benefits to care for a newborn or adopted child remains eligible if the child dies, and must receive at least five weeks of benefits after the week of the death. It also keeps an employee's entitlement to parental leave if the child dies during the leave. The bill would come into force on the first Sunday after the day that is six months after royal assent, or on an earlier day set by order of the Governor in Council. The House passed it on Oct 28, 2026, by 325 to 0, with 8 paired.\n\nThe House passed Bill C-44, Appropriation Act No. 4, 2026-27, at third reading on Dec 8 by 168 votes to 151. The bill is titled \"An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027.\" The Senate gave it first reading the same day. A Senate motion puts it on the Orders of the Day for second reading 'two days hence,' which would be Thursday, Dec 10. It is not yet law.\n\nSenate bill S-255, titled the Service Dogs for Veterans Act, would amend the Veterans Well-being Act so that rehabilitation services \"may include\" the provision of service dogs to veterans. When developing a rehabilitation plan, the Minister \"must assess\" whether a veteran's medical or psycho-social rehabilitation needs require a service dog. As written in the first-reading version, the bill does not guarantee a dog to any veteran. After consulting the provinces, the Minister may make regulations on matters including service dogs' health, breeding, training and testing, and certification of training organizations. The bill defines a service dog as a dog that has been individually trained by an organization specializing in service dog training to assist a person with a need related to their physical or psychological health or their social adjustment.\n\nSponsored by Sen. Leo Housakos, S-255 received first reading on Dec 2, 2026, the date printed in edition No. 001. Debate at second reading began Dec 8 and was adjourned until the next sitting. The bill has not passed second reading and has not reached the House of Commons. This summary of its contents is from the first-reading version of the bill.",
+      "source": "Parliament of Canada · LEGISinfo and the Journals of the Senate",
+      "date": "December 8, 2026 · checked December 9",
       "url": "https://www.parl.ca/legisinfo/en/bill/45-1/s-255",
       "sources": [
         {
-          "name": "Parliament of Canada · LEGISinfo",
+          "name": "Journals of the Senate, No. 111, Dec 8, 2026",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/journals/111jr_2026-12-08-e"
+        },
+        {
+          "name": "Journals of the Senate, No. 109, Dec 2, 2026",
+          "url": "https://sencanada.ca/en/content/sen/chamber/451/journals/109jr_2026-12-02-e"
+        },
+        {
+          "name": "Senate of Canada, Progress of Legislation (table dated Dec 8, 2026)",
+          "url": "https://sencanada.ca/en/in-the-chamber/progress"
+        },
+        {
+          "name": "House of Commons, Journals No. 181, Dec 8, 2026",
+          "url": "https://www.ourcommons.ca/documentviewer/en/45-1/house/sitting-181/journals"
+        },
+        {
+          "name": "LEGISinfo, Bill C-42",
+          "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-42"
+        },
+        {
+          "name": "LEGISinfo, Bill C-222",
+          "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-222"
+        },
+        {
+          "name": "LEGISinfo, Bill C-44",
+          "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-44"
+        },
+        {
+          "name": "LEGISinfo, Bill S-255",
           "url": "https://www.parl.ca/legisinfo/en/bill/45-1/s-255"
+        },
+        {
+          "name": "Bill text, S-255, first reading",
+          "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/S-255/first-reading"
+        },
+        {
+          "name": "Bill text, C-42, third reading",
+          "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-42/third-reading"
+        },
+        {
+          "name": "Bill text, C-222, third reading",
+          "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-222/third-reading"
         }
       ],
-      "id": "veterans-service-dogs-bill"
+      "id": "002-09-parliament-dec-8"
     },
     {
-      "section": "Alberta",
-      "tag": "Alberta · Courts",
-      "title": "Electoral boundaries face another challenge.",
-      "deck": "A new legal filing contests Alberta’s redrawn electoral map.",
-      "body": "Public Interest Alberta and 12 voters have launched a second challenge to Alberta’s redrawn electoral boundaries, alleging unfair representation. The justice minister’s office says the government will defend the map. The allegations remain contested; no ruling on them is established in the material available for this edition.",
-      "source": "The Canadian Press via CityNews",
-      "date": "December 7, 2026",
-      "url": "https://edmonton.citynews.ca/2026/12/07/second-legal-challenge-filed-against-albertas-redrawn-electoral-maps/",
+      "section": "Canada",
+      "tag": "Canada · Foreign policy · Government statement",
+      "title": "Anand launches \"North Star,\" a new foreign policy built on three pillars",
+      "deck": "The policy sets out three pillars and eight strategic capabilities.",
+      "body": "Foreign Affairs Minister Anita Anand launched \"North Star: Canada's Foreign Policy\" in Ottawa on Wednesday, Dec 9, 2026. Global Affairs Canada's news release calls it \"the first policy of its kind in more than twenty years.\" That is the government's claim.\n\nThe policy document says it is built on two goals: \"building strategic autonomy and bolstering national resilience.\" It has three pillars: diversifying Canada's international relationships; deepening cooperation with trusted partners to build strategic capabilities; and leading among middle powers to solve shared challenges.\n\nThe policy names eight strategic capabilities: emerging technologies, critical minerals, defence, energy, transportation, pharmaceuticals and biotech, food security, and payments, settlement and investment. CBC reports they come from the October National Security Strategy. The policy lists four principles: engagement and partnerships (\"not isolation\"), \"values-based realism,\" \"variable geometry\" and \"practical action.\"\n\nThe policy sets out targets: \"our ambition to catalyse $1 trillion in investment over the next five years and double non-U.S. goods and services exports to $600 billion annually by 2035.\" These are goals, not results. It also says Canada will \"realign the number, location, and capacity of our missions abroad with Canada's strategic priorities.\"\n\nOn the United States, the policy says it is \"Canada's most important bilateral relationship.\" Anand said in her speech: \"Even as we diversify, the United States remains our most important bilateral relationship.\" She also said: \"We once assumed that our geography and the rules-based international order would keep our country protected. But we can no longer make that bet.\" In the release, Anand said: \"North Star is rooted in a simple principle: our engagement abroad must help build a stronger, more secure and more prosperous Canada at home.\"\n\nCTV News says the policy \"is charting a path that relies less on the United States and more on strategic autonomy.\" That is CTV's characterization. CTV also reports the document \"doesn't mention China's record of human rights abuses or foreign interference.\" CBC describes the policy as \"codifying much of what Prime Minister Mark Carney has been saying since he put his name on the ballot in the spring of 2025.\"\n\nThe Canadian Press reports: \"The new policy has no specific timelines or new funding allocations. It's being released as Global Affairs Canada grapples with ongoing budget and staff cuts.\" That is the Canadian Press's reporting. David Perry, president of the Canadian Global Affairs Institute, told The Canadian Press the document \"is basically back to a more traditional Canadian, 'We're going to work everywhere,' without really articulating clear priorities.\" That is his opinion.",
+      "source": "Global Affairs Canada · news release",
+      "date": "December 9, 2026 · checked December 9",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-launches-north-star-canadas-foreign-policy-to-strengthen-canadian-strategic-autonomy-and-national-resilience.html",
       "sources": [
         {
-          "name": "The Canadian Press via CityNews",
-          "url": "https://edmonton.citynews.ca/2026/12/07/second-legal-challenge-filed-against-albertas-redrawn-electoral-maps/"
-        }
-      ],
-      "id": "alberta-electoral-boundaries"
-    },
-    {
-      "section": "Alberta",
-      "tag": "Alberta · Official announcement",
-      "title": "Optional ID cards expand to younger children.",
-      "deck": "The province says families can apply for free cards through registry agents.",
-      "body": "Parents and guardians of children under 14 can now apply for a free, optional Alberta ID card that includes a personal health number and, where eligible, a citizenship marker. A photograph and signature are optional for this age group. Paper and mobile health cards remain available. Families can check eligibility and required documents before visiting a registry agent.",
-      "source": "Government of Alberta",
-      "date": "December 7, 2026",
-      "url": "https://www.alberta.ca/release.cfm?xID=982532A35FA5F-DD75-F29F-E28A2066F675A5AA",
-      "sources": [
+          "name": "Global Affairs Canada, news release, \"Minister Anand launches North Star: Canada's Foreign Policy to strengthen Canadian strategic autonomy and national resilience,\" Dec 9, 2026 (a government statement)",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-launches-north-star-canadas-foreign-policy-to-strengthen-canadian-strategic-autonomy-and-national-resilience.html"
+        },
         {
-          "name": "Government of Alberta",
-          "url": "https://www.alberta.ca/release.cfm?xID=982532A35FA5F-DD75-F29F-E28A2066F675A5AA"
-        }
-      ],
-      "id": "alberta-child-id-cards"
-    },
-    {
-      "section": "Alberta",
-      "tag": "Alberta · Parks · Looking ahead",
-      "title": "Moraine Lake visitor limits planned for 2029.",
-      "deck": "A future cap is part of a longer-term visitor-management plan.",
-      "body": "Parks Canada plans to cap visits to Moraine Lake at 6,000 people per day beginning in 2029, with arrivals limited to 500 per hour. A visitor cap is also planned for Lake Louise, but its level has not yet been determined.",
-      "source": "CTV News Calgary",
-      "date": "December 7, 2026",
-      "url": "https://www.ctvnews.ca/calgary/article/moraine-lake-to-see-cap-on-visitors-come-2029-lake-louise-soon-to-follow/",
-      "sources": [
+          "name": "Global Affairs Canada, speech, \"Remarks by the Honourable Anita Anand, Minister of Foreign Affairs, unveiling North Star: Canada's Foreign Policy,\" Dec 9, 2026",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/remarks-by-the-honourable-anita-anand-minister-of-foreign-affairs-unveiling-north-star-canadas-foreign-policy.html"
+        },
         {
-          "name": "CTV News Calgary",
-          "url": "https://www.ctvnews.ca/calgary/article/moraine-lake-to-see-cap-on-visitors-come-2029-lake-louise-soon-to-follow/"
-        }
-      ],
-      "id": "moraine-lake-visitor-cap"
-    },
-    {
-      "section": "Edmonton",
-      "tag": "Edmonton · Winter supports",
-      "title": "More places to warm up this winter.",
-      "deck": "Edmonton is putting more than $1 million toward extended day-space access.",
-      "body": "Four Edmonton organizations will be able to extend day-space hours through winter with more than $1 million in city funding. The support covers December through March, including evening and weekend access, at AAWEAR in Strathcona, Boyle Street’s Wawahtewa hub, iHuman and the Mustard Seed in Canora. Hours and eligibility vary by provider.",
-      "source": "CityNews Edmonton",
-      "date": "December 7, 2026",
-      "url": "https://edmonton.citynews.ca/2026/12/07/edmonton-investing-in-homeless-supports-ahead-of-winter-months/",
-      "sources": [
+          "name": "Global Affairs Canada, \"North Star: Canada's foreign policy,\" December 2026 (read through the economic-diplomacy section)",
+          "url": "https://international.canada.ca/en/global-affairs/corporate/reports/foreign-policy"
+        },
         {
-          "name": "CityNews Edmonton",
-          "url": "https://edmonton.citynews.ca/2026/12/07/edmonton-investing-in-homeless-supports-ahead-of-winter-months/"
-        }
-      ],
-      "id": "edmonton-winter-day-spaces"
-    },
-    {
-      "section": "Edmonton",
-      "tag": "Edmonton · Council this week",
-      "title": "Budget decisions draw closer.",
-      "deck": "Council’s calendar includes a public hearing and further budget deliberations.",
-      "body": "Edmonton councillors are scheduled to return to budget deliberations on December 10–11, working through questions and proposed amendments. A public hearing is scheduled for December 8 and a council meeting for December 9. The final budget and tax rate were still to be decided at this edition’s cutoff.",
-      "source": "Taproot Edmonton",
-      "date": "December 7, 2026",
-      "url": "https://edmonton.taproot.news/news/2026/12/07/on-the-agenda-economic-update-windsor-park-transit-garage",
-      "sources": [
+          "name": "CBC News, Peter Zimonjic, \"Anand unveils new foreign policy that will be Canada's 'guiding light' for global engagement,\" Dec 9, 2026",
+          "url": "https://www.cbc.ca/news/politics/anita-anand-north-star-foreign-policy-9.7453837"
+        },
         {
-          "name": "Taproot Edmonton",
-          "url": "https://edmonton.taproot.news/news/2026/12/07/on-the-agenda-economic-update-windsor-park-transit-garage"
-        }
-      ],
-      "id": "edmonton-budget-deliberations"
-    },
-    {
-      "section": "Edmonton",
-      "tag": "Edmonton · City landmarks",
-      "title": "A familiar Christmas display retires.",
-      "deck": "The tree lights on the former Telus building have reached the end of their run.",
-      "body": "The Christmas-tree lights at ATB Place are being retired after 38 years. Building management cites ageing technology, extensive repair needs and maintenance difficulties. There is no immediate replacement plan for the display on the former Telus building, although future possibilities remain open.",
-      "source": "CTV News Edmonton",
-      "date": "December 7, 2026",
-      "url": "https://www.ctvnews.ca/edmonton/article/christmas-tree-lights-on-old-telus-building-to-be-retired-after-nearly-40-years/",
-      "sources": [
+          "name": "CTV News, Judy Trinh, \"Canada reveals new 'North Star' foreign policy,\" Dec 9, 2026",
+          "url": "https://www.ctvnews.ca/politics/article/canadas-new-north-star-foreign-policy-shifts-away-from-the-us/"
+        },
         {
-          "name": "CTV News Edmonton",
-          "url": "https://www.ctvnews.ca/edmonton/article/christmas-tree-lights-on-old-telus-building-to-be-retired-after-nearly-40-years/"
+          "name": "The Canadian Press via CityNews, Dylan Robertson, \"Liberals release new foreign policy focused on economy as critics seek details,\" Dec 9, 2026",
+          "url": "https://edmonton.citynews.ca/2026/12/09/carney-government-set-to-release-new-foreign-policy-focused-on-economy/"
         }
       ],
-      "id": "atb-christmas-display"
-    },
-    {
-      "section": "Community",
-      "tag": "Community · Windsor Park · Proposal",
-      "title": "Six-storey proposal heads to council.",
-      "deck": "A rezoning application near the university is on this week’s agenda.",
-      "body": "Westrich Pacific is seeking permission for a six-storey building with ground-floor commercial space in Windsor Park, across from the University of Alberta. The rezoning would cover four detached-house properties. Residents have raised concerns about the building’s size. The proposal has not been approved.",
-      "source": "Taproot Edmonton",
-      "date": "December 7, 2026",
-      "url": "https://edmonton.taproot.news/news/2026/12/07/on-the-agenda-economic-update-windsor-park-transit-garage",
-      "sources": [
-        {
-          "name": "Taproot Edmonton",
-          "url": "https://edmonton.taproot.news/news/2026/12/07/on-the-agenda-economic-update-windsor-park-transit-garage"
-        }
-      ],
-      "id": "windsor-park-rezoning"
-    },
-    {
-      "section": "Community",
-      "tag": "Community · Windermere · Funding request",
-      "title": "A library request closer to home.",
-      "deck": "An eplGO branch in Windermere is among the library’s budget requests.",
-      "body": "Edmonton Public Library is seeking $1.4 million annually for an eplGO branch in Windermere. The request is part of council’s budget deliberations. Funding approval and an opening date were not established at this edition’s cutoff.",
-      "source": "Taproot Edmonton",
-      "date": "December 7, 2026",
-      "url": "https://edmonton.taproot.news/news/2026/12/07/on-the-agenda-economic-update-windsor-park-transit-garage",
-      "sources": [
-        {
-          "name": "Taproot Edmonton",
-          "url": "https://edmonton.taproot.news/news/2026/12/07/on-the-agenda-economic-update-windsor-park-transit-garage"
-        }
-      ],
-      "id": "windermere-library-request"
+      "id": "002-10-north-star-foreign-policy"
     }
   ],
-  "date_line": "MONDAY, DECEMBER 7, 2026",
-  "issue": "No. 001",
-  "footer_date": "DECEMBER 7, 2026",
-  "illustration_caption": "Editorial illustration · December 7 evening edition",
+  "date_line": "WEDNESDAY, DECEMBER 9, 2026",
+  "issue": "No. 002",
+  "footer_date": "DECEMBER 9, 2026",
+  "illustration_caption": "Editorial illustration · December 9 evening edition",
   "layout": {
     "Front page": [
-      "edmonton-winter-day-spaces",
+      "002-01-old-ram-redevelopment",
       "canada-byelections",
-      "alberta-electoral-boundaries"
+      "002-04-bank-of-canada-rate"
     ],
     "World": [],
     "US": [],
     "Canada": [
       "canada-byelections",
-      "veterans-service-dogs-bill"
+      "002-04-bank-of-canada-rate",
+      "002-10-north-star-foreign-policy",
+      "002-09-parliament-dec-8"
     ],
     "Alberta": [
-      "alberta-electoral-boundaries",
-      "alberta-child-id-cards",
-      "moraine-lake-visitor-cap"
+      "002-05-ucp-president-resigns",
+      "002-06-police-prosecutions-review",
+      "002-07-wainwright-inquiry"
     ],
     "Edmonton": [
-      "edmonton-budget-deliberations",
-      "edmonton-winter-day-spaces",
-      "atb-christmas-display"
+      "002-01-old-ram-redevelopment",
+      "002-02-fireworks-bylaw"
     ],
     "Community": [
-      "windsor-park-rezoning",
-      "windermere-library-request"
+      "002-08-community"
     ],
     "Sports": [],
     "Business": []
