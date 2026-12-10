@@ -21,7 +21,7 @@ Use valid UTF-8 JSON (double quotes; no comments or trailing commas). All story 
 | `footer_date` | string | Exact date at the bottom of each left-hand newspaper page, e.g. `DECEMBER 7, 2026`. |
 | `illustration_caption` | string | Exact caption beneath each lead illustration, e.g. `Editorial illustration · December 7 evening edition`. |
 | `stories` | array of objects | The edition's articles, with fields documented below. Array order does not control placement. |
-| `layout` | object | Maps section names to ordered arrays of story IDs. The first ID is the lead on the left page; remaining IDs are teasers on the right page. An empty array preserves the existing empty-section screen. |
+| `layout` | object | Maps section names to ordered arrays of story IDs. The first ID is that section's lead. Later IDs continue as smaller cards on the following fixed-size pages. An empty array omits that section from the paper and the section tabs. |
 
 Required `layout` keys: `Front page`, `World`, `US`, `Canada`, `Alberta`, `Edmonton`, `Community`, `Sports`, `Business`. `Following` is browser-local and is not an editorial layout key. Every referenced ID must exist in `stories`. Do not repeat an ID within one section; a story may appear in its section and on the Front page. Place every story in at least one section so readers can open it. Keep lead and teaser lengths similar to issue No. 001 to preserve the layout.
 
@@ -34,11 +34,13 @@ Required `layout` keys: `Front page`, `World`, `US`, `Canada`, `Alberta`, `Edmon
 | `tag` | string | Exact eyebrow text above the headline, including separators such as `Canada · Developing results`. |
 | `title` | string | Exact headline. |
 | `deck` | string | Short summary shown under the headline and saved as initial Following notes. |
-| `body` | string | Full original summary, shown in the lead and article reader. |
+| `body` | string | Full original summary. The page shows a short preview; the article reader shows the full text, with blank lines kept as paragraph breaks. |
 | `source` | string | Primary source name; fallback when `sources` is absent or empty. |
 | `date` | string | Article's exact displayed date/provenance text. It can include a checked date or caveat. |
 | `url` | string | Primary source HTTP(S) URL; fallback source link and initial Following URL. |
 | `sources` | array of objects, optional | Source links displayed in the article reader. Each object has `name` (display name) and `url` (HTTP(S) link). If omitted or empty, `source` and `url` are used. Duplicate URLs are shown once; unsafe URLs are omitted. |
+| `image` | string, optional | Photo URL (http or https) or a site path such as `images/example.jpg`. Shown on the story card and at the top of the article reader. When missing or blank, the card uses a section-colored placeholder. |
+| `image_credit` | string, optional | Short credit line under the photo, e.g. `Photo: CBC News`. |
 
 ### Layout for issue No. 001
 
@@ -56,13 +58,13 @@ Required `layout` keys: `Front page`, `World`, `US`, `Canada`, `Alberta`, `Edmon
 
 ## Files and preserved behavior
 
-- `index.html`: newspaper shell and the three design choices (Broadsheet, Headlines, Editorial).
-- `style.css`: original unchanged design.
-- `app.js`: JSON loading, section rendering, reader, navigation, and Following.
+- `index.html`: newspaper shell and the theme switcher (The Gazette, 1940s Edition, Tabloid Extra, Financial Pink, Night Edition, Modernist).
+- `style.css`: fixed page size plus the six themes. Themes change paint only; pagination stays the same.
+- `app.js`: JSON loading, fixed-page section flow, reader, and navigation. The Following screen is not shown.
 - `edition.json`: all current edition content, dates, issue label, and placement.
 - `sources.html` and `source-audit.json`: preserved historical research/access report for the December 7 first issue, not a live audit for future editions. Publishing a new edition does not update or overwrite this historical evidence.
 
-Following remains saved only in the current browser and origin. The ChatGPT Sites and GitHub Pages addresses have separate browser storage: saved Following items and design preferences do not transfer automatically. No automatic monitoring is connected. Followed articles retain a content snapshot when they leave the current edition, and matching stable IDs can show the current edition's update.
+The Following tab, follow buttons, and per-section tracking space are not shown. Theme choice is saved in this browser under `ee-theme`. Pages are a fixed size: a section with more stories continues on later pages, and empty sections are skipped. The article reader holds the full text and the Sources list.
 
 Run a local HTTP server from this folder to preview; do not open `index.html` as a `file://` URL because browsers restrict JSON fetches there. Example: `python -m http.server 8765`, then open http://localhost:8765/.
 

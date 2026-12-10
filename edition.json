@@ -53,7 +53,9 @@
           "url": "https://edmontonsun.com/edmonton-news/alberta-politics/province-proponent-reach-deal-to-revamp-royal-alberta-museum-site"
         }
       ],
-      "id": "002-01-old-ram-redevelopment"
+      "id": "002-01-old-ram-redevelopment",
+      "image": "images/ram-redevelopment.jpg",
+      "image_credit": "Photo: CBC News"
     },
     {
       "section": "Edmonton",
@@ -114,7 +116,9 @@
           "url": "https://www.ctvnews.ca/edmonton/article/starting-now-edmonton-is-cracking-down-on-buying-selling-and-setting-off-fireworks/"
         }
       ],
-      "id": "002-02-fireworks-bylaw"
+      "id": "002-02-fireworks-bylaw",
+      "image": "https://edmonton.citynews.ca/wp-content/blogs.dir/sites/15/Screenshot-2022-12-30-105339-e1672422969266.jpg",
+      "image_credit": "Photo: CityNews Edmonton"
     },
     {
       "section": "Canada",
@@ -147,7 +151,9 @@
           "url": "https://politicalrecord.ca/by-election/laurier-sainte-marie-2026-12-07/"
         }
       ],
-      "id": "canada-byelections"
+      "id": "canada-byelections",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/by-elections.jpg?quality=65&strip=all&w=720&h=379&crop=1",
+      "image_credit": "Photo: Global News"
     },
     {
       "section": "Canada",
@@ -176,7 +182,9 @@
           "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/"
         }
       ],
-      "id": "002-04-bank-of-canada-rate"
+      "id": "002-04-bank-of-canada-rate",
+      "image": "",
+      "image_credit": ""
     },
     {
       "section": "Alberta",
@@ -205,7 +213,9 @@
           "url": "https://globalnews.ca/news/12185865/danielle-smith-ucp-president-quits/"
         }
       ],
-      "id": "002-05-ucp-president-resigns"
+      "id": "002-05-ucp-president-resigns",
+      "image": "https://globalnews.ca/wp-content/uploads/2023/11/rob-smith.jpg?quality=65&strip=all&crop=0px%2C126px%2C4032px%2C2130px&resize=720%2C379",
+      "image_credit": "Photo: Global News"
     },
     {
       "section": "Alberta",
@@ -238,7 +248,9 @@
           "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/09/independent-review-warns-alberta-police-oversight-changes-needed-to-keep-public-trust"
         }
       ],
-      "id": "002-06-police-prosecutions-review"
+      "id": "002-06-police-prosecutions-review",
+      "image": "images/police-review.jpg",
+      "image_credit": "Photo: CBC News"
     },
     {
       "section": "Alberta",
@@ -279,7 +291,9 @@
           "url": "https://www.cbc.ca/news/canada/edmonton/military-shooting-death-alberta-1.6770888"
         }
       ],
-      "id": "002-07-wainwright-inquiry"
+      "id": "002-07-wainwright-inquiry",
+      "image": "https://globalnews.ca/wp-content/uploads/2020/11/Cpl-Choi-3.png?w=601&h=379&crop=1",
+      "image_credit": "Photo: Global News"
     },
     {
       "section": "Community",
@@ -316,7 +330,9 @@
           "url": "https://www.workopolis.com/jobsearch/viewjob/NNCE8idA8-VIgY1C9utDJIcqSyyL8EVQwpedaJzDcUWJnfvUoipcHJsf9REzzcQX"
         }
       ],
-      "id": "002-08-community"
+      "id": "002-08-community",
+      "image": "https://www.ctvnews.ca/resizer/v2/LFY6OCBZYYQPVDJ2USK7IN35VY.png?smart=true&auth=c70dfcbf2e72cbca16728562413bdf903cd1459e7536bdf250605d83ae360d8c&width=1200&height=630",
+      "image_credit": "Photo: CTV News Edmonton"
     },
     {
       "section": "Canada",
@@ -373,7 +389,9 @@
           "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-222/third-reading"
         }
       ],
-      "id": "002-09-parliament-dec-8"
+      "id": "002-09-parliament-dec-8",
+      "image": "https://sencanada.ca/Assets/Images/SenateBuilding.jpg",
+      "image_credit": "Photo: Senate of Canada"
     },
     {
       "section": "Canada",
@@ -410,7 +428,9 @@
           "url": "https://edmonton.citynews.ca/2026/12/09/carney-government-set-to-release-new-foreign-policy-focused-on-economy/"
         }
       ],
-      "id": "002-10-north-star-foreign-policy"
+      "id": "002-10-north-star-foreign-policy",
+      "image": "https://international.canada.ca/international-canada/assets/images/global-affairs/corporate/reports/foreign-policy/anita-anand.jpg",
+      "image_credit": "Photo: Global Affairs Canada"
     }
   ],
   "date_line": "WEDNESDAY, DECEMBER 9, 2026",
