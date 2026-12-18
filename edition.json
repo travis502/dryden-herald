@@ -1,469 +1,565 @@
 {
-  "edition": "2026-12-16-evening",
+  "edition": "2026-12-17-evening",
   "automated": false,
   "stories": [
     {
-      "section": "Canada",
-      "tag": "Canada · Parliament · Major projects · Bill C-39",
-      "title": "Bill C-39, the Building Canada Strong Act, becomes law after Senate passes it 58-21",
-      "deck": "The Senate passed the bill at third reading on Wednesday, Dec 16, 2026, with four abstentions, and Parliament's record says it received royal assent the same day.",
-      "body": "Bill C-39, the Building Canada Strong Act, became law on Wednesday, Dec 16, 2026, after the Senate passed it at third reading. The Senate vote was 58 to 21, with four abstentions, according to the Senate of Canada's vote record. Parliament's LEGISinfo record says: \"This bill received royal assent on Wednesday, December 16, 2026,\" and lists the law as Statutes of Canada 2026, c. 36. Cabin Radio reported that the act \"became law on Wednesday afternoon after receiving the Governor General's final stamp, a formality known as royal assent.\"\n\nThe Canadian Press reported that the Senate passed the bill \"without amendments.\" That applies to the Senate stage: LEGISinfo records that the House of Commons committee reported the bill with amendments on Nov. 25, 2026. The Special Senate Committee on the Building Canada Strong Act reported the bill without amendment on Tuesday, Dec 15, and the Senate Journals for that day record that it did so \"without amendment but with certain observations.\"\n\nOn Tuesday, Dec 15, the Senate defeated three amendments at third reading. Sen. Rosa Galvez's amendment to clause 103, on regional assessments taking account of Impact Assessment Act factors, was defeated 24-51 with 3 abstentions. Sen. Julie Miville-Dechêne's amendment to clause 98, which would have set a renewable five-year limit on the cabinet power in that clause, was defeated 26-50 with 2 abstentions. Sen. Mary Jane McCallum's amendment to clause 98 was defeated 21-52 with 4 abstentions. The Canadian Press reported that the Senate committee \"ultimately passed it without amendments, despite some senators pushing to reintroduce a five-year sunset clause on sweeping powers granted to cabinet.\"\n\nLEGISinfo gives the bill's long title as \"An Act respecting certain measures to strengthen the economy.\" The Library of Parliament's legislative summary, a preliminary version dated Oct. 19, 2026, says \"The bill has three parts\": Part 1 amends Acts on impact assessments, permitting and environmental issues, including the Impact Assessment Act, the Building Canada Act, the Species at Risk Act and the Fisheries Act; Part 2 amends transportation Acts on marine ports, trade corridors and approval processes; and Part 3 amends the Canada Labour Code and the Wage Earner Protection Program Act. The summary describes the bill as introduced.\n\nThe government said in a Sept. 21, 2026 release that the bill would \"bring greater speed, certainty, and predictability to infrastructure project reviews,\" and that under \"Build Canada Now\" it would ensure \"federal reviews and decisions are completed within one year of a proponent submitting a comprehensive application.\" On labour, the release said the changes to the Canada Labour Code \"will strengthen collective bargaining by helping parties address issues earlier, reach negotiated agreements, and resolve disputes while fully protecting the right to strike.\" The Library of Parliament summary says clause 98(1) removes the five-year sunset clause from the Building Canada Act, the limit ending June 26, 2030, and that clauses 94 to 97 add \"regions of national interest\" to that Act.\n\nCabin Radio reported that the bill proposed \"the creation of special zones called 'regions of national interest' where major projects would be subject to faster approvals.\" The Canadian Press reported that \"Carney has called it the most consequential piece of economic legislation his government has introduced.\"\n\nIndigenous senators and the Assembly of First Nations opposed the bill. Sen. Paul Prosper said, according to CBC News on Dec. 10: \"It's an equation for disaster. And what does that mean? It means more litigation, more protests, and in the end, less development,\" CBC News reported on Dec. 8 that AFN National Chief Cindy Woodhouse Nepinak said the bill \"is coming at us like a high-speed train.\" Cabin Radio quoted the Senate Indigenous Peoples committee report warning the act \"could weaken existing safeguards for Aboriginal and treaty rights and undermine the Crown's duty to consult First Nations, Inuit and Métis people.\"\n\nCrown-Indigenous Relations Minister Rebecca Alty said, according to CBC News on Dec. 10: \"This legislation does not remove or lessen Canada's duty to consult Indigenous peoples. It also does not impact treaty rights or Aboriginal rights,\"\n\nOf the 21 senators who voted no, six were Conservatives and 15 were from other groups or non-affiliated, based on the affiliations printed on the Senate's vote-details page. Three Conservative senators voted yes: Fabian Manning, Jim Quinn and Richard Martel.\n\n**Background.** Bill C-39 was introduced in the House of Commons on Monday, Sept. 21, 2026, and passed third reading there on Thursday, Dec. 3, by 169 to 153, according to LEGISinfo. \"Bill C-39 was tabled at the start of the fall sitting. The Liberals rushed it through the House of Commons by scheduling marathon committee sessions and limiting debate,\" The Canadian Press reported.",
-      "source": "Parliament of Canada (LEGISinfo) · Senate of Canada · One Canadian Economy · Library of Parliament · The Canadian Press · Cabin Radio · CBC News",
-      "date": "December 16, 2026 · checked December 16, 5:53 PM MT",
-      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
+      "section": "Alberta",
+      "tag": "Alberta · Cybersecurity · Government of Alberta · Update",
+      "title": "Alberta confirms hackers released Albertans' personal data online, including SINs and health-care numbers",
+      "deck": "Officials say roughly 500 gigabytes of data were accessed in government testing and training systems, but they do not yet know how many real Albertans are affected.",
+      "body": "The Government of Alberta confirmed on Thursday, Dec 17, 2026, that an unauthorized party gained access to government systems and released Albertans' personal information online, including names, dates of birth, addresses, Alberta health-care numbers and social insurance numbers.\n\n\"An unauthorized party gained access to government systems and has since released some data online. A review has confirmed that the released data includes personal information, which may include names, dates of birth, addresses, Alberta health care numbers, and social insurance numbers. The full scope of the incident is still under review,\" the province said in a news release Thursday afternoon.\n\nAt a 2:15 PM MT media briefing, Deputy Minister of Operations Ron Anderson said hackers accessed roughly 500 gigabytes of data containing \"thousands and thousands\" of records from government development, testing and training systems, CBC News, CTV News Edmonton and The Canadian Press reported. Technology and Innovation Minister Nate Glubish was absent from the briefing, CTV News Edmonton reported.\n\nOfficials do not yet know how many real Albertans are affected. \"It's a training system. There's a combination of fake information and apparently some real information as well,\" Anderson said, according to CTV News Edmonton. \"We have to identify which ones are valid real individuals and which ones aren't.\" He also said, according to CBC News: \"We are validating those records and working to determine who may be affected. That work takes time, because the material is complex and includes duplicate records.\"\n\nAnderson said the government does not believe detailed medical information beyond individual health-care numbers was compromised, and said officials are still investigating how real data ended up in the system. Direct notifications to affected Albertans have not started, and Anderson did not give a timeline, CBC News reported. The province said it will contact affected individuals directly, as required under Alberta's Protection of Privacy Act (POPA).\n\nThe Office of the Information and Privacy Commissioner of Alberta (OIPC) said in an updated statement Thursday that the Department of Technology and Innovation emailed the office at the end of business on Tuesday, Dec 15, saying it was looking into an allegation of a potential privacy breach. However, the OIPC said: \"At the time of publishing this statement, the OIPC has not yet received a notice from the GoA.\" Under POPA, public bodies must notify affected individuals and the commissioner without unreasonable delay when there is a real risk of significant harm.\n\nThe Canadian Centre for Cyber Security alerted the province to the breach on Saturday, Dec 12, Anderson said, according to CBC News. He said the four-day gap before Glubish's public confirmation on Wednesday, Dec 16, was needed to verify the claims and secure systems. The government is working with the RCMP, the Calgary Police Service and the Canadian Centre for Cyber Security, and warned that some government online services may see brief, temporary interruptions.\n\nNeither Anderson nor the provincial release named a suspect, referring only to \"an unauthorized party\" or \"a criminal group.\" Over the weekend, a group calling itself Azur claimed online to have stolen Alberta government data; that claim remains unconfirmed by the province.\n\nIn its release and public guidance page, the province warned: \"The Government of Alberta will not call, text or email you to ask for your social insurance number, banking information, passwords or payment related to this incident. If someone contacts you about this incident claiming to be from government, do not share any information.\" The province advised Albertans to watch for unexpected messages, use strong passwords and two-step verification, and check bank and credit card statements regularly. Residents who believe they are being targeted are advised to contact their financial institution and credit bureaus Equifax Canada and TransUnion Canada about a fraud alert, contact Service Canada if they suspect their SIN has been misused, and report scams or fraud to local police and the Canadian Anti-Fraud Centre at 1-888-495-8501.\n\nAlberta NDP Leader Naheed Nenshi called the breach \"profoundly serious\" and urged the province to inform exposed residents immediately and offer credit monitoring services, CTV News Edmonton reported.\n\n**Background.** On Monday, Dec 14, Glubish's office said there was \"no evidence confirming that Albertans' information was breached.\" On Wednesday, Dec 16, at 2:37 PM MT, Glubish posted on X confirming that \"some personal information of Albertans was accessed.\"",
+      "source": "Government of Alberta · Office of the Information and Privacy Commissioner of Alberta · CBC News Calgary · CTV News Edmonton · CityNews Edmonton / The Canadian Press · Global News / The Canadian Press",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.alberta.ca/release.cfm?xID=9830738BA0264-D60A-7862-A2294DEC3C0F58B6",
       "sources": [
         {
-          "name": "LEGISinfo, Bill C-39 (45-1), Parliament of Canada",
-          "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39"
+          "name": "Government of Alberta, news release, \"Update on the Government of Alberta cybersecurity incident,\" Dec 17, 2026",
+          "url": "https://www.alberta.ca/release.cfm?xID=9830738BA0264-D60A-7862-A2294DEC3C0F58B6"
         },
         {
-          "name": "Senate of Canada, Vote Details, \"Building Canada Strong Act – C-39 – Third Reading,\" Dec 16, 2026",
-          "url": "https://sencanada.ca/en/in-the-chamber/votes/details/715900/45-1"
+          "name": "Government of Alberta, \"Cybersecurity incident,\" Dec 17, 2026",
+          "url": "https://www.alberta.ca/cybersecurity-incident"
         },
         {
-          "name": "Senate of Canada, Votes, 45th Parliament, 1st session",
-          "url": "https://sencanada.ca/en/in-the-chamber/votes/45-1"
+          "name": "Office of the Information and Privacy Commissioner of Alberta, \"UPDATE: Alberta Information and Privacy Commissioner statement on the cyberattack experienced by Government of Alberta,\" Dec 17, 2026",
+          "url": "https://oipc.ab.ca/alberta-information-and-privacy-commissioner-statement-on-the-cyberattack-experienced-by-government-of-alberta/"
         },
         {
-          "name": "Senate of Canada, Journals of the Senate, Tuesday, December 15, 2026",
-          "url": "https://sencanada.ca/en/content/sen/chamber/451/journals/115jr_2026-12-15-e"
+          "name": "CBC News Calgary, Jennifer Keiller, \"Health-care numbers, addresses, SINs: here’s what hackers got in Alberta’s cyberattack,\" Dec 17, 2026, 4:05 PM MT, updated 4:53 PM MT (image source)",
+          "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-health-care-numbers-sins-9.7466321"
         },
         {
-          "name": "One Canadian Economy, \"Government of Canada introduces legislation to transform how Canada builds,\" Sept 21, 2026",
-          "url": "https://www.canada.ca/en/one-canadian-economy/news/2026/09/government-of-canada-introduces-legislation-to-transform-how-canada-builds.html"
+          "name": "CTV News Edmonton, \"Cybersecurity breach included Albertans’ social insurance, health-care numbers: province,\" Dec 17, 2026, 4:51 PM MT",
+          "url": "https://www.ctvnews.ca/edmonton/article/cybersecurity-breach-included-albertans-social-insurance-health-care-numbers-province/"
         },
         {
-          "name": "Library of Parliament, \"Legislative Summary of Bill C-39\" (preliminary version, Oct 19, 2026)",
-          "url": "https://lop.parl.ca/sites/default/files/researchpublications/legislativesummaries/pdf/45-1/45-1-c39-e.pdf"
+          "name": "CityNews Edmonton / The Canadian Press, Jack Farrell, \"Social insurance, health-care numbers breached in Alberta government cyberattack,\" Dec 17, 2026",
+          "url": "https://edmonton.citynews.ca/2026/12/17/alberta-government-cybersecurity-breach-update/"
         },
         {
-          "name": "Cabin Radio, Natasha Bulowski, \"Bill C-39: Carney's major projects legislation becomes law,\" Dec 16, 2026, updated 1:07 PM MT",
-          "url": "https://cabinradio.ca/327364/news/politics/federal-politics/bill-c-39-carneys-major-projects-legislation-becomes-law/"
-        },
-        {
-          "name": "CBC News / The Canadian Press, Nick Murray, \"Senate passes Carney's major projects bill without amendments,\" Dec 16, 2026, 11:45 AM MT, updated 12:53 PM MT",
-          "url": "https://www.cbc.ca/news/politics/senate-passes-bill-c39-9.7464126"
-        },
-        {
-          "name": "CityNews Edmonton / The Canadian Press, \"Senate passes major projects Bill C-39,\" Dec 16, 2026, 11:19 AM MT, updated 11:45 AM MT (image source)",
-          "url": "https://edmonton.citynews.ca/2026/12/16/senate-passes-major-projects-bill-c-39/"
-        },
-        {
-          "name": "CBC News, Brett Forester, \"Indigenous senators vow to vote against major projects bill if amendments refused,\" Dec 10, 2026",
-          "url": "https://www.cbc.ca/news/indigenous/senators-afn-bill-c39-9.7455930"
-        },
-        {
-          "name": "CBC News, Brett Forester, \"Hundreds protest Bill C-39 as Assembly of First Nations chiefs gather in Ottawa,\" Dec 8, 2026",
-          "url": "https://www.cbc.ca/news/indigenous/bill-c39-first-nations-youth-9.7451287"
+          "name": "Global News / The Canadian Press, Jack Farrell, \"SIN, health-care numbers breached in cyberattack on Alberta government,\" Dec 17, 2026, 3:34 PM MT, updated 5:43 PM MT",
+          "url": "https://globalnews.ca/news/12197249/alberta-government-cyberattack-information/"
         }
       ],
-      "id": "008-01-senate-passes-bill-c39-royal-assent",
-      "image": "images/008-01-senate-passes-bill-c39-royal-assent.jpg",
-      "image_credit": "The flag atop the Peace Tower on Parliament Hill flies on Monday, Dec. 14, 2026. THE CANADIAN PRESS/Justin Tang"
+      "id": "009-01-alberta-cybersecurity-breach-update-briefing",
+      "image": "images/009-01-alberta-cybersecurity-breach-update-briefing.jpg",
+      "image_credit": "The Alberta government was alerted to the cyberattack on Dec. 12. (Rick Bremness/CBC)"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Child care · Federal-provincial agreement",
+      "title": "Alberta and Ottawa extend $15-a-day child care agreement to March 31, 2028",
+      "deck": "The second one-year extension keeps fees at $15 a day, and Alberta says the federal government is providing more than $1.9 billion for it.",
+      "body": "Alberta and the federal government announced in Calgary on Thursday, Dec 17, 2026, that they are extending their child care agreement until March 31, 2028, keeping $15-a-day fees. Alberta Education and Childcare Minister Demetrios Nicolaides and Parliamentary Secretary Corey Hogan made the announcement. Hogan is parliamentary secretary to the Minister of Energy and Natural Resources, and the federal media advisory said the announcement was being made on behalf of federal Jobs and Families Minister Patty Hajdu.\n\n\"Alberta's government and the Government of Canada are extending the child care agreement into March 2028, ensuring families continue to receive affordable child care,\" the Government of Alberta said in a news release. \"The current agreement will remain in place until March 31, 2028.\" The province said the extension maintains \"$15-a-day fees for parents of children up to kindergarten age in eligible licensed daycares and family day homes.\"\n\nIt is the second time the two governments have signed a one-year extension, with the first set to expire in March 2027, The Canadian Press reported.\n\nAlberta said \"the federal government is providing more than $1.9 billion for the one-year extension covering 2027–28.\" The federal release said the announcement provides \"nearly $2 billion in federal funding to support continued access to affordable early learning and child care in Alberta.\" It said Alberta \"will receive nearly $1.2 billion in federal funding over the next year, from March 31, 2027, to March 31, 2028,\" and that Hogan and Nicolaides \"also announced approximately $750 million in additional federal funding over two years, for 2026–27 and 2027–28.\"\n\n\"Alberta provided $620 million for the previous extension, covering April 2026 through March 2027. The new extension does not require additional provincial funding,\" the Alberta release says.\n\nThe province said full-time care in eligible programs, defined as 100 hours or more per month, will continue to cost parents $326.25 a month, and part-time care, defined as 50 to 99 hours per month, will continue to cost $230 a month. \"The renewed agreement will also enable Alberta's government to increase support for preschools, from $100 per month for each child to $200,\" it said.\n\n\"This extension provides another year of certainty for parents and stability for the child-care sector, while giving both governments time to negotiate a long-term agreement,\" Nicolaides said in the releases.\n\n\"With this extension, we are preventing costs from going up and helping to keep child care affordable for families in Alberta,\" Hogan said in the federal release.\n\nAlberta said both governments \"have agreed to return to the table by March 31, 2027, to begin those discussions.\" The Canadian Press reported that \"Alberta remains the only province without a long-term agreement for the federal child care program, as Ontario and Ottawa reached a new four-year deal in September.\"\n\nAlberta NDP child-care critic Jodi Calahoo Stonehouse said in a statement, according to The Canadian Press: \"Alberta families deserve more than a precarious, short-term arrangement that leaves them with uncertainty,\"\n\n**Background.** \"Since the original agreement was signed in November 2021, Alberta has met its commitment to create 68,700 new spaces and has cut average parent fees by 66 per cent, saving parents an estimated $11,000 per child per year,\" the Alberta release says. In December 2025, the governments of Alberta and Canada signed a one-year, $1.17-billion extension, according to the province's federal-provincial childcare agreement page.",
+      "source": "Government of Alberta · Employment and Social Development Canada · The Canadian Press",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.alberta.ca/release.cfm?xID=9830230C06C2E-9A33-E3D1-150A65D1BAC70E56",
+      "sources": [
+        {
+          "name": "Government of Alberta, news release, \"Keeping childcare affordable,\" Dec 17, 2026",
+          "url": "https://www.alberta.ca/release.cfm?xID=9830230C06C2E-9A33-E3D1-150A65D1BAC70E56"
+        },
+        {
+          "name": "Employment and Social Development Canada, news release, \"Government of Canada provides nearly $2 billion in funding to extend affordable early learning and child care across Alberta for one year,\" Dec 17, 2026",
+          "url": "https://www.canada.ca/en/employment-social-development/news/2026/12/government-of-canada-provides-nearly-2-billion-in-funding-to-extend-affordable-early-learning-and-child-care-across-alberta-for-one-year.html"
+        },
+        {
+          "name": "Employment and Social Development Canada, media advisory, \"Governments of Canada and Alberta to make a joint announcement about maintaining affordable early learning and child care\"",
+          "url": "https://www.canada.ca/en/employment-social-development/news/2026/12/governments-of-canada-and-alberta-to-make-a-joint-announcement-about-maintaining-affordable-early-learning-and-child-care.html"
+        },
+        {
+          "name": "Government of Alberta, \"Federal-provincial childcare agreement\"",
+          "url": "https://www.alberta.ca/federal-provincial-childcare-agreement"
+        },
+        {
+          "name": "CityNews Edmonton / The Canadian Press, \"Alberta, Ottawa extend $15-a-day child care agreement for 1 year,\" Dec 17, 2026, 12:24 PM MT (image source)",
+          "url": "https://edmonton.citynews.ca/2026/12/17/alberta-ottawa-extend-child-care-agreement/"
+        },
+        {
+          "name": "Global News / The Canadian Press, \"Ottawa, Alberta extend child-care fee agreement for 1 year,\" Dec 17, 2026, 1:04 PM MT",
+          "url": "https://globalnews.ca/news/12196765/alberta-child-care-fee-agreement-extension/"
+        }
+      ],
+      "id": "009-02-alberta-ottawa-extend-15-a-day-child-care-march-2028",
+      "image": "images/009-02-alberta-ottawa-extend-15-a-day-child-care-march-2028.jpg",
+      "image_credit": "Children play at a daycare in Coquitlam, B.C., on Wednesday March 28, 2018. THE CANADIAN PRESS/Darryl Dyck"
     },
     {
       "section": "Canada",
-      "tag": "Canada · National security · CSIS",
-      "title": "Toronto shootings at synagogues, Jewish businesses and U.S. Consulate \"bear the hallmarks of Iranian tradecraft,\" CSIS director says",
-      "deck": "CSIS director Daniel Rogers said in his annual speech in Ottawa that CSIS continues to investigate, and that CSIS has been involved in disrupting four violent extremist actions \"over the past year alone.\"",
-      "body": "Drive-by shootings targeting synagogues, Jewish businesses and the U.S. Consulate in Toronto \"bear the hallmarks of Iranian tradecraft,\" CSIS director Daniel Rogers said in his annual speech in Ottawa on Wednesday, Dec 16, 2026. The prepared text of the speech, posted by the Canadian Security Intelligence Service (CSIS), says: \"Canada is not immune. As we've witnessed drive-by shootings targeting synagogues, Jewish businesses, and the U.S. Consulate in Toronto, we observe that these activities bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly.\" CBC News reported that Rogers \"stopped short of outright blaming Iran for the high-profile drive-by shootings.\"\n\nThe speech was scheduled for 1:00 p.m. EST, which is 11:00 AM MT, according to a CSIS media advisory dated Dec. 15, 2026.\n\nIn the prepared text, Rogers said Russia's hybrid acts have relied on contracting low-level criminals to conduct violence within other countries, and that \"as conflict with Iran has continued, it has deployed similar tactics across the globe.\" He cited cases in Australia and the United Kingdom involving Iranian-linked actors or Iranian-backed plots.\n\n\"This year, actionable intelligence sharing and operational coordination between CSIS and the RCMP on Iran-related investigations increased by nearly 40 per cent,\" the text says. It also says: \"Over the past year, CSIS identified and disrupted efforts by an individual engaging in transnational repression and suspected lethal operations on behalf of the Iranian Ministry of Intelligence and Security. Working closely with partners, we ensured the individual was removed from Canada.\"\n\nOn violent extremism, the text says: \"Yet even in the face of this challenge, CSIS has been involved in the disruption of no fewer than 28 violent extremist actions since 2022, including four over the past year alone.\" It adds: \"By the first quarter of 2026, CSIS investigations involving religiously motivated violent extremism alone had increased by 45%, and while that number fluctuates, our teams have found little respite since.\"\n\nThe text also addresses other countries. \"While Russia has not pursued Canada as a priority target, it considers us a legitimate target,\" it says, and it says \"The PRC continues to use its intelligence and United Front work to influence, pressure, or disrupt individuals, organizations, and events perceived as critical of the Chinese Communist party.\"\n\nOn cyber threats, the text says \"Yesterday, the Government released its Action Plan to Strengthen Canadian Cyber Resilience.\" On funding, it says: \"With six billion dollars over ten years, CSIS will address today's operational pressures while building the capabilities and partnerships needed for the future.\"",
-      "source": "Canadian Security Intelligence Service (CSIS) · CBC News · CityNews Edmonton / The Canadian Press · CTV News",
-      "date": "December 16, 2026 · checked December 16, 5:53 PM MT",
-      "url": "https://www.canada.ca/en/security-intelligence-service/news/2026/12/the-canadian-security-intelligence-service-directors-annual-speech.html",
+      "tag": "Canada · Trade · Tariffs · Canada-U.S. relations",
+      "title": "U.S. ambassador Hoekstra says Trump's Jan. 1 tariff threat should be taken \"very, very seriously\"",
+      "deck": "In a statement issued Thursday, Dec 17, 2026, Hoekstra said the U.S. hopes for \"a deal or enough progress\" to extend the deadline \"for a short period of time.\"",
+      "body": "U.S. Ambassador to Canada Pete Hoekstra said in a statement issued Thursday, Dec 17, 2026, that Canada should take President Donald Trump's threat of 50 per cent tariffs beginning on Jan. 1, 2027, \"very, very seriously.\"\n\n\"In regards to President Trump's statement on 50 per cent auto tariffs beginning on Jan. 1, 2027, I would take the president very, very seriously,\" Hoekstra said in a statement emailed to CBC News.\n\nHoekstra also said, in the same statement according to CBC News: \"We're hoping that we will have a deal or enough progress made that says we're going to extend this deadline for a short period of time. The ultimate decision will be made by the president and his team.\"\n\nThe threatened tariffs are not in place. CBC News reported that \"despite making the very public threat, Trump has not taken any administrative action to ensure those new tariffs actually roll out.\" The Canadian Press reported that \"the president has not yet issued an executive order that would put those duties in place.\"\n\nIn a Truth Social post on Aug. 24, 2026, Trump wrote, according to CBC News: \"On January first, 2027, tariffs on all cars, trucks, both large and small, automotive parts and steel will be increased to 50 per cent.\" CBC News described \"the threat of 50 per cent tariffs on Canadian auto parts, cars, trucks and steel.\" The Canadian Press listed fewer products, reporting that Trump was \"threatening to double tariffs on cars, trucks and auto parts to 50 per cent on Jan. 1, 2027.\"\n\nThe Canadian Press reported that while Prime Minister Mark Carney did not have a bilateral meeting with Trump during the recent G20 summit in Florida, \"his trade negotiators did meet with U.S. Trade Representative Jamieson Greer on the summit sidelines on Tuesday,\" Dec 15.\n\nBefore Hoekstra's statement, The Canadian Press reported that at a news conference on Wednesday, Dec 16, the prime minister said trade negotiations with the United States continue, and that Canada-U.S. Trade Minister Dominic LeBlanc and Greer had \"in-depth\" discussions on Tuesday, with more discussions in the coming days. In a social media post, LeBlanc called the Tuesday meeting \"constructive,\" The Canadian Press reported. \"We agreed to stay in close contact and continue working together to achieve the best possible outcome for businesses and workers on both sides of the border,\" LeBlanc said in the post, according to The Canadian Press.\n\nThe Canadian Press also reported that, before that meeting, Carney told reporters on Tuesday, Dec 15, that the talks were \"basically in the same position\" they were in when he last met Trump in China a month ago, and that Carney said he and Trump believe there is a \"landing zone\" for talks but Canada will not sign \"a bad deal\" to avoid the January tariffs.\n\nLeBlanc told CBC Radio's The Current on Wednesday morning, Dec 16: \"The Americans know, from our perspective, what it would take to reach an agreement,\" and \"They have some internal work that they're doing, and we agreed that we would be in touch again later this week or very early next week,\" according to CBC News.\n\n**Background.** CBC News reported that the threat \"was made days after Canada walked away from trade talks with the Americans in August — after what Prime Minister Mark Carney said were late and unacceptable demands on culture, autos and sovereignty.\" CBC News also reported that when Carney recalled his negotiators in August, \"50 per cent tariffs on $28 billion worth of a wide range of Canadian products swiftly kicked in,\" and that Carney responded by announcing his own dollar-for-dollar matching tariffs on U.S. goods.",
+      "source": "CBC News · The Canadian Press",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697",
       "sources": [
         {
-          "name": "Canadian Security Intelligence Service, \"The Canadian Security Intelligence Service Director's Annual Speech\"",
-          "url": "https://www.canada.ca/en/security-intelligence-service/news/2026/12/the-canadian-security-intelligence-service-directors-annual-speech.html"
+          "name": "CBC News, Peter Zimonjic, \"Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador,\" Dec 17, 2026, 11:50 AM MT",
+          "url": "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697"
         },
         {
-          "name": "CSIS, media advisory, \"CSIS Director to present his annual update on threats to the security of Canada,\" Dec 15, 2026",
-          "url": "https://www.canada.ca/en/security-intelligence-service/news/2026/12/csis-director-to-present-his-annual-update-on-threats-to-the-security-of-canada.html"
+          "name": "Global News / The Canadian Press, \"Trump could delay Jan. 1 tariff hike if trade talks progress, Hoekstra says,\" Dec 17, 2026, 10:28 AM MT (image source)",
+          "url": "https://globalnews.ca/news/12196470/trump-jan-1-tariff-hike-hoekstra/"
         },
         {
-          "name": "CBC News, Catharine Tunney, \"Toronto synagogue, U.S. Consulate shootings have 'hallmarks of Iran tradecraft,' says CSIS head,\" Dec 16, 2026, 12:40 PM MT, updated 1:07 PM MT",
-          "url": "https://www.cbc.ca/news/politics/iran-synagogue-consulate-shootings-9.7464235"
+          "name": "The Globe and Mail / The Canadian Press, \"Trump could delay Jan. 1 tariff deadline if trade talks progress, U.S. Ambassador says,\" Dec 17, 2026, 10:46 AM MT",
+          "url": "https://www.theglobeandmail.com/canada/article-trump-could-delay-jan-1-tariff-deadline/"
         },
         {
-          "name": "CityNews Edmonton / The Canadian Press, Jim Bronskill, \"CSIS director links Toronto synagogue, U.S. consulate shootings to Iran,\" Dec 16, 2026, 12:43 PM MT (image source)",
-          "url": "https://edmonton.citynews.ca/2026/12/16/csis-director-links-toronto-synagogue-u-s-consulate-shootings-to-iran/"
+          "name": "CBC News, Emma Godmere, \"U.S. has 'internal work' to do before interim trade deal can be reached, minister says,\" Dec 16, 2026, 12:31 PM MT",
+          "url": "https://www.cbc.ca/news/politics/leblanc-trade-deal-work-miami-9.7464083"
         }
       ],
-      "id": "008-02-csis-rogers-iran-tradecraft-toronto-shootings",
-      "image": "images/008-02-csis-rogers-iran-tradecraft-toronto-shootings.png",
-      "image_credit": "CSIS director Dan Rogers speaks with reporters following a speech in Ottawa, Thursday, Nov. 13, 2025. THE CANADIAN PRESS/Adrian Wyld"
+      "id": "009-03-hoekstra-jan-1-tariff-threat-very-seriously",
+      "image": "images/009-03-hoekstra-jan-1-tariff-threat-very-seriously.webp",
+      "image_credit": "U.S. Ambassador to Canada Pete Hoekstra is seen at Lornado, the official residence of the U.S. Ambassador to Canada in Ottawa, on Monday, Oct. 26, 2026. THE CANADIAN PRESS/Keito Newman"
     },
     {
       "section": "Canada",
       "tag": "Canada · Aviation · Labour · Porter Airlines · Update",
-      "title": "Porter says it had \"further productive talks\" with pilots' union as strike notice runs down",
-      "deck": "A Porter spokesperson said there are no planned flight cancellations on Wednesday, Dec 16, 2026, and Global News reported that the earliest the pilots could start a strike is about 6:00 PM MT Thursday, Dec 17.",
-      "body": "Porter Airlines says it had \"further productive talks\" with its pilots' union, as the 72-hour strike notice served by the Air Line Pilots Association (ALPA) runs down. \"We had further productive talks last night and there are no planned flight cancellations today,\" a Porter spokesperson told Global News in an email on Wednesday morning, Dec 16, 2026. Porter's statement covers Wednesday only.\n\nGlobal News reported on Wednesday that if no deal is reached, \"the earliest the Porter pilots could start a strike is at approximately 7 p.m. Eastern on Thursday,\" which is about 6:00 PM MT on Thursday, Dec 17. Global News reported that ALPA, \"which is the union representing Porter pilots, issued a 72-hour strike notice to the Toronto-based airline Monday night.\"\n\nAn ALPA spokesperson told Global News that \"the situation remains fluid\" on Wednesday. Global News also reported that no flights had been cancelled by Porter Airlines in anticipation of the potential job action by Wednesday morning.\n\nTravel Market Report Canada reported a version of Porter's statement that adds: \"We expect to provide further updates today.\"\n\nThomas Hebb, secretary-treasurer of ALPA's Porter Master Executive Council, told Global News in an interview on Tuesday, Dec 15: \"Since filing our 72-hour notice, we've noticed significant progress has happened at the table, we're narrowing in on some gaps and we remain optimistic that we can reach a deal at the table, which has been our goal all along,\"\n\n**Background.** ALPA represents about 920 pilots at Porter Airlines and has been in negotiations since September 2025 to try to reach its first collective agreement, Global News reported. Scheduling, wages and quality of life have been among the main sticking points in negotiations, according to the union, Global News reported.",
-      "source": "Porter Airlines (via Global News) · Global News · Travel Market Report Canada",
-      "date": "December 16, 2026 · checked December 16, 5:53 PM MT",
-      "url": "https://globalnews.ca/news/12194661/porter-pilots-strike-update-dec-16/",
+      "title": "Porter and its pilots reach tentative agreement, averting a possible holiday strike",
+      "deck": "The tentative deal was reached late Wednesday, Dec 16, 2026, and goes to a ratification vote \"in the coming weeks\"; Porter says \"all future flights will operate as scheduled.\"",
+      "body": "Porter Airlines and its pilots, represented by the Air Line Pilots Association (ALPA), reached a tentative collective agreement late Wednesday, Dec 16, 2026, averting a strike that could have started as early as about 6:00 PM MT on Thursday, Dec 17. The agreement is tentative until the pilots vote on it.\n\n\"Porter Airlines and its pilots, represented by ALPA (Air Line Pilots Association), have reached a tentative collective agreement. The association will schedule a ratification vote for members in the coming weeks,\" Porter said in a news release dated Dec. 16, 2026. \"Both parties remained in active negotiations, even after the union issued a 72-hour strike notice Monday evening. No flights were cancelled during this period and all future flights will operate as scheduled.\" Porter said the tentative agreement \"was finalized with assistance from the Federal Mediation and Conciliation Service.\"\n\nALPA said in a press release dated Dec. 16 that the Porter Airlines Master Executive Council \"voted today to send a tentative agreement on the pilots' first collective agreement to the membership for ratification.\" The agreement covers approximately 920 Porter pilots, the union said. \"Over the coming weeks, pilots will attend roadshows led by the MEC's Negotiating Committee and review the full tentative agreement language and supporting materials. Details of the tentative agreement won't be released publicly while the pilots review it and cast their vote,\" ALPA said. \"If the membership does not ratify the agreement, the MEC will meet to determine next steps prior to returning to the negotiating table.\"\n\nGlobal News reported that the tentative deal \"comes after negotiations reached a conclusion Wednesday evening, following days of round-the-clock bargaining in downtown Toronto,\" and that it came \"less than 24 hours before a potential strike,\" \"averting a strike during the busy holiday travel season.\"\n\nCapt. Brian Smith, chair of the Porter Master Executive Council, said in ALPA's release: \"It's now time for the Porter pilots to decide whether this agreement becomes our first collective agreement,\" and \"Our job is to make sure every pilot has the information and resources they need to make an informed decision.\" Smith also said: \"This agreement exists because Porter pilots stood together,\"\n\nPorter CEO Michael Deluce said in Porter's release: \"This negotiation of a first collective agreement with our pilots is an important milestone,\" and \"Our immediate focus is now on supporting travel for everyone flying with Porter during the holidays. We know that this uncertainty has been difficult for those with holiday travel plans and look forward to welcoming everyone onboard for upcoming trips.\"\n\nGlobal News reported that \"Porter had been served with the 72-hour strike notice at 7 p.m. Eastern on Monday,\" Dec 14, \"meaning a potential strike could have happened no earlier than 7 p.m. on Thursday,\" Dec 17, which is 6:00 PM MT.\n\n**Background.** On Wednesday morning, Dec 16, a Porter spokesperson told Global News: \"We had further productive talks last night and there are no planned flight cancellations today.\" ALPA represents about 920 pilots at Porter Airlines and had been in negotiations since September 2025 to try to reach its first collective agreement, Global News reported. Scheduling, wages and quality of life have been among the main sticking points in negotiations, according to the union, Global News reported. Earlier this month, Porter pilots voted 93 per cent in favour of giving their union a strike mandate if it couldn't secure a tentative agreement, The Canadian Press reported. According to aviation data tracker Cirium, Porter is scheduled to operate 15 per cent more flights per day during the final two weeks of December compared with the first two weeks, Global News reported.",
+      "source": "Porter Airlines · Air Line Pilots Association · Global News · CBC News / The Canadian Press",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.flyporter.com/en-ca/about-porter/media-centre/news-details?title=Porter+Airlines+reaches+tentative+contract+agreement+with+pilots+2026+12",
       "sources": [
         {
-          "name": "Global News, Saba Aziz, \"Porter says 'productive talks' with union as clock ticks on strike notice,\" Dec 16, 2026, 9:19 AM MT (image source)",
+          "name": "Porter Airlines, news release, \"Porter Airlines reaches tentative contract agreement with pilots,\" Dec 16, 2026",
+          "url": "https://www.flyporter.com/en-ca/about-porter/media-centre/news-details?title=Porter+Airlines+reaches+tentative+contract+agreement+with+pilots+2026+12"
+        },
+        {
+          "name": "Air Line Pilots Association, press release, \"Porter Pilots Reach Tentative Agreement on First Collective Agreement,\" Dec 16, 2026",
+          "url": "https://www.alpa.org/press-room/2026/12/porter-pilots-reach-tentative-agreement-on-first-collective-agreement"
+        },
+        {
+          "name": "Global News, Sean Previl and Alessia Simona Maratta, \"Porter Airlines pilots reach tentative agreement with company, averting possible strike,\" Dec 16, 2026, 9:41 PM MT, updated Dec 17, 9:18 AM MT (image source)",
+          "url": "https://globalnews.ca/news/12195956/porter-airlines-pilots-tentative-agreement-strike-averted/"
+        },
+        {
+          "name": "CBC News / The Canadian Press, \"Porter reaches deal with pilots, averting a holiday travel strike,\" Dec 16, 2026, 9:11 PM MT, updated 10:08 PM MT",
+          "url": "https://www.cbc.ca/news/canada/porter-pilots-deal-no-strike-9.7465034"
+        },
+        {
+          "name": "Global News, Saba Aziz, \"Porter says ‘productive talks’ with union as clock ticks on strike notice,\" Dec 16, 2026, 9:19 AM MT",
           "url": "https://globalnews.ca/news/12194661/porter-pilots-strike-update-dec-16/"
-        },
-        {
-          "name": "Travel Market Report Canada, Michael Pihach, \"Porter Reports 'Productive Talks' With Pilots, No Flight Cancellations Planned Wednesday,\" Dec 16, 2026",
-          "url": "https://www.travelmarketreport.com/canada/air/articles/porter-reports-productive-talks-with-pilots-no-flight-cancellations-planned-wednesday"
         }
       ],
-      "id": "008-03-porter-pilots-productive-talks-strike-notice",
-      "image": "images/008-03-porter-pilots-productive-talks-strike-notice.webp",
-      "image_credit": "A Porter airplane taxis at Billy Bishop Airport in Toronto, on Tuesday, Dec. 15, 2026."
+      "id": "009-04-porter-pilots-tentative-agreement-strike-averted",
+      "image": "images/009-04-porter-pilots-tentative-agreement-strike-averted.webp",
+      "image_credit": "A Porter airplane takes off from Billy Bishop airport in Toronto, on Tuesday, Dec. 15, 2026. THE CANADIAN PRESS/Sammy Kogan"
     },
     {
       "section": "Canada",
-      "tag": "Canada · Population · Statistics Canada",
-      "title": "Canada's population estimated at 41,859,936 on Oct. 1, up 0.1% in the third quarter",
-      "deck": "Statistics Canada says the 0.1% increase was the second-lowest population growth rate observed in a third quarter since comparable data became available in 1946, and Alberta's population grew 0.3%.",
-      "body": "Canada's population was estimated at 41,859,936 on Oct. 1, 2026, an increase of 61,529 (0.1%) from July 1, 2026, Statistics Canada said in its release The Daily on Wednesday, Dec 16, 2026.\n\n\"This is the second-lowest population growth rate observed in a third quarter since comparable data became available in 1946,\" Statistics Canada said. \"The lowest rate was posted in the third quarter of 2020 (-1,232; -0.0%), when border restrictions due to the COVID-19 pandemic were in effect.\"\n\n\"The slowed growth of the Canadian population observed in the third quarter of 2026 was primarily due to a decrease in the number of non-permanent residents, which fell from 2,779,774 on July 1, 2026, to 2,712,591 on October 1, 2026,\" the agency said. \"This was a fourth consecutive quarterly decline.\" The proportion of non-permanent residents in the overall population fell to 6.5%, from 6.7% on July 1.\n\nThe decline \"was driven by an increase in the number of outflows, which reached a record 206,060 in the third quarter (compared with 138,877 inflows),\" Statistics Canada said. Among non-permanent residents, work and/or study permit holders saw the biggest decline (-48,840; -2.2%), followed by asylum claimants (-18,343; -3.5%).\n\nAt the same time, \"the number of new immigrants rose 29.0% to 127,889, up from 99,148 in the second quarter,\" the agency said, adding that \"This is the highest level ever observed in a third quarter.\" It said the gain \"may be explained by the one-time immigration initiatives launched by the federal government for 2026 and 2027.\"\n\nAlberta's population was estimated at 5,117,816 on Oct. 1, up 0.3% from July 1, according to Statistics Canada's provincial figures. From July 1 to Oct. 1, British Columbia (+6,025) had the highest net interprovincial migration in the country, \"outpacing Alberta (+4,442) for the first time since the second quarter of 2022,\" Statistics Canada said. The +4,442 is Alberta's net gain in migration exchanges with other provinces and territories, not its total population change.\n\n\"The preliminary population estimates published today should not be confused with the 2026 Census population counts, to be published on February 10, 2027,\" Statistics Canada said. It said the estimates will be updated in 2027 based on more complete data.",
-      "source": "Statistics Canada · CTV News / The Canadian Press",
-      "date": "December 16, 2026 · checked December 16, 5:53 PM MT",
-      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261216/dq261216a-eng.htm",
+      "tag": "Canada · Parliament · Lawful access · Bill C-22 · Privacy",
+      "title": "Bill C-22, the Lawful Access Act, becomes law, and Windscribe says it is moving its headquarters out of Canada",
+      "deck": "Parliament's record says the bill received royal assent on Wednesday, Dec 16, 2026, and the VPN provider says it has \"chosen to leave\" rather than weaken its privacy protections.",
+      "body": "Bill C-22, the Lawful Access Act, became law on Wednesday, Dec 16, 2026. Parliament's LEGISinfo record says: \"This bill received royal assent on Wednesday, December 16, 2026,\" and lists the law as Statutes of Canada 2026, c. 34. The same day, Windscribe, a Canadian virtual private network provider, said it is moving its headquarters out of Canada because of the law.\n\nIn a news release dated Dec. 16, Public Safety Canada said Public Safety Minister Gary Anandasangaree and Justice Minister Sean Fraser \"mark the Royal Assent of Bill C-22: the Lawful Access Act.\" The release says the legislation \"modernizes Canada's lawful access framework by strengthening the Criminal Code and CSIS Act, and establishes the Supporting Authorized Access to Information Act (SAAIA) to keep pace with our new technological and digital reality.\"\n\nPublic Safety says the law gives police and CSIS \"lawful authority to determine if a service provider may have information that will assist in the investigation,\" known as a confirmation of service demand. It also \"creates a new, narrow subscriber information production order to allow law enforcement, after judicial authorization, to obtain defined subscriber information from a service provider,\" including, for example, \"the name, telephone number, address and e-mail that is linked to an account.\"\n\nThe release says the law establishes a regulatory framework requiring \"a class of electronic service providers (ESPs) designated as core providers to develop and maintain the technical capabilities necessary to provide law enforcement and CSIS with information and data they are legally authorized to obtain.\" Regulations \"will identify classes of core providers and establish their respective baseline technical capability obligations.\"\n\nPublic Safety lists safeguards, including \"explicitly protecting end-to-end encrypted communications,\" while noting that the SAAIA says no obligations are to be interpreted to require a provider to decrypt information \"unless the ESP in question provided the encryption and has the necessary information to do so.\" It also says a provider may refuse to implement a technical capability if it creates a systemic vulnerability in its systems. Public Safety says it will now work with partners, industry, law enforcement and others, \"including privacy advocates, to inform the development of regulations.\" The release does not give a date when the provisions take effect.\n\n\"The Lawful Access Act puts victims first, protects our communities and upholds the rights of Canadians,\" Anandasangaree said in the release.\n\nThe Canadian Press reported that \"opponents argue the bill unduly expands police and intelligence powers, endangering privacy, flouting the Charter and placing unreasonable demands on businesses.\"\n\nIn a blog post titled \"Windscribe is Leaving Canada,\" dated Dec. 16, 2026, Windscribe wrote: \"Unfortunately, because of a new law passed by the Canadian government, Bill C-22, the Lawful Access Act, we are forced to make a difficult decision: stay in Canada while weakening our privacy protections under the new law, or leave this country to continue protecting our users. We have chosen to leave.\" The company wrote: \"Our fight failed, which means we are left with one choice to maintain user privacy: moving the Windscribe headquarters out of Canada.\"\n\nWindscribe says \"C-22 gives the government the ability to legally force us to store up to 6 months of user metadata while also requiring us to stay silent about the fact that we're doing it.\" That is Windscribe's description of the law; the Public Safety release does not mention metadata retention. Windscribe also says that \"the parts that affect us won't take effect for a while,\" and that it \"would first have to be served with a government order, or be covered by new regulations, to start collecting user metadata.\"\n\nAsked where it is going, Windscribe wrote: \"We're not ready to say just yet,\" and added: \"We don't yet have specific dates or details about our move that we can share.\"\n\n**Background.** LEGISinfo records that Bill C-22 was introduced on March 12, 2026, and that the House of Commons concurred in the Senate amendments on Dec. 9, 2026.",
+      "source": "Parliament of Canada (LEGISinfo) · Public Safety Canada · Windscribe · The Canadian Press",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
       "sources": [
         {
-          "name": "Statistics Canada, The Daily, \"Canada's population estimates, third quarter 2026,\" Dec 16, 2026, 6:30 AM MT",
-          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261216/dq261216a-eng.htm"
+          "name": "LEGISinfo, Bill C-22 (45-1), Parliament of Canada",
+          "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22"
         },
         {
-          "name": "Global News, Uday Rana, \"Canada just saw its 2nd slowest population growth for a 3rd quarter,\" Dec 16, 2026, 10:11 AM MT (image source)",
-          "url": "https://globalnews.ca/news/12194726/canada-population-growth-q3-2023/"
+          "name": "Public Safety Canada, news release, \"Lawful access legislation to keep Canadians safe receives Royal Assent,\" Dec 16, 2026",
+          "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/lawful-access-legislation-to-keep-canadians-safe-receives-royal-assent.html"
+        },
+        {
+          "name": "Windscribe blog, Curtis Chanders, \"Windscribe is Leaving Canada,\" Dec 16, 2026",
+          "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
+        },
+        {
+          "name": "Global News / The Canadian Press, Catherine Morrison, \"Windscribe says it is fleeing Canada over Liberal ‘lawful access’ bill,\" Dec 17, 2026, 8:34 AM MT (image source)",
+          "url": "https://globalnews.ca/news/12196284/tech-company-fleeing-canada-bill-c22/"
         }
       ],
-      "id": "008-04-statcan-population-q3-41-859-936",
-      "image": "images/008-04-statcan-population-q3-41-859-936.webp",
-      "image_credit": "Commuters ride an escalator and walk the stairs at a TTC subway station in Toronto on Monday, Feb. 5, 2024. THE CANADIAN PRESS/Cole Burston"
+      "id": "009-05-lawful-access-c22-royal-assent-windscribe-leaving",
+      "image": "images/009-05-lawful-access-c22-royal-assent-windscribe-leaving.webp",
+      "image_credit": "A person types on a cellphone in Ottawa on, Dec. 15, 2025."
+    },
+    {
+      "section": "Edmonton",
+      "tag": "Edmonton · City council · Budget · Update",
+      "title": "Edmonton council adds snow and parking enforcement spending as estimated tax hike reaches 6%",
+      "deck": "Councillors approved $2.1 million more for snow clearing and $3 million for parking enforcement officers Thursday, Dec 17, 2026, after ending a $500,000 Bissell Centre grant and halving extra LRT police funding Wednesday.",
+      "body": "Edmonton city council approved an additional $2.1 million for the city's snow budget and $3 million to hire more parking enforcement officers on Thursday, Dec 17, 2026, with CTV News Edmonton reporting that the average Edmonton homeowner is looking at paying about $20 a month more in 2027, an estimated six-per-cent property tax increase.\n\nCTV News Edmonton reported that the $2.1 million approved Thursday for the snow budget will go toward clearing windrows in school zones, on top of an extra $24 million debated in September, bringing the snow budget to almost $90 million. Some of the additional $2 million approved Thursday will go toward summer maintenance, CTV News Edmonton reported.\n\n\"You're going to see significantly better snow removal, significantly better grass cutting, litter removal, graffiti removal,\" Mayor Andrew Knack said, according to CTV News Edmonton. \"All of those things are going to provide real impacts.\"\n\nThe $3 million approved Thursday to hire more parking enforcement officers is estimated by administration to be paid back at least double through parking ticket revenue, CTV News Edmonton reported. Council also debated a $500,000 investment to lay the technological groundwork for automated parking enforcement, such as licence plate readers, CTV News Edmonton reported.\n\nA day earlier, on Wednesday, Dec 16, council voted to end a $500,000 grant for the Bissell Centre and approved an amendment from Knack to fund half of the extra policing recommended for future LRT lines. Council spent much of Wednesday debating what to take out of the proposed city operating budget for the next four years, CBC News reported.\n\nCBC News described the Bissell Centre as \"the charity and non-profit that helps Edmontonians overcome poverty.\" Coun. Anne Stevenson said the grant was for a facility supporting hygiene and well-being for homeless people, but now that the facility is being used for a different purpose, she felt it was no longer appropriate to continue the funding, CBC News reported.\n\nOn LRT policing, CTV News Edmonton reported that the funding was \"the Edmonton Police Service (EPS) portion of an ETS integrated service package asked for by both parties in an effort to increase transit safety on Capital Line South LRT and the Valley Line West LRT when they become active.\" \"About 50 officers are needed to patrol new lines, say police and ETS,\" CTV News Edmonton reported. \"They asked for nearly $12 million to cover the cost of the officers, which council approved half of.\"\n\nCBC News reported that Coun. Erin Rutherford \"had suggested cutting this police funding boost out of the budget,\" and that Knack \"proposed spending half of what city officials recommended in the budget, and council approved his amendment after Rutherford's failed.\"\n\n\"We've given some funding to be able to start hiring, start doing some of that work, and then going forward into those years where the lines open—happy to revisit it if we get good data that shows we need more,\" Knack said Wednesday, according to CTV News Edmonton. \"I'll be the first to put that forward.\"\n\n\"When this line opens, it has to be full and safe from day one,\" Ward Nakota Isga Coun. Reed Clarke said, according to CTV News Edmonton. \"How much crime do you stop just by creating police presence?\" Coun. Mike Elliott asked, according to CTV News Edmonton.\n\nCouncil also rejected proposals on Wednesday to reduce funding for the Clean Energy Improvement Program, suicide prevention, End Poverty Edmonton and medical response unit staff for Edmonton Fire Rescue Services, CBC News reported. An amendment by Elliott to cut mayor and councillor office budgets failed, supported only by Coun. Karen Principe, CBC News reported.\n\nOn Tuesday, Dec 15, councillors voted 8-5 to reduce by $2.1 million in 2028 the operating budget for more peace and transit officers downtown, in time for the new Ice District fan park, CBC News reported. Councillors Reed Clarke, Mike Elliott, Aaron Paquette, Karen Principe and Keren Tang voted against the motion, according to CBC News. The city's chief bylaw officer, David Jones, clarified that the additional resources would have served all of downtown, not just the fan park, CBC News reported.\n\nOn Wednesday afternoon, administration had told council that, based on budget amendments passed up to that point, property tax increases for each of the next four years would range from 4.3 to 5.1 per cent, or an $18 monthly increase next year for the owner of a home worth $492,500, CBC News reported.\n\nBudget talks will resume Friday, Dec 18, and may carry into the weekend, CTV News Edmonton reported. The City of Edmonton's council calendar lists a budget continuation day on Friday, Dec 18, at 9:30 AM MT.",
+      "source": "CBC News · CTV News Edmonton · City of Edmonton",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.ctvnews.ca/edmonton/article/property-tax-increase-estimated-at-6-with-1-day-of-budget-talks-remaining/",
+      "sources": [
+        {
+          "name": "City of Edmonton, eSCRIBE, \"City Council - Budget - November 23, 2026\" agenda (lists continuation days Dec 17 and Dec 18, \"if required\")",
+          "url": "https://pub-edmonton.escribemeetings.com/Meeting.aspx?Agenda=Agenda&Id=6d805bb3-aac9-4a08-96a5-a93e4b0c028f&lang=English"
+        },
+        {
+          "name": "CTV News Edmonton, Angela Amato, \"Property tax increase estimated at 6% as budget talks continue,\" Dec 17, 2026, 5:27 PM MT",
+          "url": "https://www.ctvnews.ca/edmonton/article/property-tax-increase-estimated-at-6-with-1-day-of-budget-talks-remaining/"
+        },
+        {
+          "name": "CBC News, Madeleine Cummings, \"LRT police spending gets scrutiny at Edmonton City Hall as budget debate continues,\" Dec 16, 2026, 7:09 PM MT",
+          "url": "https://www.cbc.ca/news/canada/edmonton/edmonton-city-council-budget-debate-lrt-police-9.7464949"
+        },
+        {
+          "name": "CTV News Edmonton, Angela Amato, \"Council moves to reduce additional funding for EPS on new LRT lines,\" Dec 16, 2026, 5:53 PM MT (image source)",
+          "url": "https://www.ctvnews.ca/edmonton/article/council-moves-to-reduce-additional-funding-for-eps-on-new-lrt-lines/"
+        },
+        {
+          "name": "CBC News, \"Edmonton city council votes to reduce funding for security around new Ice District fan park,\" Dec 17, 2026, 9:57 AM MT",
+          "url": "https://www.cbc.ca/news/canada/edmonton/ice-district-fan-park-security-9.7465039"
+        }
+      ],
+      "id": "009-06-edmonton-operating-budget-bissell-lrt-police-fan-park",
+      "image": "images/009-06-edmonton-operating-budget-bissell-lrt-police-fan-park.jpg",
+      "image_credit": "Edmonton Police Service officers on scene at Kingsway/Royal Alex LRT station on March 17, 2025. (Darcy Seaton/CTV News Edmonton)"
+    },
+    {
+      "section": "Edmonton",
+      "tag": "Edmonton · Police · Missing person",
+      "title": "Edmonton police offer $40,000 reward for information on missing Natanis Merasty",
+      "deck": "Merasty, who was 24 when her family reported her missing in May 2025, was last seen on CCTV in west Edmonton on May 5, 2025, police say.",
+      "body": "The Edmonton Police Service is offering a $40,000 reward for information that leads to the whereabouts of Natanis Merasty, police said in a news release on Thursday, Dec 17, 2026. CBC News reported that the reward was announced at a news conference Thursday.\n\n\"Natanis was 24 years old when she was reported missing by her family to RCMP on May 9, 2025. The EPS took over the investigation on May 22, 2025,\" the release says. On May 5, 2025, she \"was captured on CCTV at the Continental Inn in Edmonton at 166 Street and Stony Plain Road and was observed leaving in her black, 2007 Hyundai Tucson at 1:22 a.m.,\" police said. She was later \"captured on CCTV at a 7-Eleven on 156 Street and 107 Avenue, leaving at 2:55 a.m.\"\n\n\"We believe there may be people who have valuable information about Natanis' disappearance that has not been shared with police,\" said Detective Lisa Riou from the EPS Major Crimes Branch, in the release. \"In the 19 months since Natanis was last seen, circumstances may have changed and conversations may have taken place that could help us find answers for her family and loved ones. Even details that may have seemed insignificant at the time, could be helpful.\"\n\n\"This is very much an active investigation, and our work to find Natanis has never stopped,\" Riou said. \"We continue to seek answers about what happened to her and where she is. If someone knows something, we are asking them to come forward. This reward is an opportunity to provide information that could help us find the answers we are looking for.\"\n\nAt the news conference, Riou said, according to CBC News: \"By offering this reward, we hope that someone will come forward and help us bring Natanis back to her family. She deserves that and they deserve that.\" She added: \"We have not stopped looking for Natanis and we will not stop looking for Natanis.\"\n\nPolice said Merasty's vehicle was tracked \"through the Edmonton area, Sherwood Park, Buck Lake, Nordegg, and Lake Louise.\" \"On May 6, 2025, the vehicle travelled through British Columbia and, on May 7, crossed by ferry to Nanaimo, B.C. until May 9,\" the release says. \"The vehicle returned to the Edmonton area on May 10 and was observed west of Lloydminster on May 12 and Prince Albert on May 13. On May 15, the vehicle was located abandoned and repainted on the James Smith Cree Nation in Saskatchewan.\" CBC News reported that the vehicle was damaged, repainted from black to silver, and the plate had been changed, and that the original plate has never been found.\n\n\"At the time of her disappearance, Natanis had long brown hair, brown eyes and is described as having an average build,\" police said. She was wearing black pants and a black and grey long-sleeved shirt, according to the release.\n\nCBC News reported that Merasty is a member of Peter Ballantyne Cree Nation, that family members attended Thursday's news conference, and that her family calls her \"Sikwan.\" CBC News also reported that she has not been in contact with family and there have been no confirmed sightings of her since.\n\nAnyone with information can contact EPS at 780-423-4567 or #377 from a mobile phone, police said.",
+      "source": "Edmonton Police Service · CBC News",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.edmontonpolice.ca/News/MediaReleases/MP25R019Merasty",
+      "sources": [
+        {
+          "name": "Edmonton Police Service, news release, \"Police offer $40,000 reward in connection to case of missing woman,\" Dec 17, 2026, 10:15 AM MT (image source)",
+          "url": "https://www.edmontonpolice.ca/News/MediaReleases/MP25R019Merasty"
+        },
+        {
+          "name": "CBC News, \"$40,000 reward offered in search for Cree woman who vanished from Edmonton,\" Dec 17, 2026, 11:30 AM MT",
+          "url": "https://www.cbc.ca/news/canada/edmonton/merasty-missing-9.7465232"
+        }
+      ],
+      "id": "009-07-eps-40000-reward-natanis-merasty-missing",
+      "image": "images/009-07-eps-40000-reward-natanis-merasty-missing.png",
+      "image_credit": "Missing woman: Natanis Merasty"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Blood Tribe · Land claims · Treaty 7",
+      "title": "Blood Tribe council accepts Canada's $842-million offer to settle land claims",
+      "deck": "The offer, \"subject to appropriation by Parliament,\" covers two claims the Blood Tribe says it has pursued for five decades.",
+      "body": "Blood Tribe Council has accepted Canada's offer to settle the Blood Tribe's Treaty Land Entitlement Claim and 1882 Survey Claim, Chief Aakaayaamihtsinima, Traveller Plaited Hair, said in a communiqué on behalf of council dated Dec. 11, 2026. \"The financial offer is $842 million, subject to appropriation by Parliament,\" the communiqué says. \"Blood Tribe Council accepted Canada's offer through a Band Council Resolution made on November 27, 2026.\"\n\n\"Blood Tribe Council is pleased to announce that it has accepted Canada's offer to settle the Blood Tribe's Treaty Land Entitlement Claim and 1882 Survey Claim (collectively, the 'TLE Claim'),\" the communiqué says. Canada made the offer on Sept. 1, 2026, with a deadline to accept it by Dec. 1, 2026. The offer \"includes a contribution towards negotiation costs, as well as land acquisition, environmental assessment and survey costs.\"\n\nIn a second communiqué dated Dec. 14, the chief wrote that on Dec. 11, \"Blood Tribe Council announced that it had accepted Canada's take it or leave it offer\".\n\nThe accepted offer is not yet money in hand. The first communiqué says the settlement process \"involves finalizing a settlement agreement, court appearances, and appropriation of the settlement funds by Parliament,\" and that \"it could be up to a year before the settlement funds will be deposited into the Blood Tribe's account.\"\n\n\"This settlement is a historic moment for the Blood Tribe who never stopped demanding Canada keep its Treaty promises,\" Chief Plaited Hair said in the Dec. 11 communiqué.\n\nThe second communiqué describes the two claims. \"The TLE Claim. Based on our population when the Blackfoot Treaty of 1877 was made, and in accordance with the formula in the written Treaty, the Blood Tribe was entitled to a reserve of 710 square miles, but Canada set aside only 547.5 square miles.\" \"The 1882 Survey Claim. Canada breached its duty to the Blood Tribe when it reduced the reserve surveyed in 1882 by 102.5 square miles.\"\n\n\"When the Blood Tribe entered into the Blackfoot Treaty (Treaty No. 7) on September 22, 1877, the Crown promised the Blood Tribe a reserve of one square mile for each family of five. That promise was not kept,\" the first communiqué says.\n\nThe second communiqué says the Supreme Court of Canada \"made a declaration in the Blood Tribe's favour,\" declaring that under Treaty No. 7 the Blood Tribe was entitled to a reserve of 710 square miles, that its reserve is 162.5 square miles smaller than what was promised, and that \"Canada dishonourably breached its Treaty promise.\" It notes that \"a declaration does not order Canada to pay money or provide land,\" and says the declaration \"became the foundation for the Blood Tribe's negotiations with Canada.\" The courts, \"including the Federal Court of Appeal and Supreme Court of Canada,\" eventually found that both claims \"were barred by limitation periods,\" it says.\n\n\"The Blood Tribe has not sold any land, and it will never sell its land. This settlement does not sell any part of the Blood Reserve,\" the second communiqué says. \"The compensation in Canada's offer is designed to allow the Blood Tribe to purchase land to make up the shortfall promised in the Treaty,\" Chief Plaited Hair said.\n\nCBC News reported that Crown-Indigenous Relations and Northern Affairs Canada said settling claims is a key path to economic growth. \"Negotiated settlements help to right past wrongs, renew relationships and advance reconciliation for the benefit of all Canadians,\" wrote Pascal Laplante, a spokesperson for the department, according to CBC News. Laplante said negotiations are ongoing and confidential, so Canada is not able to comment on the process or any settlement details, CBC News reported.\n\n**Background.** \"The Blood Tribe has advanced the TLE Claim through the Courts for five decades,\" the first communiqué says. The Blood Tribe's lawsuit was filed in Federal Court in 1980, and the case ended with declarations issued by the Supreme Court of Canada on April 12, 2024, according to the communiqués. CBC News reported that the Blood Tribe's reserve \"is the largest in Canada, stretching 1,400 square kilometres across southern Alberta.\"",
+      "source": "Blood Tribe · CBC News Calgary",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://bloodtribe.org/communique-from-chief-aakaayaamihtsinima-traveller-plaited-hair-on-behalf-of-blood-tribe-council/",
+      "sources": [
+        {
+          "name": "Blood Tribe, \"Communique from Chief Aakaayaamihtsinima, Traveller Plaited Hair on Behalf of Blood Tribe Council,\" Dec 11, 2026",
+          "url": "https://bloodtribe.org/communique-from-chief-aakaayaamihtsinima-traveller-plaited-hair-on-behalf-of-blood-tribe-council/"
+        },
+        {
+          "name": "Blood Tribe, \"Communique #2 From Chief Aakaayaamihtsinima, Traveller Plaited Hair on Behalf of Blood Tribe Council,\" Dec 14, 2026",
+          "url": "https://bloodtribe.org/communique-2-from-chief-aakaayaamihtsinima-traveller-plaited-hair-on-behalf-of-blood-tribe-council/"
+        },
+        {
+          "name": "CBC News Calgary, Emma Marshall, \"Blood Tribe accepts $842M settlement in land claim suit after nearly 50-year fight,\" Dec 17, 2026, 4:00 AM MT (image source)",
+          "url": "https://www.cbc.ca/news/canada/calgary/blood-tribe-settlement-9.7464744"
+        }
+      ],
+      "id": "009-08-blood-tribe-accepts-842-million-land-claim-settlement",
+      "image": "images/009-08-blood-tribe-accepts-842-million-land-claim-settlement.jpg",
+      "image_credit": "The Blood Tribe's reserve is the largest in Canada, stretching 1,400 square kilometres across southern Alberta. It's bigger than the cities of Vancouver, Calgary and Montreal combined. (CBC)"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Health care · Emergency rooms · MEI report",
+      "title": "Report finds 9.8 per cent of Alberta ER visits in 2025 ended with patient leaving without treatment",
+      "deck": "The Montreal Economic Institute says 228,004 of Alberta's 2,317,920 emergency room visits in 2025 ended with the patient leaving without receiving treatment.",
+      "body": "Of the 2,317,920 emergency room visits recorded in Alberta in 2025, 228,004 ended with the patient leaving without receiving treatment, or 9.8 per cent, the Montreal Economic Institute (MEI) said in a news release on Thursday, Dec 17, 2026. The MEI, which describes itself as an independent public policy think tank, released the figures with its report \"Too Many Canadian Patients Leaving Emergency Rooms Untreated (2026).\"\n\nThe release said the share was \"an increase from the previous year, when the proportion stood at 8.8 percent. Since 2019, the figure has increased by 98 percent.\" It added: \"Alberta's rate is higher than the national average, which stands at 8.0 percent.\" The report's table puts Alberta's 2025 share at 9.84 per cent.\n\nThe MEI notes that Alberta's figures count more than patients who left without being seen. The report says \"the data provided by Alberta include not only patients having left an ER without having been seen by a doctor, but also those initially seen but who left against the physician's advice before treatment was completed.\"\n\n\"Over half of patients who leave the emergency department without receiving care in Alberta are classified as priority levels 3 – which are cases that are not life-threatening but still require urgent medical attention,\" the release says.\n\n\"People attend the emergency room expecting to receive care in a reasonable time. When thousands of Albertans go home without having received treatment, it means the health care system has failed them,\" said Gerard Lucyshyn, senior economist and vice president of research at the MEI, in the release.\n\nThe MEI recommends increasing access to specialized nurse practitioner clinics, expanding pharmacists' scope of practice, and authorizing privately operated immediate-care medical centres for minor emergencies, modelled on the French system. \"For minor emergencies, the emergency room should not be the only point of entry into the healthcare system,\" Lucyshyn said.\n\nAcross nine provinces, \"out of 15,343,043 emergency room visits in 2025,\" 1,224,830 patients left without being seen by a medical professional, or 7.98 per cent, the report says. The data covered all provinces except British Columbia, the report says.",
+      "source": "Montreal Economic Institute · CTV News Calgary",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.iedm.org/wp-content/uploads/2026/12/2026-12-17-NR-AB-Leaving-ER.pdf",
+      "sources": [
+        {
+          "name": "Montreal Economic Institute, news release, \"Nearly one in ten ER visits in Alberta ended with the patient leaving without receiving care last year, MEI finds,\" Dec 17, 2026",
+          "url": "https://www.iedm.org/wp-content/uploads/2026/12/2026-12-17-NR-AB-Leaving-ER.pdf"
+        },
+        {
+          "name": "Montreal Economic Institute, \"Too Many Canadian Patients Leaving Emergency Rooms Untreated (2026)\"",
+          "url": "https://www.iedm.org/too-many-canadian-patients-leaving-emergency-rooms-untreated-2026/"
+        },
+        {
+          "name": "CTV News Calgary, \"‘System has failed them’: Report finds almost 10% of Albertans leaving ERs without receiving care,\" Dec 17, 2026, 6:36 AM MT (image source)",
+          "url": "https://www.ctvnews.ca/calgary/article/system-has-failed-them-report-finds-almost-10-of-albertans-leaving-ers-without-receiving-care/"
+        }
+      ],
+      "id": "009-09-mei-report-alberta-ers-left-without-care",
+      "image": "images/009-09-mei-report-alberta-ers-left-without-care.jpg",
+      "image_credit": "In 2025, millions of Albertans visited emergency departments across the province but hundreds of thousands left before receiving the care they sought to have. (Pexels/Saulo Zayas)"
     },
     {
       "section": "Canada",
-      "tag": "Canada · Cybersecurity · Public Safety Canada",
-      "title": "Federal government releases Action Plan to Strengthen Canadian Cyber Resilience",
-      "deck": "The plan, released Tuesday, Dec 15, 2026, in Niagara Falls, sets out measures in four areas, and the announcement came with no new funding figure.",
-      "body": "The federal government released its Action Plan to Strengthen Canadian Cyber Resilience on Tuesday, Dec 15, 2026, in Niagara Falls, Ontario, Public Safety Canada said. The release says the plan follows the Prime Minister's address in the House of Commons on Dec. 9, \"where he spoke about recent attempted cyber attacks in Canada and around the world,\" and that it \"is informed by the Communications Security Establishment Canada's (CSE) National Cyber Threat Assessment 2027–2028.\"\n\nThe release sets out four key areas:\n- **Strengthening federal cyber defences:** \"Further enhancing the security of Government of Canada networks and digital services through advanced threat detection, stronger security controls, AI-enabled tools to identify vulnerabilities and respond to threats, secure-by-design technologies and modernized cryptographic protections.\"\n- **Protecting critical infrastructure:** \"Accelerating implementation of Bill C-8 to strengthen security measures that protect essential services, including energy, telecommunications, transportation and financial systems while deepening collaboration with industry to strengthen their security and resilience.\"\n- **Strengthening collaboration across Canada:** \"Working with provincial, territorial and Indigenous partners to broaden cyber defence coverage, to strengthen information sharing and to improve preparedness, incident response and recovery - while strengthening the resilience of critical infrastructure across jurisdictions.\"\n- **Equipping Canadians to be cyber secure:** \"Providing trusted cyber threat information, practical cyber security advice and resources to help Canadians protect their personal information, recognize cyber threats and prepare for potential digital disruptions.\"\n\nThe release announces no new funding for the plan. Its quick facts say \"The National Cyber Security Strategy is supported by an initial federal investment of $37.8 million over six years to advance Canada's cyber security objectives.\" The plan document says: \"Since 2024, Canada has committed over $2B in investments related to developing sovereign computing capacity.\" Neither figure is presented as new money for the action plan.\n\nThe plan includes \"Delivering a new Critical Infrastructure Protection and Resilience Framework by March 2027 to strengthen the protection of nationally significant infrastructure.\" The plan says the framework \"will also use mandatory regulation to strengthen the resilience of systemically important technology, such as cloud services, data centres, and AI infrastructure.\" The release notes that Bill C-8, An Act Respecting Cyber Security, received royal assent on June 16, 2026, and the plan says regulations for the Critical Cyber Systems Protection Act \"are being developed with urgency for delivery in the coming months.\"\n\nOther items in the plan include deploying cyber defence systems \"across all federal government systems, including those managed by Crown corporations,\" launching a Cybercrime Action Plan, and establishing a Federal-Provincial-Territorial Critical Infrastructure Protection Ministerial Group.\n\nThe Canadian Centre for Cyber Security's \"Digital disruption checklist\" says: \"You may not be able to prevent a digital disruption, but you can prepare for one.\" Its items include \"Use strong, unique passphrases for important accounts,\" \"Keep a small amount of emergency cash in small bills,\" \"Write down important phone numbers\" and \"Create a family 'safe word' to verify urgent requests involving money or personal information.\"\n\nPublic Safety Minister Gary Anandasangaree said in the release: \"Keeping Canadians safe is our first responsibility. Canada has built one of the strongest cyber defence systems in the world and passed strong legislation to protect critical infrastructure. This Action Plan builds on that progress, but we know that cybersecurity is a shared responsibility. We will work with other governments, industry and individual Canadians to keep Canada safe and resilient.\"\n\nDefence Minister David J. McGuinty said in the release: \"Canada faces an increasingly complex cyber threat environment, and the National Cyber Threat Assessment makes clear why we must continue to strengthen our defences.\" Eleanor Olszewski, Minister of Emergency Management and Community Resilience, said: \"This Action Plan will help guide our efforts to ensure Canadians have the information and tools they need to take action today so their family and community are ready if disruptions occur.\" Finance Minister François-Philippe Champagne said: \"Canadians work hard, and they deserve to know that their finances and personal information are protected.\"",
-      "source": "Public Safety Canada · Canadian Centre for Cyber Security",
-      "date": "December 16, 2026 · checked December 16, 5:53 PM MT",
-      "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-announces-action-plan-to-strengthen-canadas-cyber-security-and-resilience.html",
+      "tag": "Canada · Trade · Singapore · Diplomacy",
+      "title": "Carney and Singapore's Lawrence Wong sign Economic Partnership Framework in Ottawa",
+      "deck": "The framework, signed Wednesday, Dec 16, 2026, is \"not legally binding,\" and Singapore says it intends to open a resident High Commission in Ottawa in 2027.",
+      "body": "Prime Minister Mark Carney and Singapore Prime Minister Lawrence Wong signed the Canada-Singapore Economic Partnership Framework in Ottawa on Wednesday, Dec 16, 2026, during Wong's visit to Ottawa on Dec. 16 and 17. The Prime Minister's Office said it was \"the first bilateral visit to Canada by a Singaporean Prime Minister since 1995.\"\n\nThe framework text, published by Global Affairs Canada, says it was \"Signed in Ottawa, Canada on the 16th day of December in the year 2026,\" and that \"This Framework is not legally binding and does not constitute or create any legal, financial or other commitments on the part of either Participant.\"\n\nThe Prime Minister's Office said the framework establishes \"a long-term roadmap for expanded cooperation between the two countries.\" It is \"structured around six pillars spanning emerging technologies, energy security, food security, two-way investment, supply chain resilience, and public service cooperation,\" the office said.\n\nSingapore's Ministry of Foreign Affairs said: \"Prime Minister Wong informed Prime Minister Carney of the Singapore Government's intention to establish a resident High Commission in Ottawa in 2027.\" The Prime Minister's Office referred to \"Singapore's intention to establish a High Commission in Canada,\" without giving a year. The Canadian Press reported that \"the Singapore government's website says it operates two honorary consulate-general offices in Canada — in Toronto and Vancouver,\" and that Singapore's non-resident envoy to Canada is based in Singapore.\n\nThe prime ministers also \"announced the substantial conclusion of the modernisation of the Canada-Singapore tax treaty,\" and \"the substantial conclusion of negotiations toward a Nuclear Cooperation Agreement to deepen collaboration on the peaceful use of nuclear energy, including on trade and scientific research,\" the Prime Minister's Office said. Neither is described as signed.\n\nThe leaders \"issued a joint statement on supply chain resilience, formalising Canada and Singapore's shared commitments to open trade and enhanced cooperation in responding to disruptions in the supply of essential goods, including food, energy, pharmaceuticals, and medical supplies,\" according to the Prime Minister's Office. The joint statement, dated Dec. 16, says the two countries \"endeavour to refrain from imposing unjustified trade barriers, restrictions, and other trade-distortive measures that would exacerbate shortages on essential goods traded between them.\"\n\nThe Prime Minister's Office also announced the launch of \"Canada's first international digital trade pilot with Singapore in 2027,\" and \"a commitment of up to $64 million from FinDev Canada to Singapore's Energy Transition Acceleration Finance Partnership to accelerate Asia's clean energy power generation,\" which it said \"will help catalyse over $260 million in additional institutional and commercial capital toward clean energy across South and Southeast Asia.\" The release does not state the currency of those figures. It also listed a memorandum of understanding between FinDev Canada and the Monetary Authority of Singapore, a memorandum of cooperation in quantum science and technologies, and \"their intention to conclude a reciprocal youth mobility arrangement.\"\n\n\"Prime Minister Carney and Prime Minister Wong reaffirmed their commitment to prioritise signing an ASEAN-Canada free trade agreement (ACAFTA) in 2027, when Singapore chairs ASEAN and Canada marks the 50th anniversary of relations with the group,\" the Prime Minister's Office said.\n\n\"In a more uncertain world, Canada and Singapore share the same ambitions: to create lasting prosperity for our businesses and workers,\" Carney said in the Prime Minister's Office release.\n\nSpeaking at their meeting in Ottawa on Dec. 16, Wong said, according to the transcript on Singapore's Prime Minister's Office site: \"This is long overdue, perhaps, but good things in life are worth waiting for, and I believe the presence here will enable us to establish closer contacts with Canada, to identify new opportunities for cooperation, and to give fresh impetus to our bilateral partnership.\"\n\nDuring his visit, Wong also met with Governor General Louise Arbour, the Prime Minister's Office said.\n\n**Background.** In 2025, Canada's bilateral merchandise trade with Singapore totalled $5 billion, up from $3.7 billion in 2024, while services trade totalled $5.6 billion, up from $5.3 billion in 2024, the Prime Minister's Office said. It said Singapore is Canada's largest source of foreign direct investment from Southeast Asia, totalling $10.4 billion in 2025, while Canadian direct investment in Singapore amounted to $34.7 billion that same year.",
+      "source": "Prime Minister of Canada · Global Affairs Canada · Singapore Ministry of Foreign Affairs · Prime Minister's Office Singapore · The Canadian Press",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/17/prime-minister-carney-launches-economic-partnership-framework",
       "sources": [
         {
-          "name": "Public Safety Canada, news release, \"Government of Canada announces action plan to strengthen Canada's cyber security and resilience,\" Dec 15, 2026",
-          "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-announces-action-plan-to-strengthen-canadas-cyber-security-and-resilience.html"
+          "name": "Prime Minister of Canada, news release, \"Prime Minister Carney launches Economic Partnership Framework with Singapore to expand trade and strengthen economic security,\" Dec 17, 2026",
+          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/17/prime-minister-carney-launches-economic-partnership-framework"
         },
         {
-          "name": "Public Safety Canada, \"Action Plan to Strengthen Canadian Cyber Resilience\"",
-          "url": "https://www.publicsafety.gc.ca/cnt/ntnl-scrt/cbr-scrt/ctn-pln-strngthn-cybr-rslnc-en.aspx"
+          "name": "Prime Minister of Canada, \"Joint statement by Prime Minister Carney and Prime Minister Wong on supply chain resilience,\" Dec 16, 2026",
+          "url": "https://www.pm.gc.ca/en/news/statements/2026/12/16/joint-statement-prime-minister-carney-and-prime-minister-wong"
         },
         {
-          "name": "Canadian Centre for Cyber Security, \"Digital disruption checklist\"",
-          "url": "https://www.cyber.gc.ca/en/guidance/digital-disruption-checklist"
+          "name": "Global Affairs Canada, \"Canada-Singapore Economic Partnership Framework\"",
+          "url": "https://www.international.gc.ca/country-pays/singapore-singapour/framework.aspx?lang=eng"
         },
         {
-          "name": "CityNews Edmonton / The Canadian Press, \"Ottawa wants Canadians to prepare for digital disruptions — here's a checklist,\" Dec 15, 2026, 1:10 PM MT, updated 1:22 PM MT (image source)",
-          "url": "https://edmonton.citynews.ca/2026/12/15/canadians-digital-disruptions-checklist/"
+          "name": "Singapore Ministry of Foreign Affairs, \"Prime Minister and Minister for Finance Lawrence Wong's Visit to Ottawa, Canada, 16 to 17 December 2026,\" Dec 17, 2026",
+          "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/prime-minister-and-minister-for-finance-lawrence-wong-s-visit-to-ottawa--canada--16-to-17-december-2026/"
+        },
+        {
+          "name": "Prime Minister's Office Singapore, \"PM Lawrence Wong at the Tête-à-Tête with Canadian PM Mark Carney (Dec 2026)\" (transcript)",
+          "url": "https://www.pmo.gov.sg/newsroom/pm-wong-at-the-tete-a-tete-with-canadian-pm-mark-carney-dec-2026/"
+        },
+        {
+          "name": "Global News / The Canadian Press, Dylan Robertson and Catherine Morrison, \"Singapore set to open high commission office in Canada,\" Dec 17, 2026, 8:38 AM MT (image source)",
+          "url": "https://globalnews.ca/news/12196286/singapore-high-commission-office-canada/"
         }
       ],
-      "id": "008-05-ottawa-cyber-resilience-action-plan",
-      "image": "images/008-05-ottawa-cyber-resilience-action-plan.jpg",
-      "image_credit": "IPhones are seen in Phoenix on May 12, 2026. (AP Photo/Dario Lopez-Mills, File) Copyright 2026 The Associated Press. All rights reserved."
-    },
-    {
-      "section": "Alberta",
-      "tag": "Alberta · Courts · Electoral boundaries",
-      "title": "Court of King's Bench sets Feb. 22, 2027 hearing for both challenges to Alberta's new electoral map",
-      "deck": "Chief Justice Kent Davidson set the date on Tuesday, Dec 15, 2026, for the separate challenges by the Alberta NDP and Public Interest Alberta. The government says it plans to ask the Court of Appeal for a reference on the boundaries.",
-      "body": "Chief Justice Kent Davidson of the Court of King's Bench in Edmonton decided on Tuesday, Dec 15, 2026, that the separate constitutional challenges by the Alberta NDP and Public Interest Alberta to Alberta's new 91-riding electoral map will be heard on Monday, Feb. 22, 2027. CBC News reported that Davidson set the date after hearing arguments from lawyers representing the Alberta New Democratic Party and Public Interest Alberta, and that lawyers representing Alberta's chief electoral officer and the Government of Alberta were also in court.\n\nThe challengers argue the process that created the 91 electoral boundaries maps was unprecedented and unconstitutional, and they want the court to throw out the Electoral Divisions Act that put the new boundaries into law, CBC News reported. None of the allegations have been tested in court, The Canadian Press reported.\n\nThe NDP and nine residents filed in Edmonton's Court of King's Bench on Friday, Dec 4, 2026, CBC News reported. In its statement on the filing, the NDP says it is asking the courts to rule that the maps implemented through Bill 40 violate Section 3 of the Canadian Charter of Rights and Freedoms, and it says it will argue that the map deprives voters of effective representation, breaks apart communities of interest and dilutes voter parity, \"all to give the UCP an electoral advantage.\" The Canadian Press reported that the NDP alleges the redrawn boundaries jeopardize Section 3 by diluting the voting power of urban residents.\n\nPublic Interest Alberta and a group of Alberta residents filed an application on Monday, Dec 7, 2026, in the Court of King's Bench of Alberta to strike down Bill 40, the Electoral Divisions Act, the organization said. It said the applicants argue that the government bypassed the legal process for redrawing Alberta's electoral boundaries and adopted a map that weakens urban and rural representation and splits communities with shared interests, infringing Albertans' right to effective representation under section 3 of the Charter. Both the NDP and Public Interest Alberta are asking that the province be forced to revert to the maps recommended by the majority of the public commission, released in March, The Canadian Press reported.\n\nChief Electoral Officer Gordon McClure wrote that \"a hearing must be held by the end of February at the latest in order for Elections Alberta to have time to prepare for the October 2027 election,\" CBC News reported. The next provincial general election is Oct. 18, 2027, according to The Canadian Press.\n\nThe government says it plans to ask the Court of Appeal for a reference on the boundaries. Government lawyer Guy Pratte said cabinet has approved reference questions for the Court of Appeal, CBC News and The Canadian Press reported. CBC News reported that the order-in-council is awaiting a signature from Alberta's lieutenant-governor before being made public, which is expected to happen on Thursday, Dec 17, 2026. CBC News also reported that Davidson said the parties could reconvene on Jan. 8, and that the government's lawyer could make an application for a stay of proceedings in the Court of King's Bench if the government wants to go straight to the Court of Appeal.\n\nNDP Leader Naheed Nenshi said in a written statement on Dec 15, 2026: \"The Alberta NDP is thankful that the courts granted our request for an urgent hearing on Feb. 22. It is critical that this case is heard as soon as possible, and we appreciate the Chief Justice's recognition of that.\" He added: \"We await the UCP government's order in council, regarding their intent to send a reference of this case to the court of appeal.\"\n\nPublic Interest Alberta executive director Brad Lafortune told reporters: \"We think that it's clear that the chief justice understands the urgency of the matter,\" and \"(We're) very happy that we're going to be getting a full hearing in the middle of February,\" CBC News reported. Davidson said, according to The Canadian Press: \"I recognize that is a very tight schedule,\"\n\nJaye Lang, spokesperson for Justice Minister Mickey Amery, said the government plans to defend the boundaries. \"We are confident that the new boundaries provide all Albertans with effective representation, and we will defend this position in court,\" Lang said, according to The Canadian Press. Lang also said the government wants \"to provide greater legal certainty on electoral boundaries ahead of the next provincial general election. We will have more to say in the coming days,\" according to CBC News.\n\n**Background.** The new map has 91 ridings, up from 87, CityNews Edmonton reported. The government \"voted down recommended map changes made by a bipartisan commission earlier this year and restarted the process with a new advisory panel,\" CityNews reported. The legislature passed Bill 40 on Nov. 25, 2026, and it received royal assent on Dec. 3, according to Public Interest Alberta. CityNews reported that the contentious areas are \"largely limited to Lethbridge and the west side of Calgary, where new maps that join urban and rural voters to form what are called hybrid ridings have been proposed.\" The government has defended hybrid ridings, saying they already exist elsewhere in the province and that they are the way of the future, CityNews reported.",
-      "source": "Alberta NDP · Public Interest Alberta · CBC News · CTV News Edmonton / The Canadian Press · CityNews Edmonton",
-      "date": "December 16, 2026 · checked December 16, 5:53 PM MT",
-      "url": "https://www.cbc.ca/news/canada/edmonton/boundaries-court-challenge-date-set-9.7463064",
-      "sources": [
-        {
-          "name": "Alberta NDP, \"An Update on Electoral Boundaries Lawsuit,\" Dec 15, 2026",
-          "url": "https://albertandp.ca/news/statement-update-on-electoral-boundaries-lawsuit"
-        },
-        {
-          "name": "Alberta NDP, \"The UCP is Cheating You Out of Fair Elections. We Need Your Help to Stop Them,\" Dec 4, 2026",
-          "url": "https://albertandp.ca/news/the-ucp-is-cheating-you-out-of-fair-elections-we-need-your-help-to-stop-them"
-        },
-        {
-          "name": "Public Interest Alberta, \"Democracy belongs to Albertans. Public Interest Alberta takes Bill 40 to court,\" Dec 7, 2026",
-          "url": "https://www.pialberta.org/pia_challenges_bill_40"
-        },
-        {
-          "name": "CBC News, Michelle Bellefontaine, \"Constitutional challenges of Alberta's electoral boundaries to be heard in February,\" Dec 15, 2026",
-          "url": "https://www.cbc.ca/news/canada/edmonton/boundaries-court-challenge-date-set-9.7463064"
-        },
-        {
-          "name": "CTV News Edmonton / The Canadian Press, Lisa Johnson, \"Alberta court to hear legal challenges over new election riding map in February,\" Dec 15, 2026, 3:08 PM MT",
-          "url": "https://www.ctvnews.ca/edmonton/article/alberta-court-to-hear-legal-challenges-over-new-election-riding-map-in-february/"
-        },
-        {
-          "name": "CityNews Edmonton, \"Expedited hearing granted in Alberta electoral map legal challenge,\" Dec 15, 2026, 1:09 PM MT (image source: file photo)",
-          "url": "https://edmonton.citynews.ca/2026/12/15/expedited-hearing-alberta-electoral-map-legal-challenge/"
-        },
-        {
-          "name": "CBC News, \"Alberta NDP asks court to overturn changes to provincial electoral boundaries map,\" Dec 4, 2026",
-          "url": "https://www.cbc.ca/news/canada/edmonton/alberta-ndp-court-electoral-boundaries-9.7449165"
-        }
-      ],
-      "id": "008-06-alberta-electoral-map-challenges-hearing-feb-22",
-      "image": "images/008-06-alberta-electoral-map-challenges-hearing-feb-22.jpg",
-      "image_credit": "Judges bench at the Edmonton Law Courts building, in Edmonton on Friday, June 28, 2019. THE CANADIAN PRESS/Jason Franson"
-    },
-    {
-      "section": "Alberta",
-      "tag": "Alberta · Electricity grid · Data centres · AESO",
-      "title": "AESO lowers the threshold for \"large data centres\" from 75 MW to 20 MW",
-      "deck": "The Alberta Electric System Operator's change took effect Friday, Dec 11, 2026, and data centres of 20 MW or more now count as large under the Data Centre Regulation.",
-      "body": "The Alberta Electric System Operator (AESO) has lowered the threshold at which a data centre counts as \"large\" under the Data Centre Regulation from 75 MW to 20 MW, effective Friday, Dec 11, 2026. The AESO says data centres ranging in size from 20 MW to 75 MW will be considered large data centres, and it defines small data centres as those with loads below 20 MW. The AESO says the developments \"do not affect non-data centre loads\".\n\nThe AESO said it made the change \"to maintain the reliability and supply adequacy of Alberta's interconnected electric system (IES) and to ensure its safe, reliable and economic operation\". It pointed to \"more than 1,400 MW of service requests for data centres below 75 MW currently in the AESO's connection process,\" and said it \"is also aware of instances where proponents reduced their project sizes to 74.9 MW to drop below the DC Reg large data centre threshold\".\n\nThe change followed a letter dated Thursday, Dec 10, 2026, from RJ Sigurdson, Alberta's Minister of Affordability and Utilities, asking the AESO to \"Review the load threshold at which data centre connections are subject to the AESO's BYOG connection process and determine whether adjustments are warranted\". BYOG stands for bring your own generation. The letter also says: \"The Government of Alberta recognizes the economic opportunities associated with Data Centre development.\"\n\nUnder the change, data centres of 20 MW to 75 MW will face the same requirements as those of 75 MW or more. The AESO says they will \"be required to reduce their demand before a reduction in demand for other electricity market participants when the AESO determines there is an inadequate supply of electricity,\" and will \"be subject to AESO data centre criteria relating to, among other things: site control …; municipal zoning approvals; financing; and the issuance of permits or water licences\". The AESO also says that if they are tethered with generation, their system access service requests will be prioritized over those of non-tethered large data centres.\n\nThe AESO says it has determined that \"the aggregate volume of proposed non-tethered large data centre load is sufficient that connecting all projects would materially impair IES Reliability and Adequacy.\" \"Until the AESO has made that determination, it will not execute any DTS contracts with non-tethered large data centre loads,\" the AESO says.\n\nFor its first bring-your-own-generation intake, the AESO says \"the bridging limit for BYOG1 will be set to 0 MW,\" and that the limit will be reconsidered for future intakes. Bridging \"allows BYOG large data centres to connect a portion of their load in advance of their tethered generation coming online,\" the AESO says, and it says bridging \"would have an unduly detrimental effect on IES Reliability and Adequacy.\"\n\nFor small data centres, those below 20 MW, the AESO says it \"will assess whether additional processes or requirements are necessary,\" and that \"Potential alternatives include the AESO further reducing the large data centre threshold to 10 MWs.\"\n\n\"The AESO plans to open its BYOG1 window on Wednesday, January 6, 2027. The window will remain open for six weeks,\" the AESO says. It says more details on the first intake's connection process \"will be released prior to January 6, 2027.\"\n\nWill Noel, a senior electricity analyst with the Pembina Institute, said, according to CBC News: \"With lowering the threshold from 75 to 20 megawatts, generally I think we're pretty happy with that.\" Noel added: \"I'm not sure what new analysis they've done just to show that [the grid] can't handle, you know, this added load right now.\" CBC News reported the AESO's changes on Wednesday, Dec 16, 2026.\n\n**Background.** The AESO's Large Load Projects page says Phase 1 of its Large Load Integration program allocated 1,200 MW, all to two projects: the Greenlight Data Centre (970 MW) and Keephills Data Centre Phase I (230 MW).",
-      "source": "Alberta Electric System Operator (AESO) · Government of Alberta · CBC News",
-      "date": "December 16, 2026 · checked December 16, 5:53 PM MT",
-      "url": "https://aeso.ca/grid/connecting-to-the-grid/large-load-projects/large-load-integration-phase-2a-byog-update-and-connection-process-changes/",
-      "sources": [
-        {
-          "name": "AESO, \"Large Load Integration Phase 2A (BYOG) Update and Connection Process Changes,\" Dec 11, 2026",
-          "url": "https://aeso.ca/grid/connecting-to-the-grid/large-load-projects/large-load-integration-phase-2a-byog-update-and-connection-process-changes/"
-        },
-        {
-          "name": "Government of Alberta, Minister RJ Sigurdson to AESO CEO Aaron Engen, \"Government Direction Regarding Data Centre Connections,\" Dec 10, 2026",
-          "url": "https://www.aeso.ca/assets/direction-letters/AESO-Direction-Letter-Data-Centre-Connections.pdf"
-        },
-        {
-          "name": "AESO, \"Large Load Projects (Data Centres)\"",
-          "url": "https://aeso.ca/grid/connecting-to-the-grid/large-load-projects/"
-        },
-        {
-          "name": "CBC News, Kylee Pedersen, \"Alberta’s grid operator changes rules for data centre applications, power demands,\" Dec 16, 2026 (image source)",
-          "url": "https://www.cbc.ca/news/canada/calgary/data-centre-aeso-electricity-grid-power-generation-9.7463450"
-        }
-      ],
-      "id": "008-07-aeso-data-centres-20-mw-large-projects",
-      "image": "images/008-07-aeso-data-centres-20-mw-large-projects.jpg",
-      "image_credit": "AESO has lowered the threshold for what qualifies as a large data centre from 75 megawatts (MW) to 20 MW. It has also made changes to the rules regarding how much power a large data centre can receive from the grid. (David Bell/CBC)"
-    },
-    {
-      "section": "Alberta",
-      "tag": "Alberta · Calgary · City Hall",
-      "title": "Calgary council selects Bill Given as next chief administrative officer, starting March 1, 2027",
-      "deck": "Given has been chief administrative officer of the Municipality of Jasper since January 2021, and interim CAO Jill Floen will continue until he assumes the role.",
-      "body": "Calgary City Council has selected Bill Given, chief administrative officer of the Municipality of Jasper since January 2021 and a former mayor of Grande Prairie, as the city's next chief administrative officer. \"Bill Given will officially assume the role on March 1, 2027,\" the City of Calgary said in a news release on Wednesday, Dec 16, 2026. \"Jill Floen will continue serving as interim CAO until Given officially assumes the role,\" the City said.\n\n\"Following a thorough recruitment process, Calgary City Council has selected Bill Given to serve as The City of Calgary's next Chief Administrative Officer (CAO),\" the release says. It says the selection follows \"the planned leadership transition announced in April 2026 and a Council-led recruitment process supported by independent executive search expertise.\"\n\nCity solicitor Jill Floen has been interim CAO since Dec. 1, 2026, after previous CAO David Duckworth stepped down, CTV News Calgary reported. CBC News reported that in April, Mayor Jeromy Farkas said city council and Duckworth \"mutually agreed\" to part ways, setting Dec. 1 as his final day on the job, and that Duckworth took city administration's top role in 2019.\n\nThe City's release says that since January 2021, Given has served as chief administrative officer of the Municipality of Jasper, and that before that he spent \"nearly 20 years on Grande Prairie City Council, including more than a decade as Mayor.\" The release lists among his Jasper record \"the establishment of Jasper's public transit system, the creation of a municipal housing corporation and leadership of the municipality through the 2024 Jasper wildfire and subsequent community recovery.\" It says he was founding CEO of the Jasper Municipal Housing Corporation, and that he holds an MA in Leadership from Royal Roads University and the CLGM designation. CBC News reported that he served on Grande Prairie council during a period when the city's population \"nearly doubled\", and that the city \"established Aquatera, which provides water services in the city's region, in 2003.\"\n\nMayor Jeromy Farkas said in the release: \"Calgary is entering an important period of growth, and we have significant work ahead of us. Bill brings municipal leadership experience and a unique understanding of both Council and Administration.\" He added: \"Council is confident that Bill has the experience and leadership needed to guide our organization, support our employees and deliver results for Calgarians.\"\n\nFarkas also said: \"I also want to thank Jill Floen for her leadership and commitment to public service during this transition,\" and \"Her experience and steady leadership have helped ensure the important work of The City continues as we prepare to welcome our new CAO.\"\n\nWard 11 Coun. Rob Ward supported the hire but said all 15 council members should vote on a new CAO, and he was not on the selection committee, CBC News reported. Ward told CBC News: \"I think it will be a good change, because we need to bring in some new ideas, a fresh perspective, and I thought the recruitment process was quite thorough,\"\n\nThe Jasper Local reported that the Municipality of Jasper said Given's final day with Jasper will be in late February. Given said, according to The Jasper Local: \"I leave Jasper with tremendous respect for this community and confidence in the municipal team of elected officials and staff that will continue the important work ahead,\" Jasper Mayor Richard Ireland said, according to The Jasper Local: \"Bill has consistently demonstrated the qualities that made him the right choice for Jasper,\"",
-      "source": "City of Calgary · CBC News · CTV News Calgary · The Jasper Local · Calgary Herald",
-      "date": "December 16, 2026 · checked December 16, 5:53 PM MT",
-      "url": "https://newsroom.calgary.ca/calgary-city-council-selects-new-chief-administrative-officer/",
-      "sources": [
-        {
-          "name": "City of Calgary Newsroom, news release, \"Calgary City Council selects new Chief Administrative Officer,\" Dec 16, 2026, 11:05 AM MT",
-          "url": "https://newsroom.calgary.ca/calgary-city-council-selects-new-chief-administrative-officer/"
-        },
-        {
-          "name": "CBC News, Andrew Jeffrey, \"Calgary hires former Grande Prairie mayor Bill Given as new chief administrative officer,\" Dec 16, 2026",
-          "url": "https://www.cbc.ca/news/canada/calgary/bill-given-cao-9.7464246"
-        },
-        {
-          "name": "CTV News Calgary, \"Calgary given a new chief administrative officer, and he'll start in March,\" Dec 16, 2026, 12:47 PM MT",
-          "url": "https://www.ctvnews.ca/calgary/article/calgary-given-a-new-chief-administrative-officer-and-hell-start-in-march/"
-        },
-        {
-          "name": "The Jasper Local, Bob Covey, \"Jasper CAO Bill Given leaving municipality for City of Calgary,\" Dec 16, 2026",
-          "url": "https://www.jasperlocal.com/2026/12/16/jasper-cao-bill-given-leaving-municipality-for-city-of-calgary/"
-        },
-        {
-          "name": "Calgary Herald, \"City of Calgary announces new chief administrative officer to replace David Duckworth,\" Dec 16, 2026, 11:32 AM MT (image source)",
-          "url": "https://calgaryherald.com/news/calgary-city-hall/bill-given-new-chief-administrative-officer-city-of-calgary/"
-        }
-      ],
-      "id": "008-08-calgary-names-bill-given-chief-administrative-officer",
-      "image": "images/008-08-calgary-names-bill-given-chief-administrative-officer.jpg",
-      "image_credit": "Bill Given will be Calgary's new chief administrative officer, the city announced on Wednesday, December 16, 2026. (Supplied image / City of Calgary)"
+      "id": "009-10-carney-singapore-economic-partnership-framework",
+      "image": "images/009-10-carney-singapore-economic-partnership-framework.webp",
+      "image_credit": "Prime Minister Mark Carney shakes hands with Singapore's prime minister Lawrence Wong during a meeting in his office on Parliament Hill in Ottawa, on Wednesday, Dec. 16, 2026. THE CANADIAN PRESS/Justin Tang"
     },
     {
       "section": "Edmonton",
-      "tag": "Edmonton · Transportation · Valley Line West LRT",
-      "title": "102 Avenue downtown has reopened to eastbound traffic after Valley Line West reconstruction",
-      "deck": "The City of Edmonton says traffic along 102 Avenue has been permanently reduced to one eastbound lane between 107 and 102 Street, and the north sidewalk between 105 and 106 Street stays closed.",
-      "body": "102 Avenue between 107 Street and 102 Street in downtown Edmonton \"has reopened to eastbound traffic following roadway reconstruction for the Valley Line West LRT project,\" the City of Edmonton said in a news release on Wednesday, Dec 16, 2026. A construction notice from Marigold Infrastructure Partners (MIP), the project's contractor, says 102 Avenue reopened on Dec. 15, 2026.\n\nThe City says the road \"fully closed to traffic in mid-March of this year.\" MIP's notice says Marigold had initiated a temporary full closure of 102 Avenue between 107 Street and 102 Street on March 16, which was anticipated to last until the end of 2026.\n\n\"Traffic along 102 Avenue has been permanently reduced to one eastbound lane between 107 and 102 Street, where a single eastbound lane continues until 97 Street,\" the City says. MIP's notice also describes one eastbound lane only between 107 Street and 102 Street.\n\nThe City says left turns will be allowed onto 107 Street, 106 Street, 105 Street, 104 Street and 103 Street, but once train testing begins, left turns will only be allowed at 107 Street.\n\n\"Pedestrian access has reopened throughout the area,\" the City says. \"However, the sidewalk on the north side of 102 Avenue between 105 Street and 106 Street will remain closed for construction of the Alex Decoteau stop. East-west pedestrian access is maintained on the south side of 102 Avenue in this area.\"\n\nMIP's notice says north/south traffic across 102 Avenue has been reopened at 106 Street, 105 Street, 104 Street, 103 Street and 102 Street. It also says 107 Street from south of 102 Avenue to 104 Avenue has been permanently reduced to one northbound lane only, and that alley access on the north side of 102 Avenue at three stretches has been permanently closed to accommodate the track alignment, replaced by \"A permanent turn-around area.\"\n\nThe City says the bike lanes were relocated to 103 Avenue in November 2025 and are scheduled to remain there until summer 2027.\n\n\"Reopening 102 Avenue to traffic marks a major milestone for the Valley Line West project, bringing it one step closer to its final permanent traffic configuration,\" said Brian Latte, the City's director for Valley Line West, in the release. \"We encourage people to come downtown and support the businesses. We recognize this work was disruptive to residents, commuters and businesses, and we appreciate everyone's patience as this transformational project is built.\"\n\n\"Marigold was pleased to reopen 102 Avenue and restore traffic on schedule,\" said Peter Schening, construction manager for MIP, in the City's release. \"While we recognize the full road closure created significant disruptions, this approach allowed us to complete the work more efficiently and shorten the overall construction period.\" He added: \"The significant weather created a challenging season, yet despite these conditions, the team completed significant work this year. The cooperation from the businesses was greatly valued and recognized by the MIP team.\"\n\n\"While roadwork along 102 Avenue is complete, construction in the area will continue until the project is finished,\" the City says. \"Valley Line West construction is expected to be complete in 2028, followed by an extensive testing and commissioning phase to ensure safety and reliability before the line opens.\"\n\nThe City's Valley Line West project page, in its \"Project Update - December 2026,\" also says 87 Avenue in west Edmonton \"has reopened to two lanes of traffic in each direction between Anthony Henday Drive and 159 Street.\"",
-      "source": "City of Edmonton · Marigold Infrastructure Partners · CityNews Edmonton · CTV News Edmonton",
-      "date": "December 16, 2026 · checked December 16, 5:53 PM MT",
-      "url": "https://data.edmonton.ca/City-Administration/Media-Releases/r9z6-7mh8",
+      "tag": "Edmonton · Military police · CFB Edmonton · Watchdog report",
+      "title": "Military police watchdog finds serious failures in probe of 2015 CFB Edmonton house fire",
+      "deck": "The Military Police Complaints Commission recommends that the Minister of National Defence direct an external review of whether military police should keep jurisdiction over serious offences such as arson or attempted murder.",
+      "body": "The Military Police Complaints Commission of Canada said on Wednesday, Dec 16, 2026, that it \"has found serious failures in the investigation of a 2015-2016 house fire on Canadian Forces Base Edmonton.\" The investigation was carried out by the Canadian Forces National Investigation Service, Western Region.\n\n\"The CFNIS WR closed the house fire investigation in 2016 without laying charges despite supporting evidence, and a possible suicide letter, suggesting that the fire had been deliberately set by the complainant's former spouse, while their three young children were in the house,\" the commission said in its release. Global News reported that the fire was on July 20, 2015.\n\nAfter a professional standards review in 2017 found the complaint \"unsubstantiated,\" the complainant asked the commission to review the case in 2018, the commission said. It asked that the criminal investigation be reopened, and a reinvestigation by a different CFNIS Western Region team, led by a seconded RCMP officer, led to charges in September 2019. In February 2023, the soldier who lived in the home was convicted. The commission said she was \"convicted on all charges.\" CBC News reported that a publication ban protecting her children's identities meant she could not be named. CTV News Edmonton and Global News reported that she was sentenced to 10 years.\n\nThe commission listed failures that included documentation, interviewing key witnesses \"including the former spouse (main suspect) and the children,\" dismissing \"gas cans and fire accelerants,\" testing delays, closing the case \"without reviewing the Fire Marshal's report,\" and not linking the possible suicide letter. The commission said it made 26 findings. Its final report is dated Nov. 30, 2026, and says 20 recommendations were made.\n\n\"This report has identified failures at multiple levels of the policing response,\" said Me Tammy Tremblay, the commission's chairperson, in the release. \"Most troubling is the fact that justice was nearly evaded, not because of a lack of evidence, but because the original investigators failed to meet the basic standards of professional competence expected of criminal investigators and supervisors.\"\n\n\"Given the catastrophic failures of the initial investigation, failures that left three children exposed to ongoing risk of harm, the MPCC recommends that the Minister of National Defence direct an external review into whether the military police should retain investigative jurisdiction over serious offences such as arson or attempted murder, or whether jurisdiction over these should be transferred to civilian police services,\" Tremblay said.\n\nThe release says \"the CFPM has accepted fewer than one-third of the MPCC's recommendations.\" The Canadian Forces Provost Marshal (CFPM) \"did agree that the initial investigation was so deficient that it did warrant a written apology,\" the release says, but \"this does not appear to have translated into the need to take important steps to prevent the recurrence of the serious failings identified by the MPCC.\" The commission also recommended \"an unequivocal apology from the CFPM and ex gratia payment be considered for the complainant and his family.\"\n\nCBC News, CTV News Edmonton and Global News named Defence Minister David McGuinty as the minister, and reported that his office couldn't immediately provide comment on Wednesday.",
+      "source": "Military Police Complaints Commission of Canada · CBC News · CTV News Edmonton · Global News",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.mpcc-cppm.gc.ca/newsroom-nouvelles/public-interest-investigations-and-hearings-enquetes-et-audiences-dinteret-public/newsroom-pii-nouvelles-eip-2016-027-final-report-rapport-final-eng.html",
       "sources": [
         {
-          "name": "City of Edmonton, news release, \"102 Avenue reopens to eastbound traffic following Valley Line West LRT reconstruction,\" Dec 16, 2026 (City media releases list)",
-          "url": "https://data.edmonton.ca/City-Administration/Media-Releases/r9z6-7mh8"
+          "name": "Military Police Complaints Commission of Canada, news release, \"Military Police Complaints Commission of Canada issues Final Report into 2015‑2016 house fire‑attempted murder investigation,\" Dec 16, 2026",
+          "url": "https://www.mpcc-cppm.gc.ca/newsroom-nouvelles/public-interest-investigations-and-hearings-enquetes-et-audiences-dinteret-public/newsroom-pii-nouvelles-eip-2016-027-final-report-rapport-final-eng.html"
         },
         {
-          "name": "City of Edmonton, \"Valley Line - West\" project page, \"Project Update - December 2026,\" last modified Dec 16, 2026, 9:23 AM MT",
-          "url": "https://www.edmonton.ca/projects_plans/transit/valley-line-west"
+          "name": "Military Police Complaints Commission of Canada, \"House Fire-Attempted Murder Public Interest Investigation (MPCC-2016-027) - Final Report,\" Nov 30, 2026",
+          "url": "https://www.mpcc-cppm.gc.ca/public-interest-investigations-and-hearings-enquetes-et-audiences-dinteret-public/house-fire-investigation-enquete-incendie-de-maison/pii-eip-2016-027-final-report-rapport-final-eng.html"
         },
         {
-          "name": "Marigold Infrastructure Partners, \"Construction Update: Reopening of 102 Avenue between 107 Street and 102 Street,\" current to Dec 15, 2026",
-          "url": "https://www.edmonton.ca/sites/default/files/public-files/documents/vlw-lrt-construction-notice-reopening-102ave.pdf"
+          "name": "CBC News, \"Watchdog calls for review of military police powers after ‘failures’ in probe of CFB Edmonton fire,\" Dec 16, 2026, 10:45 PM MT, updated 11:36 PM MT",
+          "url": "https://www.cbc.ca/news/canada/edmonton/canada-military-police-watchdog-report-edmonton-fire-9.7465051"
         },
         {
-          "name": "CTV News Edmonton, Brittany Ekelund, \"102 Ave. reopening downtown a ‘major milestone,’ city says,\" Dec 16, 2026, 11:46 AM MT (image source)",
-          "url": "https://www.ctvnews.ca/edmonton/article/102-ave-reopening-downtown-a-major-milestone-city-says/"
+          "name": "CTV News Edmonton, Karyn Mulcahy, \"‘Catastrophic failures’ in military’s investigation of attempted murder leads to call for ministerial review,\" Dec 16, 2026, 4:57 PM MT, updated 6:38 PM MT (image source)",
+          "url": "https://www.ctvnews.ca/edmonton/article/catastrophic-failures-in-militarys-investigation-of-attempted-murder-leads-to-call-for-ministerial-review/"
+        },
+        {
+          "name": "Global News, \"Botched CFB Edmonton arson probe prompts call for military police powers review,\" Dec 16, 2026, 4:43 PM MT",
+          "url": "https://globalnews.ca/news/12195583/cfb-edmonton-arson-military-police-complaints-commission/"
         }
       ],
-      "id": "008-09-102-avenue-downtown-reopens-eastbound-valley-line-west",
-      "image": "images/008-09-102-avenue-downtown-reopens-eastbound-valley-line-west.jpg",
-      "image_credit": "The intersection of 103 Street and 102 Avenue in downtown Edmonton on March 10, 2026. The city said 102 Avenue will be closed between 102 and 107 streets from March 16 until the end of 2026 for the construction of the Valley Line West LRT."
+      "id": "009-11-mpcc-report-cfb-edmonton-2015-house-fire-investigation",
+      "image": "images/009-11-mpcc-report-cfb-edmonton-2015-house-fire-investigation.jpg",
+      "image_credit": "CFB Edmonton. (Darcy Seaton/CTV News Edmonton)"
     },
     {
       "section": "Edmonton",
-      "tag": "Edmonton · Fire · Safety",
-      "title": "Fire investigators confirm charging e-scooter battery caused apartment fire near 101 Avenue and 95 Street that displaced 13, fire service says",
-      "deck": "Edmonton Fire Rescue Services says fire investigators confirmed the cause of the Wednesday, Dec 16, 2026, fire, which left no injuries and an estimated $250,000 in damage.",
-      "body": "A fire at a three-storey apartment building near 101 Avenue and 95 Street displaced 13 residents early Wednesday, Dec 16, 2026, and Edmonton Fire Rescue Services (EFRS) says fire investigators confirmed the fire was caused by an e-scooter's lithium-ion battery while it was charging.\n\n\"At 3:04 a.m. today, Edmonton Fire Rescue Services (EFRS) responded to a severe residential structure fire near 101 Avenue and 95 Street,\" EFRS said in a news release dated Dec. 16, 2026. \"Fire crews arrived within four minutes to find heavy smoke and flames engulfing a three-storey apartment building.\"\n\n\"Thirty-six firefighters across nine crews fought the blaze, bringing it under control at 3:19 a.m. and declaring it fully extinguished at 3:46 a.m.,\" EFRS said. \"While no injuries were reported, 13 residents were displaced.\" All times are MT.\n\n\"Fire investigators confirmed the fire was caused by an e-scooter's lithium-ion battery while it was charging, displacing 13 residents just days before the holidays,\" EFRS said. \"Property damage is estimated at $250,000.\"\n\n\"When a lithium-ion battery fails, it erupts into a fast-moving, toxic fire that can trap people in seconds,\" Fire Chief David Lazenby said in the release. \"13 Edmontonians are out of their homes right before the holidays because of a charging battery. We need residents to treat these batteries with extreme caution, follow all manufacturer guidelines and never leave them charging unattended or overnight.\"\n\n\"In 2026 alone, EFRS has responded to 31 lithium-ion battery fires, nearly double the 16 incidents recorded in 2025,\" the release says. \"These fires have claimed one life in Edmonton this year and caused more than $2.7 million in property damage.\"\n\n\"We have nearly doubled last year's total of lithium-ion battery fires and that is a clear warning sign for Edmonton,\" said Graeme McAlister, Deputy Fire Chief, Community Safety and Risk. \"Safe charging isn't optional. By following basic, safe-charging habits, Edmontonians can stop these fires before they start, keep families and responding firefighters out of harm's way and ultimately prevent another tragedy.\"",
-      "source": "Edmonton Fire Rescue Services · City of Edmonton",
-      "date": "December 16, 2026 · checked December 16, 5:53 PM MT",
-      "url": "https://data.edmonton.ca/City-Administration/Media-Releases/r9z6-7mh8",
+      "tag": "Edmonton · Courts · Fire",
+      "title": "Man found guilty of manslaughter and arson in fatal Edmonton apartment fire",
+      "deck": "Jason Zabos was found guilty Thursday, Dec 17, 2026, in Edmonton's Court of King's Bench, and the defence's request for a forensic assessment was granted.",
+      "body": "Jason Zabos was found guilty on Thursday, Dec 17, 2026, in Edmonton's Court of King's Bench of manslaughter and arson with disregard for human life, CTV News Edmonton reported. The case involves a fire at an Old Strathcona-area apartment building at 10745 79 Ave. NW in January 2024 that killed resident Ricardo Olivares.\n\nCTV News Edmonton reported that Zabos was \"involved in a standoff with police for eight hours when fire broke out in his suite.\" CTV News Edmonton said the fire broke out in the early morning hours of Jan. 26, 2024. CBC News reported in May 2024 that officers were dispatched around 5 p.m. on Jan. 25, and that \"negotiations continued until shortly before 1 a.m., when a fire started inside Zabo's suite.\"\n\n\"Seven residents of the Old Strathcona-area building, including a toddler, were sent to hospital,\" CTV News Edmonton reported. Olivares's body was found on April 22, 2024, CTV News Edmonton and CBC News reported. CBC News reported in 2024 that an autopsy found he \"died from smoke inhalation with the manner of death being a homicide.\"\n\nCTV News Edmonton reported that an eviction order had been granted against Zabos seven days before the fire broke out, and that the court heard Zabos had made a social media post several days before the fire threatening to burn down the building with his neighbours inside.\n\nZabos took the stand in his own defence and testified that his cat had started the fire by knocking over a lithium-ion battery, CTV News Edmonton reported. A fire investigator testified that there was no evidence the fire had been started by a lithium-ion battery, CTV News Edmonton reported.\n\n\"Immediately after the verdict was read, the defence requested a forensic assessment, and the request was granted,\" CTV News Edmonton reported. \"A forensic assessment is a court-ordered psychiatric or mental health assessment most commonly used to determine if a person can be deemed criminally responsible. The assessment will be performed at Alberta Hospital,\" CTV News Edmonton reported.",
+      "source": "CTV News Edmonton · CBC News",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.ctvnews.ca/edmonton/article/man-found-guilty-of-manslaughter-in-fatal-edmonton-apartment-building-fire/",
       "sources": [
         {
-          "name": "City of Edmonton / Edmonton Fire Rescue Services, news release, \"EFRS issues urgent warning after lithium-ion battery fire displaces 13 residents,\" Dec 16, 2026 (City media releases list)",
-          "url": "https://data.edmonton.ca/City-Administration/Media-Releases/r9z6-7mh8"
+          "name": "CTV News Edmonton, Karyn Mulcahy, \"Man found guilty of manslaughter in fatal Edmonton apartment building fire,\" Dec 17, 2026, 10:23 AM MT, updated 11:16 AM MT (image source)",
+          "url": "https://www.ctvnews.ca/edmonton/article/man-found-guilty-of-manslaughter-in-fatal-edmonton-apartment-building-fire/"
         },
         {
-          "name": "CTV News Edmonton, Karyn Mulcahy, \"Lithium-ion battery fire displaces 13 Edmontonians 9 days before Christmas,\" Dec 16, 2026, first published 6:42 AM MT, updated 1:32 PM MT (image source)",
-          "url": "https://www.ctvnews.ca/edmonton/article/boyle-street-apartment-evacuated-for-fire-response/"
+          "name": "CBC News, \"Body of 70-year-old Edmonton man found in building wreckage, 3 months after fire,\" May 3, 2024",
+          "url": "https://www.cbc.ca/news/canada/edmonton/body-of-70-year-old-edmonton-man-found-in-building-wreckage-3-months-after-fire-1.7193896"
         }
       ],
-      "id": "008-10-lithium-ion-battery-fire-apartment-95-street-displaces-13",
-      "image": "images/008-10-lithium-ion-battery-fire-apartment-95-street-displaces-13.jpg",
-      "image_credit": "Edmonton firefighters work at River Quarters Apartments at 10155 95 St. the morning of Dec. 16, 2026. (Evan Klippenstein / CTV News Edmonton)"
-    },
-    {
-      "section": "Edmonton",
-      "tag": "Edmonton · Health care · Courts · Fatality inquiry",
-      "title": "Hearings end at fatality inquiry into Prashant Sreekumar's death, with some participants seeking more health-care space",
-      "deck": "The hearings wrapped up Tuesday, Dec 15, 2026, and Justice Randal Brandt will prepare a report that could include recommendations.",
-      "body": "Hearings at the fatality inquiry into the death of 44-year-old Prashant Sreekumar, who died at the Grey Nuns Community Hospital on Dec. 22, 2025, wrapped up on Tuesday, Dec 15, 2026, after seven days of witness testimony and lawyer submissions in October and December, CBC News reported. CBC News reported that Sreekumar waited eight hours in the emergency room with chest pain before he collapsed.\n\nSome participants said the government and health authorities should build more hospital and continuing care space, immediately add health professional training seats and provincially co-ordinate the flow of Alberta patients through health systems, CBC News reported. Justice Randal Brandt of the Alberta Court of Justice will prepare a report that could include recommendations, CBC News reported. CBC News noted that Brandt's role does not include finding fault or placing blame for a person's death, and the Government of Alberta says fatality inquiry reports can't make any findings of legal responsibility.\n\nCBC News reported that a forensic pathologist testified Sreekumar died from an acute ascending aortic dissection, a tear in the aorta, the major blood vessel leaving the heart, that requires immediate surgery. The inquiry heard, for example, that a patient with Sreekumar's triage score should have been seen by a doctor within 15 minutes, CBC News reported. CBC News also reported that health-care workers on shift at the Grey Nuns emergency room on the day Sreekumar died described a particularly chaotic day, with multiple patients requiring resuscitation and almost all emergency department beds taken by patients waiting for a hospital admission.\n\nThe Alberta Medical Association's lawyer, Patrick Nugent, raised funding for Covenant Health, which operates the Grey Nuns, \"to staff health-care workers on weekends that would allow the hospital to discharge patients sooner,\" and \"funding care teams to monitor the patients waiting in the ER for a ward bed,\" CBC News reported. Nugent said, according to CBC News, referring to the cancelled south Edmonton hospital project: \"One thing that may have provided some relief was discarded.\" CBC News also reported that Nugent said although it may be tempting to classify Sreekumar's death as an unavoidable tragedy, it would be a mistake to disregard the role of health-care system problems. Covenant Health's lawyer asked for expansion \"not just in hospitals and continuing care, but in mental health and addictions, primary care, and virtual access to care,\" CBC News reported.\n\nSreekumar's widow, Niharika Sreekumar, spoke by videoconference on Tuesday, Dec 15. \"I would love to see the walking of the talk that has happened here,\" she said, according to CBC News. \"If this could happen to my family, this could happen to anybody,\" she said. \"We are all very fragile.\" She told the court her middle child said: \"I still cannot believe that daddy's not coming home.\" CBC News reported that she asked the judge to include timelines for any agencies to act upon his recommendations, and questioned whether Alberta's auditor general could follow up on any progress.\n\nDr. Heidi Fell, president of the Alberta Medical Association, who did not directly participate in the inquiry, told CBC News: \"They don't want to make patients wait,\" and \"And they struggle to work in environments where waiting is the norm. Doctors don't like feeling that they're not providing care to the best of their ability.\"\n\nMaddison McKee, press secretary to Hospital and Surgical Health Services Minister Adriana LaGrange, said in a Tuesday email that the government took the \"unprecedented step\" of ordering an immediate fatality inquiry, and pointed to the triage liaison physician program, \"which began in some emergency rooms last month,\" CBC News reported. \"We remain committed to learning from these reviews,\" McKee wrote.\n\nBefore Sreekumar's death, the province announced plans for new inpatient towers at the Grey Nuns and Misericordia hospitals, and \"The government has yet to provide a timeline for when construction could begin on those expansions,\" CBC News reported.\n\n**Background.** The inquiry began on Monday, Oct. 19, 2026, and was scheduled to last for one week in October and another in December, CBC News reported. Sreekumar was a father of three who died on Dec. 22, 2025, after seeking care for chest pain, CBC News reported.",
-      "source": "CBC News · Government of Alberta",
-      "date": "December 16, 2026 · checked December 16, 5:53 PM MT",
-      "url": "https://www.cbc.ca/news/canada/edmonton/prashant-sreekumar-death-fatality-inquiry-recommendations-health-hospital-9.7463185",
-      "sources": [
-        {
-          "name": "CBC News, Janet French, \"Fatality inquiry participants want judge to recommend provincial expansion of health-care spaces,\" Dec 15, 2026, 6:35 PM MT, updated Dec 16, 5:27 AM MT",
-          "url": "https://www.cbc.ca/news/canada/edmonton/prashant-sreekumar-death-fatality-inquiry-recommendations-health-hospital-9.7463185"
-        },
-        {
-          "name": "CBC News, Jesmeen Gill, \"Fatality inquiry begins into man's death after long wait in Edmonton ER,\" Oct 19, 2026",
-          "url": "https://www.cbc.ca/news/canada/edmonton/fatality-inquiry-edmonton-emergency-room-9.7387873"
-        },
-        {
-          "name": "Government of Alberta, \"Fatality inquiries\"",
-          "url": "https://www.alberta.ca/fatality-inquiries"
-        },
-        {
-          "name": "CTV News Edmonton, Amanda Anderson and Karyn Mulcahy, \"Not enough beds to clear ER, fatality inquiry in emergency room death hears,\" Dec 14, 2026, 4:24 PM MT (image source)",
-          "url": "https://www.ctvnews.ca/edmonton/article/not-enough-beds-to-clear-er-fatality-inquiry-in-emergency-room-death-hears/"
-        }
-      ],
-      "id": "008-11-sreekumar-fatality-inquiry-health-care-space-recommendations",
-      "image": "images/008-11-sreekumar-fatality-inquiry-health-care-space-recommendations.jpg",
-      "image_credit": "Prashanth and Niharika Sreekumar in an undated photo. (Varinder Bhullar)"
-    },
-    {
-      "section": "Edmonton",
-      "tag": "Edmonton · Health care · Diabetes care",
-      "title": "Misericordia diabetes clinic plans to move to Stelmach Community Health Centre in Mill Woods this spring",
-      "deck": "Covenant Health says current Misericordia clinic patients will move with the clinic, so they won't need a new referral or go on a waitlist, and a firm date has not yet been set.",
-      "body": "The Diabetes Services Clinic at the Misericordia Community Hospital has plans to relocate and join the Centre for Diabetes Care at the Stelmach Community Health Centre in Mill Woods this spring, Covenant Health said in a news release dated Tuesday, Dec 15, 2026. \"Planning is still underway, and a firm date has not yet been set,\" Covenant Health said.\n\n\"Current MCH clinic patients will move with the clinic, so they won't need a new referral or go on a waitlist,\" Covenant Health said. \"Covenant Health will contact patients directly before anything changes about where or when they are seen.\"\n\nCovenant Health said bringing the two clinics together will create a larger, more integrated team, and will allow outpatient diabetes services to grow with demand. It said the move frees up much-needed space at Misericordia Community Hospital that can be used to support services that need to be provided in a hospital. \"The move is part of a larger shift to bring ambulatory care into the community at Stelmach Community Health Centre,\" Covenant Health said.\n\n\"The Centre for Diabetes Care opened at Stelmach Community Health Centre in September 2025, when Diabetes Services relocated from the Grey Nuns Community Hospital,\" Covenant Health said. The Stelmach centre is home to about 20 outpatient clinics and services, and Covenant Health's location page describes it as a health and wellness hub for people in southeast Edmonton. The centre is at 7319 29 Avenue NW.\n\nPatients with questions can contact the Misericordia Community Hospital Diabetes Services Clinic at 780-735-2824, Covenant Health said.",
-      "source": "Covenant Health",
-      "date": "December 16, 2026 · checked December 16, 5:53 PM MT",
-      "url": "https://covenanthealth.ca/news-and-events/news/diabetes-care-expanding-at-stelmach-community-health-centre",
-      "sources": [
-        {
-          "name": "Covenant Health, Kessia Kopecky, \"Diabetes care expanding at Stelmach Community Health Centre,\" Dec 15, 2026",
-          "url": "https://covenanthealth.ca/news-and-events/news/diabetes-care-expanding-at-stelmach-community-health-centre"
-        },
-        {
-          "name": "Covenant Health, \"Stelmach Community Health Centre\" location page",
-          "url": "https://covenanthealth.ca/locations/stelmach-community-health-centre"
-        },
-        {
-          "name": "CTV News Edmonton, CTVNewsEdmonton.ca Staff, \"Misericordia Diabetes Clinic moving to south Edmonton,\" Dec 16, 2026, 11:20 AM MT (image source)",
-          "url": "https://www.ctvnews.ca/edmonton/article/misericordia-diabetes-clinic-moving-to-south-edmonton/"
-        }
-      ],
-      "id": "008-12-misericordia-diabetes-clinic-moving-stelmach-community-health-centre",
-      "image": "images/008-12-misericordia-diabetes-clinic-moving-stelmach-community-health-centre.jpg",
-      "image_credit": "A file photo of the Stelmach Community Health Centre in Mill Woods. (CTV News Edmonton)"
+      "id": "009-12-zabos-guilty-manslaughter-arson-edmonton-apartment-fire",
+      "image": "images/009-12-zabos-guilty-manslaughter-arson-edmonton-apartment-fire.jpg",
+      "image_credit": "Smoke rises from 10745 79 Ave. NW in Edmonton on Jan. 26, 2024, after a fire that started while police were carrying out a court order. (CTV News Edmonton / Cam Wiebe)"
     },
     {
       "section": "Alberta",
-      "tag": "Alberta · Cybersecurity · Government of Alberta · Update",
-      "title": "Alberta says some personal information of Albertans was accessed in cybersecurity incident",
-      "deck": "Technology and Innovation Minister Nate Glubish posted the statement on Wednesday, Dec 16, 2026, two days after saying \"at this time, there is no evidence confirming that Albertans' information was breached.\"",
-      "body": "The Government of Alberta says some personal information of Albertans was accessed in a cybersecurity incident involving its information technology systems. Technology and Innovation Minister Nate Glubish posted a statement on X on Wednesday, Dec 16, 2026, at 2:37 PM MT.\n\n\"The Government of Alberta is investigating and responding to a cybersecurity incident involving our information technology systems,\" Glubish wrote. \"We are working to assess the full scope and impact of this incident and are aware that, unfortunately, some personal information of Albertans was accessed.\"\n\n\"Protecting Albertans' personal information and ensuring the security of government systems and services are of the utmost importance to the Government of Alberta,\" he wrote. \"We will notify the affected individuals and provide clear guidance on how they can protect themselves.\"\n\n\"Since becoming aware of this incident, we have taken proactive steps to protect privacy and secure government systems,\" the statement says. It adds: \"Our immediate focus remains on mitigating vulnerabilities and taking the appropriate steps to protect Albertans' personal information. Further updates will be provided as appropriate.\"\n\nGlubish did not say how many people have been affected or provide details on the information accessed, Global News reported, citing The Canadian Press.\n\nTwo days earlier, on Monday, Dec 14, 2026, Glubish said in a media statement: \"I want to be clear, at this time, there is no evidence confirming that Albertans' information was breached,\" according to CTV News Calgary and Palliser Post.\n\nGlubish's Wednesday statement comes after a group calling itself Azur claimed online over the weekend that it had stolen a cache of government data and had made it available to the public, Global News reported. The statement does not mention Azur. The province has not said whether the incident is linked to the Azur Group claim.\n\nOn Wednesday morning, before Glubish's post, Premier Danielle Smith spoke about cyber threats in general at a news conference in Medicine Hat, Global News reported. \"There's a lot of legacy systems all over the world that have vulnerabilities, and I'm very confident that we're at the forefront of patching that so that there isn't any access into our systems,\" Smith said, according to the Edmonton Sun. She also said, according to CTV News Edmonton: \"I think we're well ahead of most other jurisdictions. We do have a cyber team that I've given awards to year after year for the work that they've done,\"\n\nSmith added, according to CTV News Edmonton: \"We are concerned that we continue to face these kinds of threats,\" and \"The tools keep getting more and more sophisticated, so we've got to keep up.\"\n\n**Background.** A group calling itself Azur Group claims it stole 523 gigabytes of Alberta government data, CTV News Calgary reported on Dec. 14. The claim is the group's and is unverified.",
-      "source": "Nate Glubish (X) · Global News / The Canadian Press · CTV News Edmonton · Edmonton Sun · CTV News Calgary · Palliser Post",
-      "date": "December 16, 2026 · checked December 16, 5:53 PM MT",
-      "url": "https://x.com/nateglubish/status/2133300441123623409",
+      "tag": "Alberta · Economy · Fuel tax · Affordability",
+      "title": "Alberta extends 13-cent fuel tax holiday through March 31, 2027, overriding oil-price formula",
+      "deck": "Finance Minister Jason Nixon announced the three-month extension in Edmonton Thursday, Dec 17, 2026, saving Albertans an estimated $375 million even though oil prices averaged US$82.37 a barrel.",
+      "body": "Alberta is extending its full 13-cent-per-litre provincial fuel tax suspension on gasoline and diesel for three more months, from Jan. 1 through March 31, 2027, overriding its own legislated oil-price formula.\n\nPresident of Treasury Board and Minister of Finance Jason Nixon announced the extension at a news conference in Edmonton on Thursday, Dec 17, 2026. The current suspension began Oct. 1, 2026, and was set to expire at the end of December. Under the extension, the provincial fuel tax remains at $0.000 per litre on all grades of gasoline and diesel; Alberta's official fuel tax rate table shows marked gasoline and marked diesel are also set at $0.00 per litre, while aviation fuel ($0.015 per litre), motive liquefied petroleum gas ($0.094 per litre) and locomotive fuel ($0.065 per litre) remain taxed.\n\nUnder Alberta's quarterly fuel tax formula, rates are set using the 20-trading-day average price of West Texas Intermediate (WTI) oil in U.S. dollars. A full pause requires WTI to average US$90 per barrel or more, while an average between US$80 and US$84.99 triggers a 9-cent-per-litre tax. During the Nov. 17 to Dec. 15, 2026 review window, WTI averaged US$82.37 per barrel, which would normally have triggered a 9-cent-per-litre tax on Jan. 1, 2027.\n\nThe province is overriding its formula because of Alberta's projected $8.5-billion surplus for 2026-27, which Nixon cited as a big reason for extending the relief, announced in the early-November second-quarter fiscal update — a swing from the $9.4-billion deficit originally forecast in February 2026, CBC News and The Canadian Press reported.\n\n\"When the books are in good shape, Albertans should see those benefits. With Alberta now in a solid surplus position, we can continue making responsible decisions that keep Alberta strong for generations, while also helping Albertans pay less and save more today,\" Nixon said in a Government of Alberta news release.\n\nPremier Danielle Smith said in the release: \"Extending this tax relief lets families and businesses decide what matters most this winter, whether that's a little extra for the holidays or a little more room to plan for the year ahead.\"\n\nThe province said the three-month extension will save Albertans an additional $375 million, matching the $375 million saved between Oct. 1 and Dec. 31, 2026, for a six-month total of $750 million. The release estimates households will save up to $130 over the next three months, and noted Alberta averaged 117.0 cents per litre for retail gasoline on Dec. 15, compared with a 144.6-cent Canadian average.\n\nAlberta NDP finance critic Court Ellingson accused the UCP of ignoring its own legislation ahead of the October 2027 provincial election, The Canadian Press reported. \"This UCP government ignored the fact that Albertans are facing an affordability crisis and our calls for gas tax relief for months,\" Ellingson said in a statement. \"Under the UCP, auto insurance rates have doubled and they are doing nothing to lower the cost of groceries or soaring utility bills.\"\n\nRichard Masson, former CEO of the Alberta Petroleum Marketing Commission, told CTV News Edmonton: \"It's interesting that they're doing it, even though their own rules would say that (the tax) should go to nine cents,\" adding, \"But it's also an election year, so it looks like it's doing a little bit of both.\"\n\nThe next WTI review window runs from Feb. 16 to March 15, 2027, for the quarter starting April 1, 2027, the province said. CTV News Edmonton noted that federal fuel excise tax relief runs through Jan. 31, 2027, with half the federal rate returning Feb. 1 and the full rate returning April 1, 2027.",
+      "source": "Government of Alberta · CBC News Edmonton · CTV News Edmonton · Global News / The Canadian Press · CityNews Edmonton / The Canadian Press",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.alberta.ca/release.cfm?xID=983063466D9C0-0551-8E96-8C003E04B7B0FD48",
       "sources": [
         {
-          "name": "Nate Glubish (@nateglubish) on X, statement on a cybersecurity incident, Dec 16, 2026, 2:37 PM MT",
-          "url": "https://x.com/nateglubish/status/2133300441123623409"
+          "name": "Government of Alberta, news release, \"Albertans continue to fuel up for less,\" Dec 17, 2026",
+          "url": "https://www.alberta.ca/release.cfm?xID=983063466D9C0-0551-8E96-8C003E04B7B0FD48"
         },
         {
-          "name": "Global News / The Canadian Press, Jack Farrell, \"Some personal info accessed in Alberta government cybersecurity breach,\" Dec 16, 2026, 4:08 PM MT",
-          "url": "https://globalnews.ca/news/12195530/alberta-government-cyberattack/"
+          "name": "Government of Alberta, \"Tax, levy, and prescribed interest rates\" (Fuel tax rates table)",
+          "url": "https://www.alberta.ca/about-tax-levy-rates-prescribed-interest-rates#fuel"
         },
         {
-          "name": "CTV News Edmonton, Brittany Ekelund, \"Province confirms cybersecurity breach hours after Smith says Alberta ‘at the forefront’ of patching,\" Dec 16, 2026, 3:26 PM MT, updated 4:09 PM MT",
-          "url": "https://www.ctvnews.ca/edmonton/article/province-confirms-cybersecurity-breach-hours-after-smith-says-alberta-at-the-forefront-of-patching/"
+          "name": "CBC News Edmonton, \"Alberta government extending fuel tax relief through March 2027,\" Dec 17, 2026, 3:26 PM MT (image source)",
+          "url": "https://www.cbc.ca/news/canada/edmonton/alberta-government-extending-fuel-tax-relief-through-march-2027-9.7466269"
         },
         {
-          "name": "Edmonton Sun, Matthew Black, \"Personal information accessed in Alberta government cybersecurity attack,\" Dec 16, 2026",
-          "url": "https://edmontonsun.com/edmonton-news/alberta-politics/personal-information-accessed-in-alberta-government-cybersecurity-attack"
+          "name": "CTV News Edmonton, \"Albertans to see relief at the pumps for another 3 months,\" Dec 17, 2026, 3:08 PM MT",
+          "url": "https://www.ctvnews.ca/edmonton/article/albertans-to-see-relief-at-the-pumps-for-another-3-months/"
         },
         {
-          "name": "CityNews Edmonton / The Canadian Press, \"Alberta government says some personal information accessed in cybersecurity breach,\" Dec 16, 2026, 3:46 PM MT (image source)",
-          "url": "https://edmonton.citynews.ca/2026/12/16/alberta-cybersecurity-breach/"
+          "name": "Global News / The Canadian Press, \"Alberta extends fuel tax holiday for 3 more months,\" Dec 17, 2026, 1:35 PM MT, updated 1:48 PM MT",
+          "url": "https://globalnews.ca/news/12196919/alberta-fuel-tax-extension/"
         },
         {
-          "name": "CTV News Calgary, \"‘No evidence of data breach’: Alberta minister responds to government data theft claims,\" Dec 14, 2026, 1:33 PM MT",
-          "url": "https://www.ctvnews.ca/calgary/article/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/"
-        },
-        {
-          "name": "Palliser Post, \"Alberta government finds no evidence of breach after extortion group claims 523 GB of data,\" Dec 14, 2026",
-          "url": "https://www.palliserpost.news/alberta-government-finds-no-evidence-of-breach-after-extortion-group-claims-523-gb-of-data/"
+          "name": "CityNews Edmonton / The Canadian Press, Lisa Johnson, \"Alberta to renew gas tax holiday for three more months,\" Dec 17, 2026, 1:36 PM MT",
+          "url": "https://edmonton.citynews.ca/2026/12/17/alberta-to-renew-gas-tax-holiday-for-three-more-months/"
         }
       ],
-      "id": "008-13-alberta-confirms-cybersecurity-breach-personal-info",
-      "image": "images/008-13-alberta-confirms-cybersecurity-breach-personal-info.jpg",
-      "image_credit": "The Alberta Legislature is seen in Edmonton, Thursday, Oct. 31, 2024. THE CANADIAN PRESS/Jason Franson"
+      "id": "009-13-alberta-extends-fuel-tax-holiday-march-2027",
+      "image": "images/009-13-alberta-extends-fuel-tax-holiday-march-2027.jpg",
+      "image_credit": "Minister of Finance Jason Nixon announced Thursday that the province would be extending its fuel tax relief. Albertans will continue to save 13 cents per litre at the pump through the end of March. (Bob Grieve/CBC News)"
+    },
+    {
+      "section": "Edmonton",
+      "tag": "Edmonton · Provincial highways · Edmonton Elks · City of Champions",
+      "title": "Province unveils first of four 'City of Champions' signs on Gateway Boulevard",
+      "deck": "Each provincial sign costs $2,500, and Transportation Minister Devin Dreeshen said the other three will be in place at Edmonton's highway entrances before Christmas.",
+      "body": "The Alberta government unveiled the first of four provincial \"Welcome to Edmonton / City of Champions\" signs on Gateway Boulevard, just outside Edmonton's southern edge, on Thursday morning, Dec 17, 2026.\n\nTransportation and Economic Corridors Minister Devin Dreeshen, Tourism and Sport Minister Andrew Boitchenko and Edmonton Elks head coach Mark Kilam gathered Thursday morning on Gateway Boulevard to unveil the sign, CTV News Edmonton and The Canadian Press reported. Former Edmonton Oilers head coach Craig MacTavish also attended the unveiling, CTV News Edmonton reported. The Edmonton Sun reported that the sign will greet northbound motorists as they pass the 41 Avenue SW exit on Gateway Boulevard.\n\nDreeshen said each of the four signs costs $2,500 and that the other three will be in place before Christmas, CBC News reported. The signs will cover the west, east, north and south entrances to the city, the Edmonton Sun reported; exact locations for the other three signs were not announced.\n\nBelow the main \"Welcome to Edmonton / City of Champions\" sign is a bar reading \"Edmonton Elks 2026,\" commemorating the CFL team's 2026 Grey Cup win last month, The Canadian Press and Edmonton Sun reported. A blank bar underneath could be used for future champions, the Sun reported.\n\n\"There are so many ways that people can be champions,\" Dreeshen said, according to CTV News Edmonton. \"Any Edmontonian, any Albertan can be a champion in their own life, and this really means a lot to so many people.\"\n\n\"It's about being champions for the community,\" Kilam told reporters, according to CTV News Edmonton. \"You want to be proud as an Edmontonian of where you live. Having an identity and something that you can get behind does that.\"\n\n\"Nothing is a better uniter than championships and success, and the Elks have given us the blueprint,\" MacTavish said, according to CTV News Edmonton.\n\nThe signs are provincial, not city signs, installed after the City of Edmonton declined to commit to public displays, CBC News reported. Speaking to reporters later at City Hall, Mayor Andrew Knack called the signs exciting and said: \"Great we got that out of the way. Now, let's get on to some of the real serious business that we need to work on,\" according to CBC News.\n\n**Background.** The original \"City of Champions\" signs were installed at seven entrances in 1988, CTV News Edmonton reported, and were removed in 2015 after Edmonton city council voted to drop the slogan. In 2015, CBC News reported that many councillors called the slogan outdated. Calls to restore the slogan were reignited after the Elks' 2026 Grey Cup win, and Dreeshen announced on Nov. 19, 2026, that the province would install new highway signs.",
+      "source": "CBC News · CTV News Edmonton · CityNews Edmonton / The Canadian Press · Edmonton Sun",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.cbc.ca/news/canada/edmonton/city-champions-signs-return-9.7465825",
+      "sources": [
+        {
+          "name": "CBC News, Emily Rae Pasiuk, \"'City of Champions' signs return to Edmonton after more than a decade,\" Dec 17, 2026, 4:30 PM MT",
+          "url": "https://www.cbc.ca/news/canada/edmonton/city-champions-signs-return-9.7465825"
+        },
+        {
+          "name": "CTV News Edmonton, \"City of Champions slogan returns to Edmonton with new sign after Grey Cup win,\" Dec 17, 2026, 1:13 PM MT",
+          "url": "https://www.ctvnews.ca/edmonton/article/city-of-champions-slogan-returns-to-edmonton-with-new-sign-after-grey-cup-win/"
+        },
+        {
+          "name": "CityNews Edmonton / The Canadian Press, \"City of Champions slogan returns to Edmonton with new sign to greet motorists,\" Dec 17, 2026, 3:09 PM MT (image source)",
+          "url": "https://edmonton.citynews.ca/2026/12/17/city-of-champions-slogan-returns/"
+        },
+        {
+          "name": "Edmonton Sun, Steven Sandor, \"Dreeshen, Elks, Oilers alumni unveil City of Champions sign,\" Dec 17, 2026",
+          "url": "https://edmontonsun.com/edmonton-news/dreeshen-elks-oilers-alumni-unveil-city-of-champions-sign"
+        },
+        {
+          "name": "CBC News, \"'City of Champions' to be removed from welcome signs,\" Apr 28, 2015",
+          "url": "https://www.cbc.ca/news/canada/edmonton/city-of-champions-to-be-removed-from-welcome-signs-1.3053096"
+        }
+      ],
+      "id": "009-14-city-of-champions-sign-unveiled-gateway-boulevard",
+      "image": "images/009-14-city-of-champions-sign-unveiled-gateway-boulevard.jpg",
+      "image_credit": "Edmonton Elks head coach Mark Kilam, flanked by team cheerleaders, holds the Grey Cup in front of the new City of Champions sign, on the Queen Elizabeth II highway entrance into Edmonton, on Thursday, Dec. 17, 2026. THE CANADIAN PRESS/John Ulan"
+    },
+    {
+      "section": "Canada",
+      "tag": "Canada · Aviation · WestJet · Travel",
+      "title": "WestJet cutting 4.5 per cent of flights from January to April 2027",
+      "deck": "The Calgary-based airline cites higher jet fuel costs and federal loans to competing carriers; it has not named which routes will be affected.",
+      "body": "Calgary-based WestJet is cutting 4.5 per cent of its flights between Jan. 11 and April 24, 2027, compared with the same period in 2026, citing higher jet fuel costs and federal loans to smaller Canadian rivals.\n\nReuters reported that the reduction equates to 3.3 per cent fewer available seat miles. WestJet has not disclosed the total number of flights being removed or named which routes will be affected, and no Calgary, Edmonton or Alberta routes have been identified as part of the reduction.\n\nIn an emailed statement to Reuters, WestJet said: \"These decisions reflect the realities of materially higher fuel costs and a competitive environment in which government funding for certain airlines continues to create an uneven playing field.\"\n\nIn a separate emailed statement to Daily Hive, a WestJet spokesperson said those pressures \"have led WestJet to make targeted adjustments to marginal flights,\" adding: \"The adjustments are being made now so WestJet can plan its schedule responsibly and give affected guests as much notice as possible.\" WestJet told Global News that cutting flights allows it to \"focus capacity on the markets where it is best positioned to compete effectively in an increasingly challenging operating environment.\"\n\nGlobal News, CityNews Edmonton, Reuters and Daily Hive all linked elevated jet fuel prices to the war in Iran. Global News noted that Statistics Canada's inflation report, released Monday, Dec 14, 2026, said jet fuel prices remained elevated in November and air transportation prices rose 26 per cent year over year.\n\nIn June 2026, the federal government introduced the Liquidity for Airline Sector Resilience facility through the Canada Enterprise Emergency Funding Corporation (CEEFC), allowing eligible airlines to apply for up to $150 million in repayable support, CityNews Edmonton reported. CityNews reported that, according to CEEFC, Air Transat, Porter Airlines, Flair Airlines and Air North used the program. Reuters reported that Ottawa provided a combined C$626 million in loans this year through two programs to Air Transat, Porter Airlines and Flair Airlines.\n\nWestJet and Air Canada declined the federal loans. In its statement to CityNews Edmonton, WestJet said it has \"sufficient liquidity\" and does not need a government loan: \"Such loans would only increase WestJet's debt and would ultimately need to be repaid.\" It added: \"By contrast, airlines that are structurally unprofitable may receive government loans that they are unable to repay, leaving taxpayers to absorb the losses. We have already seen this happen with pandemic-era airline loans, effectively converting government lending into subsidies.\"\n\nA Canadian finance department official told Reuters the loan program was introduced in June to ensure a competitive airline sector and help carriers \"manage exceptional fuel-cost pressures\" following the war in Iran.\n\nA WestJet spokesperson told Global News in an email: \"The capacity adjustments announced apply to the January to April flying period. WestJet is still finalizing its summer schedule and expects to share details in mid-January.\"\n\nElsewhere in the industry, Air Transat reported a fiscal 2026 net loss of $357.9 million on Thursday, citing \"an unprecedented jet fuel crisis,\" Global News reported. Air Canada spokesperson Sean Davidson told Global News in an email Thursday that Air Canada \"had proactively removed more than two points of planned capacity from the first quarter of 2027\" in response to higher fuel costs, while still offering \"approximately three per cent more seats available for sale in the first quarter of 2027 compared to the same period in 2026.\"",
+      "source": "Global News · CityNews Edmonton · Reuters · Daily Hive",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://globalnews.ca/news/12196830/air-transat-earnings-jet-fuel-costs/",
+      "sources": [
+        {
+          "name": "Global News, Saba Aziz, with files from Rachel Morgan, \"WestJet says it will cut 4.5 per cent of its flights in early 2027,\" Dec 17, 2026, 1:31 PM MT, updated 2:58 PM MT",
+          "url": "https://globalnews.ca/news/12196830/air-transat-earnings-jet-fuel-costs/"
+        },
+        {
+          "name": "CityNews Edmonton, Dilshad Burman, \"WestJet reducing flights from January to April, 2027,\" Dec 17, 2026, 3:32 PM MT (image source)",
+          "url": "https://edmonton.citynews.ca/2026/12/17/westjet-reducing-flights-from-january-to-april-2027/"
+        },
+        {
+          "name": "Reuters via Yahoo Finance, Allison Lampert and Rajesh Kumar Singh, \"Exclusive-Canada's WestJet to cut flights, citing fuel costs and government loans to rivals,\" Dec 17, 2026, 5:02 AM MT",
+          "url": "https://finance.yahoo.com/economy/policy/articles/exclusive-canadas-westjet-cut-flights-110247619.html"
+        },
+        {
+          "name": "Daily Hive, Irish Mae Silvestre, \"WestJet says it's cutting flights in early 2027,\" Dec 17, 2026, 4:03 PM MT, updated 4:08 PM MT",
+          "url": "https://dailyhive.com/canada/westjet-cut-capacity-2027"
+        }
+      ],
+      "id": "009-15-westjet-cutting-flights-january-april-2027",
+      "image": "images/009-15-westjet-cutting-flights-january-april-2027.jpg",
+      "image_credit": "A WestJet Boeing 737 Max aircraft takes off from Vancouver International Airport, in Richmond, B.C., on Friday, July 31, 2026. THE CANADIAN PRESS/Darryl Dyck"
+    },
+    {
+      "section": "Canada",
+      "tag": "Canada · Climate · Emissions · United Nations",
+      "title": "Canada tells UN it is not on track to meet 2030 or 2035 emissions targets",
+      "deck": "Ottawa projects cuts of 23.6 per cent to 25.3 per cent below 2005 levels by 2030, well short of its legislated 40 per cent to 45 per cent target.",
+      "body": "Canada formally reported to the United Nations on Thursday, Dec 17, 2026, that it is not on track to meet its 2030 or 2035 greenhouse gas emissions targets, citing domestic policy rollbacks and the removal of California-Québec carbon market credits from formal emissions accounting following the United States' withdrawal from the Paris Agreement.\n\nEnvironment and Climate Change Canada submitted Canada's Ninth National Communication and Second Biennial Transparency Report under the United Nations Framework Convention on Climate Change and the Paris Agreement.\n\n\"However, despite the progress made to date and further reductions projected under both scenarios, Canada's emissions trajectory is not yet on track to meet Canada's climate objectives of reducing GHG emissions by 40% to 45% below 2005 levels by 2030, and 45% to 50% below 2005 levels by 2035,\" the report's Executive Summary states. Canada's 2030 target equals 420 to 458 megatonnes (Mt) of carbon dioxide equivalent, and its 2035 target equals 382 to 420 Mt.\n\nUnder the report's With Measures scenario — which models existing policies in place as of November 2026 — Canada projects 2030 emissions of 583 Mt, or 23.6 per cent below 2005 levels (rounded in the summary text to 24 per cent below 2005 levels), leaving a shortfall of 125 to 163 Mt. Under the With Additional Measures scenario — which adds announced measures plus nature-based climate solutions and agriculture measures — 2030 emissions are projected at 570 Mt, or 25.3 per cent below 2005 levels (rounded to 25 per cent), a shortfall of 112 to 150 Mt.\n\nFor 2026, emissions are projected at 633 Mt, or 17 per cent below 2005 levels, short of Canada's 2026 interim objective of 20 per cent below 2005 levels (610 Mt). For 2035, the report projects emissions of 558 Mt (27 per cent below 2005 levels) under With Measures and 532 Mt (30 per cent below 2005 levels) under With Additional Measures.\n\nCompared with earlier federal reports, the existing-policy projection improved from 21.6 per cent below 2005 levels in 2024 and 20.9 per cent in 2025 to 23.6 per cent in 2026 as regulations moved into implementation. Over the same period, the With Additional Measures projection fell from 34.0 per cent below 2005 levels in 2024 and 28.1 per cent in 2025 to 25.3 per cent in 2026.\n\nThe Executive Summary first points to domestic policy changes for that drop: \"These include cancellation of the federal fuel charge and the proposed oil and gas emissions cap, the replacement of the Electric Vehicle Availability Standard with light-duty vehicle standards beginning in 2030, and a lower industrial carbon price trajectory.\"\n\nIt also cites U.S. climate policy: \"The removal of the California-Québec carbon market credits from formal emissions accounting following the United States' withdrawal from the Paris Agreement also affects the outlook despite the fact that this market still reduces global emissions.\" A senior federal official who briefed CBC News said the change accounts for about eight megatonnes of emissions — which CBC News noted is equivalent to removing more than 2.6 million gas-powered cars from the road.\n\nElectricity emissions fell 57 per cent (66 Mt) from 2005 to 2024, while oil and gas remained Canada's largest emitting sector at 30.3 per cent of 2024 emissions, up 5.1 per cent since 2005 though down 9.6 per cent from its 2014 peak, Environment and Climate Change Canada reported.\n\nIn its news release, the department said its December 2026 Net-Zero Action Agenda \"recognizes that targets do not fight climate change, actions do.\" The report notes its projections were completed before that agenda was announced and do not reflect future policies from it.\n\n\"Canada has made measurable progress in reducing emissions since 2005, including significant reductions in electricity and methane emissions. But our work continues,\" Environment, Climate Change and Nature Minister Julie Dabrusin said in the release.",
+      "source": "Environment and Climate Change Canada · CBC News · CityNews Edmonton / The Canadian Press",
+      "date": "December 17, 2026 · checked December 17, 5:58 PM MT",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/climate-change/greenhouse-gas-emissions/biennial-transparency-report-executive-summary-2026.html",
+      "sources": [
+        {
+          "name": "Environment and Climate Change Canada, \"Executive summary of the report: Canada’s Ninth National Communication and Second Biennial Transparency Report,\" Dec 2026",
+          "url": "https://www.canada.ca/en/environment-climate-change/services/climate-change/greenhouse-gas-emissions/biennial-transparency-report-executive-summary-2026.html"
+        },
+        {
+          "name": "Environment and Climate Change Canada, news release, \"Government of Canada submits its latest report on progress to reduce greenhouse gas emissions and efforts to address climate change,\" Dec 17, 2026",
+          "url": "https://www.canada.ca/en/environment-climate-change/news/2026/12/government-of-canada-submits-its-latest-report-on-progress-to-reduce-greenhouse-gas-emissions-and-efforts-to-address-climate-change.html"
+        },
+        {
+          "name": "CBC News, David Thurton, \"Ottawa says Trump's Paris Agreement withdrawal is hindering Canada's climate goals,\" Dec 17, 2026, 2:23 PM MT",
+          "url": "https://www.cbc.ca/news/politics/trump-climate-paris-canada-emissions-9.7466111"
+        },
+        {
+          "name": "CityNews Edmonton / The Canadian Press, Nick Murray, \"Canada tells UN again it isn’t on track to meet 2030 emissions target,\" Dec 17, 2026, 2:00 PM MT, updated 2:17 PM MT (image source)",
+          "url": "https://edmonton.citynews.ca/2026/12/17/canada-tells-un-again-it-isnt-on-track-to-meet-2030-emissions-target/"
+        }
+      ],
+      "id": "009-16-canada-un-report-off-track-2030-emissions-target",
+      "image": "images/009-16-canada-un-report-off-track-2030-emissions-target.jpg",
+      "image_credit": "The West Block of Parliament Hill is pictured behind the Centennial Flame as a heavy fog hangs over downtown Ottawa on Thursday, April 16, 2026. THE CANADIAN PRESS/Sean Kilpatrick"
     }
   ],
-  "date_line": "WEDNESDAY, DECEMBER 16, 2026",
-  "issue": "No. 008",
-  "footer_date": "Wednesday, December 16, 2026",
-  "illustration_caption": "Editorial illustration · December 16 evening edition",
+  "date_line": "THURSDAY, DECEMBER 17, 2026",
+  "issue": "No. 009",
+  "footer_date": "Thursday, December 17, 2026",
+  "illustration_caption": "Editorial illustration · December 17 evening edition",
   "layout": {
     "Front page": [
-      "008-01-senate-passes-bill-c39-royal-assent",
-      "008-13-alberta-confirms-cybersecurity-breach-personal-info",
-      "008-02-csis-rogers-iran-tradecraft-toronto-shootings"
+      "009-01-alberta-cybersecurity-breach-update-briefing",
+      "009-13-alberta-extends-fuel-tax-holiday-march-2027",
+      "009-02-alberta-ottawa-extend-15-a-day-child-care-march-2028"
     ],
     "World": [],
     "US": [],
     "Canada": [
-      "008-01-senate-passes-bill-c39-royal-assent",
-      "008-02-csis-rogers-iran-tradecraft-toronto-shootings",
-      "008-03-porter-pilots-productive-talks-strike-notice",
-      "008-04-statcan-population-q3-41-859-936",
-      "008-05-ottawa-cyber-resilience-action-plan"
+      "009-03-hoekstra-jan-1-tariff-threat-very-seriously",
+      "009-04-porter-pilots-tentative-agreement-strike-averted",
+      "009-15-westjet-cutting-flights-january-april-2027",
+      "009-05-lawful-access-c22-royal-assent-windscribe-leaving",
+      "009-10-carney-singapore-economic-partnership-framework",
+      "009-16-canada-un-report-off-track-2030-emissions-target"
     ],
     "Alberta": [
-      "008-13-alberta-confirms-cybersecurity-breach-personal-info",
-      "008-06-alberta-electoral-map-challenges-hearing-feb-22",
-      "008-07-aeso-data-centres-20-mw-large-projects",
-      "008-08-calgary-names-bill-given-chief-administrative-officer"
+      "009-01-alberta-cybersecurity-breach-update-briefing",
+      "009-13-alberta-extends-fuel-tax-holiday-march-2027",
+      "009-02-alberta-ottawa-extend-15-a-day-child-care-march-2028",
+      "009-08-blood-tribe-accepts-842-million-land-claim-settlement",
+      "009-09-mei-report-alberta-ers-left-without-care"
     ],
     "Edmonton": [
-      "008-09-102-avenue-downtown-reopens-eastbound-valley-line-west",
-      "008-10-lithium-ion-battery-fire-apartment-95-street-displaces-13",
-      "008-11-sreekumar-fatality-inquiry-health-care-space-recommendations",
-      "008-12-misericordia-diabetes-clinic-moving-stelmach-community-health-centre"
+      "009-06-edmonton-operating-budget-bissell-lrt-police-fan-park",
+      "009-14-city-of-champions-sign-unveiled-gateway-boulevard",
+      "009-07-eps-40000-reward-natanis-merasty-missing",
+      "009-11-mpcc-report-cfb-edmonton-2015-house-fire-investigation",
+      "009-12-zabos-guilty-manslaughter-arson-edmonton-apartment-fire"
     ],
     "Community": [],
     "Sports": [],
