@@ -1,623 +1,624 @@
 {
-  "edition": "2026-12-22-evening",
+  "edition": "2026-12-23-evening",
   "automated": false,
   "stories": [
     {
-      "section": "Edmonton",
-      "tag": "Edmonton · Update · Police · Homicide · Woodcroft",
-      "title": "13-year-old boy charged with second-degree murder in shooting death of 40-year-old woman in west Edmonton",
-      "deck": "An autopsy on the woman, who has not been named, is scheduled for Wednesday, Dec. 23, 2026, at 9:00 AM MT, police say.",
-      "body": "The Edmonton Police Service (EPS) has charged a 13-year-old boy with second-degree murder in the shooting death of a 40-year-old woman in west Edmonton on Sunday, Dec. 20, 2026, police said Tuesday, Dec. 22.\n\n\"The Edmonton Police Service (EPS) has charged a 13-year-old male with second degree murder in relation to a death that occurred Sunday in west Edmonton,\" EPS said in a news release posted at 12:32 PM MT Tuesday. On Monday, Dec. 21, police had said only that \"a 13-year-old youth has been taken into custody,\" and had not said whether any charges had been laid.\n\nEPS said that on Sunday, Dec. 20, 2026, at approximately 1:15 PM MT, police responded to a firearms complaint in the area of 134 Street and 117A Avenue. \"Upon arrival, officers located a 40-year-old woman suffering from a gunshot wound,\" the release said. \"EMS attended and provided medical assistance; however, the woman was pronounced deceased at the scene.\"\n\nPolice have not named the victim, CBC News reported. Police said she and the accused were known to one another but have not commented on the nature of the relationship, CBC News reported. On Monday, EPS said it was reported to police that the two were known to each other.\n\n\"An autopsy has been scheduled for Wednesday, Dec. 23, 2026, at 9:00 a.m.,\" EPS said. On Monday, police had said an autopsy had yet to be scheduled.\n\n\"The investigation is ongoing,\" EPS said. \"The 13-year-old male cannot be named due to provisions under the YCJA,\" the release said, referring to the Youth Criminal Justice Act.",
-      "source": "Edmonton Police Service · CBC News · CTV News Edmonton",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://www.edmontonpolice.ca/News/MediaReleases/Charges117AAveDec22",
-      "sources": [
-        {
-          "name": "Edmonton Police Service, news release, \"Charges laid in west Edmonton death\", Dec. 22, 2026, 12:32 PM MT",
-          "url": "https://www.edmontonpolice.ca/News/MediaReleases/Charges117AAveDec22"
-        },
-        {
-          "name": "Edmonton Police Service, news release, \"Police investigating a suspicious death in west Edmonton\", Dec. 21, 2026, 9:17 AM MT",
-          "url": "https://www.edmontonpolice.ca/News/MediaReleases/SuspDeath107AAveDec21"
-        },
-        {
-          "name": "CBC News, \"13-year-old boy charged with second-degree murder in woman’s shooting death in west Edmonton\", Dec. 22, 2026, 1:07 PM MT",
-          "url": "https://www.cbc.ca/news/canada/edmonton/alta-shooting-death-9.7472022"
-        },
-        {
-          "name": "CTV News Edmonton, \"Boy, 13, charged with 2nd-degree murder in woman’s shooting\", updated Dec. 22, 2026, 12:44 PM MT (image source)",
-          "url": "https://www.ctvnews.ca/edmonton/article/13-year-old-charged-after-woman-shot-and-killed-in-west-edmonton/"
-        }
-      ],
-      "id": "013-01-13-year-old-boy-charged-second-degree-murder-west-edmonton-shooting",
-      "image": "images/013-01-13-year-old-boy-charged-second-degree-murder-west-edmonton-shooting.jpg",
-      "image_credit": "Police can be seen at a home near 134 Street and 117A Avenue on Dec. 21, 2026, the day after a 40-year-old woman was shot and killed. A 13-year-old was arrested, police said. (Sean McClune/CTV News Edmonton)"
-    },
-    {
       "section": "Alberta",
-      "tag": "Alberta · Update · Weather · Winter storm · RCMP · QEII · Tow ban",
-      "title": "RCMP report 193 collisions on Alberta roads during Monday's winter storm, with four people killed",
-      "deck": "Three of the collisions were fatal, and RCMP lifted the tow ban on the QEII between Leduc and Calgary on Tuesday morning.",
-      "body": "Alberta RCMP said in a release Tuesday, Dec. 22, 2026, that 193 collisions were reported on Alberta roads on Monday, Dec. 21, during the winter storm. Three were fatal collisions that killed four people, 19 were collisions involving injuries, and 171 involved property damage, according to The Albertan, rdnewsNOW, CTV News Edmonton and Daily Hive, which reported the RCMP figures.\n\nMost of the collisions, 95, were reported in RCMP's central district, followed by 48 in the south, 24 in the east and 23 in the west, CTV News Edmonton reported. Of the 19 collisions involving injuries, 11 were in the central district, four in the south, three in the west and one in the east, The Albertan reported. The total number of crashes could still rise, as some may not have been reported, RCMP said, according to CTV News Edmonton.\n\nRCMP lifted the tow ban on Highway 2, the QEII, between Leduc and Calgary on Tuesday morning, The Albertan reported. \"Police advised around 11:20 a.m. Tuesday that the ban was lifted,\" The Albertan reported. CityNews reported at 11:43 AM MT Tuesday that the ban had been lifted. The ban had been put in place around 2 PM MT Monday, Dec. 21, The Albertan reported.\n\n\"Yesterday's winter storm caused much havoc and some tragedy on our highways,\" RCMP said in an update Tuesday, as quoted by CityNews. \"Officers in Southern Alberta (Airdrie area) were out all night, and resources are still clearing up the scenes of the major collisions,\" a 10:45 AM MT RCMP update said, as quoted by The Albertan. \"As crews are still working to clear snow on some Alberta highways, please take your time and if you don't have to drive, stay home and be safe,\" RCMP said in the release, as quoted by Daily Hive.\n\nAn 82-year-old man and an 80-year-old woman, both from Calgary, died Monday afternoon in a crash on the QEII between Highway 72 and Highway 567, north of Airdrie, RCMP said, according to CTV News Calgary. RCMP said a passenger vehicle rear-ended a stopped tractor-trailer, and the man and woman were declared dead at the scene, while two other passengers were taken to a Calgary hospital, CityNews reported. The QEII was closed between Highway 72 and Highway 567 for several hours but reopened shortly before 9 PM MT Monday, CTV News Calgary reported.\n\nMore than 37 centimetres of snow fell at Calgary International Airport on Monday, according to Environment Canada, CityNews reported. Environment Canada's forecast pages for Calgary, Edmonton and Red Deer showed no alerts in effect on Tuesday afternoon. The snowfall warning for Calgary and surrounding areas ended at 12:29 AM MT Tuesday.",
-      "source": "The Albertan · CTV News · CityNews · rdnewsNOW · Daily Hive · Environment Canada",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://www.thealbertan.com/mountain-view-county-news/193-collisions-and-counting-rcmp-lift-highway-2-tow-ban-between-calgary-leduc-13161266",
+      "tag": "Alberta · Update · Cybersecurity · Government · Data breach",
+      "title": "Province says about 350,000 Albertans affected by Dec. 12 cyberattack as about 100 government sites go offline for security upgrades",
+      "deck": "Two senior deputy ministers told reporters Wednesday that affected Albertans will be contacted directly, while officials said a site being offline does not mean it has been compromised.",
+      "body": "Two senior Alberta deputy ministers updated reporters at a virtual briefing on Wednesday, Dec. 23, 2026, on the Dec. 12 cyberattack and recent disruptions to government websites.\n\nThe breach saw hackers steal personal information, including social insurance and health-care numbers, from an estimated 350,000 Albertans, CTV News Edmonton reported. Deputy minister of operations Ron Anderson said the \"full scope\" of the attack was still under review, so exact numbers remained unavailable, CTV News Edmonton reported. \"That work takes time because the data is complex and includes duplicate records. It is essential that we show the due diligence to identify every Albertan impacted and to notify them,\" Anderson said, according to CTV News Edmonton. CityNews Edmonton reported that the compromised information included social insurance and health-care numbers, names and home addresses, and that just over 500 gigabytes of records involved a mix of real and fake data.\n\n## When affected Albertans will be notified\n\nAccounts of the timing differ. The Edmonton Journal reported that Janak Alford, the deputy minister of technology and innovation, said the government plans to contact affected Albertans \"early in the new year\" and will extend an offer for free credit monitoring. CTV News Edmonton reported that the province said it is planning to notify affected Albertans in the new year and will offer credit monitoring services through Equifax. CBC News quoted Anderson as saying: \"In the coming days, we will contact the affected Albertans directly,\" which differs from the \"new year\" timing.\n\n\"A lot of work is being done on that,\" Alford said, according to the Edmonton Journal. \"I'll just reiterate again today, there is a large amount of fake data mixed in with the real data, so we're taking our time to make sure that we're working with the service lines, the ministries who are able to vet that information.\"\n\n## About 100 sites offline for security upgrades\n\nThe province said about 100 government sites were taken offline as part of \"rolling upgrades\" that will cause digital disruptions over the coming days and weeks, CTV News Edmonton reported. CBC News reported that \"close to 20\" of those systems had been brought back online by Wednesday morning.\n\nSites that were unavailable Wednesday included land titles, birth registries, court orders and student aid, CTV News Edmonton reported. CityNews Edmonton also listed land registries, some court services and the administrative system that handles vehicle seizures and impaired driving penalties.\n\nAnderson said sites will be coming on and offline for weeks as part of \"proactive\" security updates, and that some may only be down for hours while others will remain unavailable for longer, CTV News Edmonton reported. The province said it was planning to release a list of sites that will be affected for longer periods, CTV News Edmonton reported. CBC News quoted Anderson: \"Some of them could be done in a matter of hours, others may take several days,\" ... \"We're not talking months.\"\n\n\"A system being offline does not mean that it has been compromised,\" Anderson said, adding that Alberta Wildfire was the only government application affected by the breach, according to CTV News Edmonton. \"We would rather inconvenience Albertans for a short period of time than take any chance with their personal information,\" he said.\n\n## Court of King's Bench notice\n\nSeparately, the Court of King's Bench of Alberta posted a notice dated Dec. 23 saying online filing services are unavailable. \"Due to unplanned maintenance to certain Government of Alberta systems, all online digital filing services at the Court of King's Bench are currently unavailable. Until further notice, counsel and litigants are asked to delay filing any material that is not urgent or time-sensitive with the Court of King's Bench,\" the notice says. The officials' list of affected services did not name King's Bench filing services.\n\n## Opposition calls for a public press conference\n\nAlberta NDP Leader Naheed Nenshi renewed calls for Premier Danielle Smith and her technology minister to hold a public press conference on the breach, CTV News Edmonton reported. \"We still haven't heard directly from the minister or from the premier on this issue, and officials have been sent out to answer questions is the best they can, but some questions can only be answered by the politicians,\" Nenshi said at a media event Wednesday, according to CTV News Edmonton.\n\nIn a statement to CTV News Edmonton, the office of Technology and Innovation Minister Nate Glubish said he was being briefed daily and that updates were being given by the experts doing the work. \"Premier Smith has also being briefed regularly. Both are being kept up to date as the work continues,\" his office wrote. \"We take the safety and security of Albertans and their information seriously, and we will continue to share updates as more information is confirmed.\"\n\nThe Government of Alberta's cybersecurity incident page, last updated Dec. 22, 2026, says up to about 350,000 people could be affected.",
+      "source": "CTV News Edmonton · CityNews Edmonton · CBC News · Edmonton Journal · Court of King’s Bench of Alberta · Government of Alberta",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.ctvnews.ca/edmonton/article/province-release-more-details-on-data-breach-as-opposition-calls-for-public-accountability/",
       "sources": [
         {
-          "name": "The Albertan, \"193 collisions and counting: RCMP lift Highway 2 tow ban between Calgary, Leduc\", Dec. 22, 2026, 12:18 PM MT",
-          "url": "https://www.thealbertan.com/mountain-view-county-news/193-collisions-and-counting-rcmp-lift-highway-2-tow-ban-between-calgary-leduc-13161266"
+          "name": "CTV News Edmonton, \"Province release more details on data breach as Opposition calls for public accountability\", Dec. 23, 2026, updated 4:45 PM MT (image source)",
+          "url": "https://www.ctvnews.ca/edmonton/article/province-release-more-details-on-data-breach-as-opposition-calls-for-public-accountability/"
         },
         {
-          "name": "CTV News Edmonton, \"4 dead, at least 19 hurt in crashes on Alberta roads during winter storm\", Dec. 22, 2026, 12:04 PM MT",
-          "url": "https://www.ctvnews.ca/edmonton/article/4-dead-at-least-19-hurt-in-crashes-on-alberta-roads-during-winter-storm/"
+          "name": "CityNews Edmonton (The Canadian Press), \"Albertans affected by major cyberattack to be contacted early January, officials say\", Dec. 23, 2026, 1:48 PM MT",
+          "url": "https://edmonton.citynews.ca/2026/12/23/alberta-government-data-breach-update/"
         },
         {
-          "name": "rdnewsNOW, \"Alberta RCMP report 193 collisions during Monday’s storm\", Dec. 22, 2026, 11:14 AM MT",
-          "url": "https://rdnewsnow.com/2026/12/22/alberta-rcmp-report-193-collisions-during-mondays-storm/"
+          "name": "CBC News, \"Alberta gov't says more system outages possible; NDP calls for more accountability from province\", Dec. 23, 2026, 5:20 PM MT",
+          "url": "https://www.cbc.ca/news/canada/calgary/alberta-province-data-breach-cyber-security-9.7473839"
         },
         {
-          "name": "Daily Hive, \"Four dead following Alberta snowstorm that saw nearly 200 reported collisions\", Dec. 22, 2026, 11:28 AM MT",
-          "url": "https://dailyhive.com/calgary/alberta-weather-winter-storm-60-cm-snow-road-crashes"
+          "name": "Edmonton Journal, \"Albertans to wait until new year for cyber attack notification as dozens of government sites taken offline\", Dec. 23, 2026, 4:09 PM MT, updated 4:30 PM MT",
+          "url": "https://edmontonjournal.com/news/alberta-politics/around-100-alberta-systems-taken-offline-following-cyber-attack/"
         },
         {
-          "name": "CityNews Edmonton, \"QEII tow ban lifted after nearly 200 crashes during Alberta snowstorm\", Dec. 22, 2026, 11:43 AM MT (image source)",
-          "url": "https://edmonton.citynews.ca/2026/12/22/qeii-highway-tow-ban-lifted-alberta-snowstorm/"
+          "name": "Court of King’s Bench of Alberta, \"UPDATED ANNOUNCEMENT – Temporary Disruption to Online Services\", Dec. 23, 2026",
+          "url": "https://albertacourts.ca/kb/resources/announcements/updated-announcement-temporary-disruption-to-online-services-d3"
         },
-        {
-          "name": "CTV News Calgary, \"2 dead in crash north of Airdrie on Alberta’s QEII: RCMP\", Dec. 21, 2026, 6:21 PM MT, updated Dec. 22, 8:44 AM MT",
-          "url": "https://www.ctvnews.ca/calgary/article/2-dead-in-crash-north-of-airdrie-on-albertas-qeii-rcmp/"
-        },
-        {
-          "name": "CityNews Edmonton, \"Highway crash claims lives of 2 elderly Calgarians: RCMP\", Dec. 22, 2026, 9:03 AM MT",
-          "url": "https://edmonton.citynews.ca/2026/12/22/highway-crash-claims-lives-of-2-elderly-calgarians-rcmp/"
-        },
-        {
-          "name": "Environment Canada, Calgary forecast page, checked Dec. 22, 2026",
-          "url": "https://weather.gc.ca/en/location/index.html?coords=51.1215,-114.0076"
-        },
-        {
-          "name": "Environment Canada, Edmonton forecast page, checked Dec. 22, 2026",
-          "url": "https://weather.gc.ca/en/location/index.html?coords=53.546,-113.494"
-        },
-        {
-          "name": "Environment Canada, Red Deer forecast page, checked Dec. 22, 2026",
-          "url": "https://weather.gc.ca/en/location/index.html?coords=52.268,-113.811"
-        },
-        {
-          "name": "Environment Canada, Prairie and Arctic Storm Prediction Centre CAP alert archive, Dec. 22, 2026",
-          "url": "https://dd.weather.gc.ca/today/alerts/cap/20261222/CWWG/"
-        }
-      ],
-      "id": "013-02-alberta-winter-storm-four-dead-193-crashes-qeii-tow-ban-lifted",
-      "image": "images/013-02-alberta-winter-storm-four-dead-193-crashes-qeii-tow-ban-lifted.jpg",
-      "image_credit": "Vehicles back up on the QEII highway north of Calgary during a snowstorm on Dec. 21, 2026. (Facebook/Eliana Eaton)"
-    },
-    {
-      "section": "Alberta",
-      "tag": "Alberta · Update · Cyberattack · Government services · Courts · Registries",
-      "title": "Some Alberta government services offline while province upgrades systems and security after cyberattack",
-      "deck": "Alberta.ca says services are expected to be restored as soon as possible, and the province says up to about 350,000 people could be affected by the breach.",
-      "body": "Some Alberta government services are temporarily offline while the province upgrades systems and adds security protections after the cyberattack on government systems.\n\n\"Some services are temporarily unavailable due to maintenance and enhanced security upgrades. Services are expected to be restored as soon as possible,\" a site-wide notice on Alberta.ca says. The province's cybersecurity incident page, last updated Tuesday, Dec. 22, 2026, says: \"Some online government services may be unavailable for short periods while security work continues.\"\n\nThe Alberta government says it is upgrading systems and security protections over the next couple of days and some of its services and websites will be temporarily offline, The Canadian Press reported. Alberta's Technology and Innovation ministry said in a social media post that the work is meant to address \"growing cyber threats\" and ensure government systems are secure, The Canadian Press reported.\n\nIn a statement Tuesday quoted by the Edmonton Journal, the ministry said: \"Over the next several days, select systems will be upgraded across multiple services,\" and \"Some systems and websites will be offline temporarily while this work is done. This is necessary precautionary work to address growing cyber threats and to ensure the integrity of our systems.\"\n\nAlberta government sites related to property registry and the courts remained offline Tuesday morning, the Edmonton Journal reported. \"Several registry databases have been down for several days including the Spatial Information System(SPIN2), Corporate Registries System (CORES), and Alberta Registry for Land Online (ARLO) as well as the Alberta Personal Property Registry Electronic System (APRES),\" the Journal reported.\n\nIn an updated notice dated Dec. 22, 2026, the Court of King's Bench said: \"Due to unplanned maintenance to certain Government of Alberta systems, the following online services are currently unavailable:\" the Court Order Digital Service, the Court Case Management Service, the Transcripts Digital Service and the Court of King's Bench Surrogate Digital Service. The court's Dec. 21 notice also listed the Court of King's Bench Civil Filing Service. The court asked counsel and parties to delay filing non-urgent and non-time sensitive material, and said material that must be filed through those services on Dec. 22 may be filed by email.\n\nIn a notice dated Dec. 21, 2026, the Alberta Court of Justice, a separate court, said: \"Due to unplanned maintenance to certain Government of Alberta systems, the following online services are currently unavailable:\" the Court Order Digital Service, the Court Case Management Service, the Transcripts Digital Service, the E-File Notice of Application for Publication Ban, adjournment requests and traffic tickets public. The Court of Justice asked counsel and parties to delay the filing of non-urgent and non-time sensitive material.\n\nBusinesses and lawyers who use the province's land titles and corporate registry services said those services have been disrupted, CBC News reported Tuesday. \"December can get really, really hectic, and this is the worst possible time for corporate registry to be down,\" said Calli O'Brien, a Calgary-based corporate paralegal who relies on the corporate registries daily, according to CBC News. \"For all intents and purposes, at this moment, Alberta is not open for business because their corporate registry is not functioning,\" she said. O'Brien said one of her affected clients is a small business owner trying to amalgamate with another small business before the end of the year. \"It needs to be done before Dec. 31, because there's tax implications otherwise,\" she said. For her corporate filings, O'Brien said her only options are to submit documents in hard copy or by email, and she has already emailed the full document package for her client's amalgamation, CBC News reported.\n\nIn an email Tuesday, Edmonton-based Eldor-Wal Registrations said it is also having difficulty accessing government systems, CBC News reported. The company said it is now in the second day of these disruptions, and there is currently no estimated time for resolution, CBC News reported.\n\nSome real estate lawyers, including Erin Crocker at PassGo Real Estate Law in Calgary, are turning to workarounds to keep residential closings moving without access to land titles, CBC News reported. \"Title insurance is our workaround right now,\" Crocker said. \"For people who are already purchasing it, then it's not going to affect them in any way. They were already going to purchase that policy. But for an owner that wasn't otherwise going to purchase a policy of title insurance, it is an added cost to the transaction right now,\" she said. While Crocker said some clients won't be affected, those with last-minute deals face potential delays that could push closings and key handovers into the new year, CBC News reported.\n\nThe province said a security incident was reported to the Government of Alberta on Dec. 12, 2026. \"We believe that up to about 350,000 people could be affected. That number could go up or down as our review continues, for example if we find that some people were counted more than once,\" the cybersecurity incident page says. The page says Albertans confirmed to be affected \"will be offered credit monitoring and identity protection services through Equifax to help protect against potential misuse of personal information.\"\n\nThe province says it will contact people directly if it confirms they are affected. \"The Government of Alberta will not call, text or email you to ask for your social insurance number, banking information or passwords, or to ask you to pay anything because of this incident,\" the page says.\n\nA hacking group calling itself Azur claimed responsibility for the attack, CBC News reported. CBC News reported that Azur had no public profile until December 2026, and that Azur has also claimed responsibility for recent attacks on the arts and crafts retailer Michaels, the virtual assistant platform Enjo.ai and the health-care training platform Relias.",
-      "source": "Government of Alberta · Court of King's Bench of Alberta · The Canadian Press · Edmonton Journal · CBC News · Alberta Court of Justice",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://www.alberta.ca/cybersecurity-incident",
-      "sources": [
         {
           "name": "Government of Alberta, \"Cybersecurity incident\", last updated Dec. 22, 2026",
           "url": "https://www.alberta.ca/cybersecurity-incident"
-        },
-        {
-          "name": "Government of Alberta, Alberta.ca news page, site-wide cybersecurity maintenance notice",
-          "url": "https://www.alberta.ca/news"
-        },
-        {
-          "name": "Court of King's Bench of Alberta, \"UPDATED ANNOUNCEMENT – TEMPORARY DISRUPTION TO ONLINE SERVICES\", Dec. 22, 2026",
-          "url": "https://albertacourts.ca/kb/resources/announcements/updated-announcement---temporary-disruption-to-online-services"
-        },
-        {
-          "name": "Court of King's Bench of Alberta, \"ANNOUNCEMENT – TEMPORARY DISRUPTION TO ONLINE SERVICES\", Dec. 21, 2026",
-          "url": "https://albertacourts.ca/kb/resources/announcements/announcement---temporary-disruption-to-online-services"
-        },
-        {
-          "name": "Alberta Court of Justice, \"Temporary Disruption to Online Services\", Dec. 21, 2026",
-          "url": "https://albertacourts.ca/cj/resources/announcements/temporary-disruption-to-online-services"
-        },
-        {
-          "name": "CTV News Edmonton / The Canadian Press, \"Some Alberta government systems, websites offline for upgrades after cyberattack\", Dec. 22, 2026, 12:45 PM MT",
-          "url": "https://www.ctvnews.ca/edmonton/article/some-alberta-government-systems-websites-offline-for-upgrades-after-cyberattack/"
-        },
-        {
-          "name": "Edmonton Journal, \"Some Alberta government sites go offline as province works to mitigate cyberattack\", Dec. 22, 2026, 11:56 AM MT (image source)",
-          "url": "https://edmontonjournal.com/news/alberta-politics/alberta-government-sites-offline-cyberattack/"
-        },
-        {
-          "name": "CBC News, \"Who is Azur, the hacking group claiming responsibility for Alberta's cyberattack?\", Dec. 22, 2026, 3:00 AM MT",
-          "url": "https://www.cbc.ca/news/canada/azur-group-behind-alberta-cyberattack-9.7471219"
-        },
-        {
-          "name": "CBC News, \"Alberta government system outages leave law firms, clients scrambling\", Dec. 22, 2026, 4:49 PM MT",
-          "url": "https://www.cbc.ca/news/canada/edmonton/alberta-government-system-outages-9.7472339"
         }
       ],
-      "id": "013-03-alberta-cyberattack-services-offline-upgrades-azur",
-      "image": "images/013-03-alberta-cyberattack-services-offline-upgrades-azur.webp",
-      "image_credit": "The Alberta legislature in Edmonton on May 1, 2026. (David Bloom / Postmedia)"
-    },
-    {
-      "section": "Alberta",
-      "tag": "Alberta · Labour · WestJet Encore · CUPE · Flight attendants · Strike vote",
-      "title": "WestJet Encore flight attendants vote 99.4 per cent for strike mandate, with earliest job action Feb. 14",
-      "deck": "CUPE Local 8125 says the Calgary-based flight attendants are seeking action on wages and unpaid work, and WestJet says a strike vote does not mean a strike will occur.",
-      "body": "WestJet Encore flight attendants have voted 99.4 per cent in favour of strike action, with 96.1 per cent of members casting a ballot, CUPE Local 8125 said Tuesday, Dec. 22, 2026. The union represents more than 350 flight attendants at the Calgary-based regional airline.\n\n\"WestJet Encore flight attendants have voted 99.4% in favour of strike action, with 96.1% of members casting a ballot,\" the union said in a news release.\n\nThe union says pay and unpaid work are at issue. \"WestJet Encore flight attendants connect communities across Western Canada. They are also the lowest paid in the country, putting in dozens of hours of unpaid work every month, and routinely relying on food banks and second and third jobs to make ends meet,\" the release said. \"Based in Calgary, Encore flight attendants earn between $2,133 and $2,544 per month, while average asking rents for a one-bedroom apartment in the city are $1,500,\" it said.\n\n\"WestJet already knows how to address unpaid work. It took meaningful steps at WestJet's mainline carrier just a few months ago,\" said Alia Hussain, president of CUPE Local 8125, in the release. \"It shouldn't take a strike vote for Encore flight attendants to get the same company to take the same problem seriously,\" she said. \"Encore says it cares about its people. That should show up in our paycheques,\" Hussain said.\n\n\"Our members want a fair deal, and they've given us a clear mandate to get one. WestJet can still prevent a disruption for passengers by addressing wages and unpaid work at the bargaining table,\" Hussain said.\n\nWestJet disputes the idea that the work is unpaid, Open Jaw reported. On its negotiations page, the airline says its credit-hour system covers duties both on the ground and in the air, with Encore crew earning $28.45 to $33.92 per credit hour, Open Jaw reported.\n\nA strike vote authorizes job action but does not set a strike date. According to WestJet, CUPE issued its notice to bargain on April 3, and on Nov. 9 a notice of dispute was filed with the federal government, which sought the appointment of a conciliator, Global News reported. Under the federal process, a conciliator has up to 60 days to help reach an agreement, followed by a 21-day cooling-off period, after which a 72-hour strike or lockout notice may be issued, Global News reported. The earliest day job action can occur is Feb. 14, 2027, according to CUPE 8125, Global News reported.\n\nIn a statement, WestJet said a strike authorization vote is a \"common step by unions\" in the overall labour negotiation process and \"does not mean a strike will occur,\" CTV News Calgary reported. \"We are steadfast in our commitment to reach a meaningful agreement with WestJet Encore CUPE that recognizes the contribution and professionalism of our cabin crew members and keeps WestJet competitive and sustainable,\" the airline said. WestJet said the company and union remain in active negotiations, Global News reported.",
-      "source": "CUPE Local 8125 · Global News · CTV News · CBC News · Open Jaw",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://canadianaviationnews.ca/westjet-encore-flight-attendants-deliver-overwhelming-strike-mandate-over-unpaid-work/",
-      "sources": [
-        {
-          "name": "CUPE Local 8125, news release (Business Wire), republished by Canadian Aviation News, \"WestJet Encore flight attendants deliver overwhelming strike mandate over unpaid work\", Dec. 22, 2026",
-          "url": "https://canadianaviationnews.ca/westjet-encore-flight-attendants-deliver-overwhelming-strike-mandate-over-unpaid-work/"
-        },
-        {
-          "name": "Global News, \"WestJet Encore flight attendants approve strike mandate\", Dec. 22, 2026, 11:54 AM MT, updated 1:15 PM MT (image source)",
-          "url": "https://globalnews.ca/news/12202770/westjet-encore-flight-attendant-strike-vote/"
-        },
-        {
-          "name": "CTV News Calgary, \"WestJet Encore flight attendants vote to strike over ‘unpaid work,’ union says\", Dec. 22, 2026, 10:45 AM MT",
-          "url": "https://www.ctvnews.ca/calgary/article/flight-attendants-with-westjet-encore-vote-to-strike/"
-        },
-        {
-          "name": "CBC News, \"WestJet Encore flight attendants vote to strike over unpaid work\", Dec. 22, 2026, 11:30 AM MT, updated 1:01 PM MT",
-          "url": "https://www.cbc.ca/news/business/westjet-encore-strike-9.7471850"
-        },
-        {
-          "name": "Open Jaw, \"WestJet Encore Flight Attendants Vote 99.4% in Favour of Strike\", Dec. 22, 2026",
-          "url": "https://openjaw.com/newsroom/airline/2026/12/22/westjet-encore-flight-attendants-vote-99-4-in-favour-of-strike/"
-        }
-      ],
-      "id": "013-04-westjet-encore-flight-attendants-strike-mandate",
-      "image": "images/013-04-westjet-encore-flight-attendants-strike-mandate.webp",
-      "image_credit": "A WestJet Encore Bombardier Q400 twin-engined turboprop aircraft is prepared for a flight in Kamloops, Saturday, June 3, 2023. THE CANADIAN PRESS/Jeff McIntosh"
-    },
-    {
-      "section": "Alberta",
-      "tag": "Alberta · Food safety · Child care · Public health · Inspections",
-      "title": "Alberta's new food safety standards take effect Jan. 1, including training for child-care food handlers",
-      "deck": "The changes include posted inspection reports with QR codes and a new team of public health investigators who can issue violation tickets.",
-      "body": "Alberta's new food safety standards take effect Jan. 1, 2027, the province announced Monday, Dec. 21, 2026.\n\nUnder the changes, workers and volunteers who handle food in licensed facility-based child-care programs will have to complete a free annual food safety course unless they hold a recognized food safety certificate, the Government of Alberta said in a news release. \"To keep food handlers' skills up to date, recognized food safety courses will place more emphasis on preventing food safety risks, and certificates will be valid for a maximum of five years,\" the release said.\n\n\"The free online food safety course will be available beginning Jan. 1, 2027, to help child-care workers and volunteers develop the knowledge and skills needed to safely prepare and serve food to children,\" the release said. \"Child-care programs will have a two-year transition period, giving workers and volunteers until Jan. 1, 2029, to meet the new training and certification requirements.\"\n\n\"A new specialized team of public health investigators will have the authority to issue violation tickets for serious or repeated food safety violations,\" the province said. The investigators \"will be designated as peace officers and will work alongside public health inspectors,\" and public health inspectors \"will transition from Alberta Health Services to Primary Care Alberta by the end of this year,\" the release said.\n\n\"To help Albertans make informed decisions about where they eat and purchase food, food establishments will be required to display their most recent public health inspection reports onsite,\" the release said. \"Starting Jan.1, 2027, Albertans will see food inspection reports displayed at food establishments, with QR codes linking to more information,\" it said. Inspection reports are currently available online, the province said.\n\nThe Edmonton Journal reported that fines can be up to $10,000 per offence, as well as up to $1,000 per day for continued violations. The Calgary Herald reported that businesses that fail to display their inspection reports will face a fine of $360.\n\n\"Parents put a lot of trust in the people who care for their children, and that includes the people preparing their meals. We're making sure food handlers have the right training and that those who fail to follow food safety rules are held accountable,\" said Justin Wright, Minister of Primary and Preventative Health Services, in the release.\n\n\"Every parent deserves confidence that their child is safe while in child care. These new food safety requirements build on the safeguards already in place, giving child-care providers and food handlers additional training and tools to protect the children they serve,\" said Demetrios Nicolaides, Minister of Education and Childcare.\n\nThe release ties the changes to the 2023 E. coli outbreak in Calgary. \"Following the 2023 E. coli outbreak in Calgary, Alberta established an independent review panel that released 12 recommendations and 27 sub-recommendations, followed by public, industry and stakeholder engagements,\" it said. Legislative, regulatory and policy amendments were approved in December 2025 and November 2026, completing the legislative and regulatory changes recommended by the panel, the release said. CTV News Calgary reported that more than 440 people became ill in the outbreak, most of them children.\n\nThe changes will affect food establishments and facilities across Alberta, including restaurants, grocery stores, schools and facilities that provide accommodation or care, such as child-care programs, the province said.",
-      "source": "Government of Alberta · CTV News · Edmonton Journal · Calgary Herald",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://www.alberta.ca/release.cfm?xID=98325008D9195-E6FB-A863-93577927A24AB598",
-      "sources": [
-        {
-          "name": "Government of Alberta, news release, \"Protecting Albertans from food-borne illness\", Dec. 21, 2026",
-          "url": "https://www.alberta.ca/release.cfm?xID=98325008D9195-E6FB-A863-93577927A24AB598"
-        },
-        {
-          "name": "CTV News Calgary, \"Alberta’s government introducing new food safety standards\", Dec. 21, 2026, 5:21 PM MT (image source)",
-          "url": "https://www.ctvnews.ca/calgary/article/albertas-government-introducing-new-food-safety-standards/"
-        },
-        {
-          "name": "Edmonton Journal, \"Alberta’s food safety system is set to change. Here’s what you need to know\", Dec. 21, 2026, 4:05 PM MT",
-          "url": "https://edmontonjournal.com/news/alberta-politics/albertas-food-safety-system-is-set-to-change-heres-what-you-need-to-know/"
-        },
-        {
-          "name": "Calgary Herald, \"Food safety ‘bad actors’ targeted as new health investigators to crack down on repeat offenders\", Dec. 21, 2026, 4:42 PM MT",
-          "url": "https://calgaryherald.com/news/health/new-food-safety-regulations-january-1-2027/"
-        }
-      ],
-      "id": "013-05-alberta-new-food-safety-standards-jan-1-2027",
-      "image": "images/013-05-alberta-new-food-safety-standards-jan-1-2027.jpg",
-      "image_credit": "Alberta has announced new food safety standards aimed at protecting children and families from food-borne illnesses."
+      "id": "014-01-alberta-cyberattack-breach-details-dec-23-update",
+      "image": "images/014-01-alberta-cyberattack-breach-details-dec-23-update.jpg",
+      "image_credit": "The Alberta Legislature is pictured in Edmonton on Thursday, July 16, 2026. THE CANADIAN PRESS/Amanda May Erickson"
     },
     {
       "section": "Edmonton",
-      "tag": "Edmonton · Police · Collision · EMS · Bonnie Doon",
-      "title": "23-year-old man dies after becoming lodged under ambulance leaving Bonnie Doon EMS station",
-      "deck": "Edmonton police say the man was lying in front of the ambulance bay door at 89 Avenue and 83 Street when the crew pulled out at about 5:00 AM MT on Friday, Dec. 11, 2026, and he died of his injuries on Friday, Dec. 18.",
-      "body": "A 23-year-old man who was lying directly in front of the ambulance bay door at the Bonnie Doon EMS station at 89 Avenue and 83 Street became lodged under an ambulance as its crew pulled out on a high-priority call at about 5:00 AM MT on Friday, Dec. 11, 2026, and died of his injuries on Friday, Dec. 18, the Edmonton Police Service (EPS) said Monday, Dec. 21.\n\n\"On Friday, Dec. 11, 2026, at approximately 5 a.m., EMS was dispatched from Bonnie Doon Station at 89 Avenue and 83 Street to a high-priority call with lights and siren activated,\" EPS said in a news release. \"At the same time, a 23-year-old male was lying directly in front of the ambulance bay door. The EMS crew was unable to see the male, and as they pulled out of the bay, he became lodged under the ambulance.\"\n\n\"Once the man was discovered under the ambulance, he was rushed to hospital,\" EPS said. \"He died from his injuries on Friday, Dec. 18, 2026.\"\n\n\"The EPS Major Collision Investigations Section (MCIS) is investigating,\" the release said. \"Speed and alcohol on the part of the ambulance operator are not considered factors in the collision.\"\n\nThe victim has been identified by family as Julian Villebrun, CTV News Edmonton reported. His sister, Tiara Villebrun, told CTV News Edmonton that the family was told he was dragged. \"They told me he got hit by an ambulance. He got hit and was dragged for quite some distance,\" she said on Monday, Dec. 21.\n\nTiara Villebrun said her brother remained in hospital in serious condition for several days before his family made the decision to remove him from life support, CTV News Edmonton reported. She said Julian had recently moved to Edmonton from Hay River, N.W.T., to make a fresh start.\n\n\"We have really serious questions about what happened, and we need them answered,\" she said. \"Ambulances are supposed to save people's lives and not take them.\"\n\n\"I have to live my whole life without my brother,\" she said through tears. \"We were so close. We had such a good bond, and he was such a kind, gentle, and funny person. He did not deserve this at all.\"",
-      "source": "Edmonton Police Service · CBC News · CTV News Edmonton",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://www.edmontonpolice.ca/News/MediaReleases/BonnieDoonfatalcollisionDec21",
+      "tag": "Edmonton · Police · Charges · Sexual assault · South Edmonton",
+      "title": "Edmonton police charge 68-year-old man in random sexual assault of senior-aged woman in south Edmonton",
+      "deck": "Gary Allan Nadeau was charged Dec. 16, 2026, with sexual assault causing bodily harm and assault and has been remanded in custody until his next court appearance on Jan. 8, 2027, police say.",
+      "body": "Edmonton police have charged a 68-year-old man in connection with what they describe as the random sexual assault of a senior-aged woman near a strip mall at 110 Street and 51 Avenue in south Edmonton, the Edmonton Police Service (EPS) said Wednesday, Dec. 23, 2026.\n\n\"On Nov. 26, 2026, police began investigating a sexual assault of a senior-aged female near a strip mall in the area of 110 Street and 51 Avenue,\" EPS said in a news release. \"It was reported that an unknown male suspect followed the woman from a nearby coffee shop, pushed her to the ground and sexually assaulted her.\"\n\n\"Police identified the suspect as Gary Allan Nadeau, 68, and on Dec. 16, 2026, he was charged with sexual assault causing bodily harm and assault in relation to the event,\" the release said.\n\n\"Nadeau has been remanded into custody until his next court appearance on Jan. 8, 2027,\" EPS said.\n\n\"Due to the random, public nature of the offence, police are concerned there may be additional victims and are encouraging them to come forward,\" the release said. Anyone who may have been victimized by the accused is asked to contact EPS at 780-423-4567 or #377 from a mobile phone.\n\nThe charges against Nadeau have not been tested in court, CityNews Edmonton reported.",
+      "source": "Edmonton Police Service · CityNews Edmonton",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.edmontonpolice.ca/News/MediaReleases/sexualassaultDec23",
       "sources": [
         {
-          "name": "Edmonton Police Service, news release, \"Police investigating pedestrian collision turned fatal\", Dec. 21, 2026, 3:13 PM MT",
-          "url": "https://www.edmontonpolice.ca/News/MediaReleases/BonnieDoonfatalcollisionDec21"
+          "name": "Edmonton Police Service, news release, \"Police charge man in random sexual assault\", Dec. 23, 2026, 12:21 PM MT",
+          "url": "https://www.edmontonpolice.ca/News/MediaReleases/sexualassaultDec23"
         },
         {
-          "name": "CBC News, \"Man dies after being hit and dragged by ambulance in Edmonton\", Dec. 21, 2026, 5:17 PM MT, updated 5:50 PM MT",
-          "url": "https://www.cbc.ca/news/canada/edmonton/ambulance-edmonton-death-9.7471060"
-        },
-        {
-          "name": "CTV News Edmonton, \"‘He did not deserve this’: Family says man was dragged by ambulance before his death\", Dec. 21, 2026, 3:44 PM MT, updated 4:47 PM MT",
-          "url": "https://www.ctvnews.ca/edmonton/article/he-did-not-deserve-this-family-says-man-was-dragged-by-ambulance-before-his-death/"
+          "name": "CityNews Edmonton, \"Suspect charged in ‘random’ sexual assault of senior near south Edmonton strip mall\", Dec. 23, 2026, 1:02 PM MT",
+          "url": "https://edmonton.citynews.ca/2026/12/23/random-sexual-assault-senior-strip-mall/"
         }
       ],
-      "id": "013-06-23-year-old-man-dies-lodged-under-ambulance-bonnie-doon",
-      "image": "images/013-06-23-year-old-man-dies-lodged-under-ambulance-bonnie-doon.jpg",
-      "image_credit": "EMS was responding to a call for another incident the morning of Dec. 11, when a man became lodged under the ambulance. (David Bell/CBC)"
+      "id": "014-02-gary-allan-nadeau-charged-sexual-assault-senior-south-edmonton",
+      "image": "images/014-02-gary-allan-nadeau-charged-sexual-assault-senior-south-edmonton.png",
+      "image_credit": "An Edmonton Police Service cruiser on Oct. 14, 2026. (CityNews)"
+    },
+    {
+      "section": "Canada",
+      "tag": "Canada · Ukraine · Russia · Kyiv · Diplomacy · Foreign Affairs",
+      "title": "Russian drone strike damages building housing Government of Canada accommodations in Kyiv; all staff safe, Anand says",
+      "deck": "Foreign Affairs Minister Anita Anand says Canada is summoning the Russian ambassador, and Prime Minister Mark Carney condemns Russia’s \"large-scale attack on Ukraine\" on the eve of a Christmas ceasefire.",
+      "body": "A Russian drone strike on Tuesday, Dec. 22, 2026, damaged a building housing Government of Canada accommodations in Kyiv, Foreign Affairs Minister Anita Anand said Wednesday, Dec. 23.\n\n\"Yesterday, a drone strike launched by Russia damaged a building housing Government of Canada accommodations in Kyiv. All staff are safe and accounted for,\" Anand said in a statement posted on X at 9:53 AM MT. Global Affairs Canada posted the same wording at 10:25 AM MT.\n\n\"Canada strongly condemns Russia’s continued attacks against civilians and civilian infrastructure in Ukraine. These strikes are reprehensible,\" Anand said. \"Any threat to diplomatic missions and the personnel who serve in them is also indefensible. We are summoning the Russian ambassador to make this clear.\"\n\nA statement issued by Canada’s embassy in Ukraine says everything remains operational in Kyiv and reported no injuries to staff, The Canadian Press reported. The government has not yet reported the level of damage to the building, The Canadian Press reported.\n\nFormer Ukrainian ambassador Roman Waschuk told CTV News that the building damaged in the drone strike was the Canadian ambassador’s residence, where he lived for five years.\n\nPrime Minister Mark Carney condemned the attack on Ukraine in a post on X at 9:44 AM MT. \"Russia has unleashed a large-scale attack on Ukraine. Waves of missiles and drones have destroyed homes, stolen the lives of innocent civilians, and left scores injured,\" Carney wrote. \"This brutality, on the eve of a Christmas ceasefire, is reprehensible. It will weaken neither the resolve of the Ukrainian people nor the support of their allies,\" he said.\n\n\"Canada will continue to work with our Allies to provide humanitarian aid, support Ukraine’s defence, and provide security guarantees that will enforce peace when it comes,\" Carney wrote.\n\nA barrage of Russian missile and drone strikes killed 17 people and wounded dozens more across Ukraine on Tuesday evening, according to officials who spoke to The Associated Press, CTV News reported. CBC News later reported that the attacks killed at least 19 people and left dozens injured.\n\nUkrainian President Volodymyr Zelenskyy said on X that Russia fired 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 attack drones in a sustained attack that began late Tuesday, The Canadian Press reported. The attacks came ahead of a planned 48-hour Christmas ceasefire.",
+      "source": "Global Affairs Canada · CTV News · The Canadian Press · CBC News",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://x.com/CanadaFP/status/2135773871194185925",
+      "sources": [
+        {
+          "name": "Global Affairs Canada (Foreign Policy CAN) on X, statement on the drone strike in Kyiv, Dec. 23, 2026, 10:25 AM MT",
+          "url": "https://x.com/CanadaFP/status/2135773871194185925"
+        },
+        {
+          "name": "Foreign Affairs Minister Anita Anand on X, statement on the drone strike in Kyiv, Dec. 23, 2026, 9:53 AM MT",
+          "url": "https://x.com/AnitaAnandMP/status/2135765697175179606"
+        },
+        {
+          "name": "CTV News, \"Russian drone damages Canadian building in Ukraine\", Dec. 23, 2026, published 9:28 AM MT, updated 12:42 PM MT",
+          "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/officials-respond-to-russian-drone-strikes-damaging-canadian-diplomatic-building-in-ukraine/"
+        },
+        {
+          "name": "CityNews Edmonton (The Canadian Press), \"Russian drones damages building housing Canadian diplomatic staff in Kyiv\", Dec. 23, 2026, posted 10:37 AM MT, updated 11:02 AM MT",
+          "url": "https://edmonton.citynews.ca/2026/12/23/russian-drones-damage-canadian-diplomatic-building-in-kyiv-but-no-staff-injured/"
+        },
+        {
+          "name": "CBC News, \"Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms\", Dec. 23, 2026",
+          "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792"
+        }
+      ],
+      "id": "014-03-russian-strikes-damage-canadian-diplomatic-building-kyiv",
+      "image": "images/014-03-russian-strikes-damage-canadian-diplomatic-building-kyiv.jpg",
+      "image_credit": "Men look at a crater caused by a Russian missile strike on Kyiv, Ukraine, Wednesday, Dec. 23, 2026. (AP Photo/Evgeniy Maloletka)"
+    },
+    {
+      "section": "Canada",
+      "tag": "Canada · Bank of Canada · Interest rates · Monetary policy · Economy",
+      "title": "Bank of Canada reached \"clear consensus\" to raise policy rate to 2.75% on Dec. 9, deliberations summary says",
+      "deck": "Governing Council weighed raising the rate on Dec. 9 against holding it at 2.5% until January, and the increase was its second consecutive quarter-point hike.",
+      "body": "The Bank of Canada’s Governing Council \"reached a clear consensus to raise the policy rate to 2.75%, the mid-point of the neutral zone,\" when it made its Dec. 9, 2026, decision, according to a summary of deliberations the Bank released Wednesday, Dec. 23.\n\nThe increase was the Bank’s second consecutive quarter-point hike, following a move to 2.50% on Oct. 28, 2026. The Canadian Press reported that the documents show central bank officials did debate a pause in December.\n\n\"The discussion focused on whether to raise the policy rate at this meeting or wait for more information ahead of the January decision,\" the summary said.\n\n\"There were two main arguments for raising the policy rate,\" the summary said. \"First, with considerably less slack in the economy, the monetary policy stimulus put in place in the fall of 2025 to support the Canadian economy in the face of US tariffs was no longer needed. Second, inflation was too high, and elevated costs were still expected to put upward pressure on consumer prices in the months ahead.\"\n\n\"Even though energy prices had fallen, cost pressures had built up over the past eight months, and raising the policy rate now would help reduce the risk that these costs would pass through to a broader range of goods and services, leading to generalized and persistent inflation,\" the summary said. Since the beginning of November, oil prices had declined by about 20%, the summary said.\n\n\"The main argument for holding the policy rate at 2.5% centred on the potential insights to be gained from upcoming data and developments ahead of the January decision,\" the summary said.\n\n\"Members acknowledged that uncertainty was still elevated and felt that a policy rate in the middle of the neutral zone positioned monetary policy well to manage the risks ahead,\" the summary said. \"Having taken action to manage upside risks to inflation, members were prepared to assess incoming information before considering further adjustments to monetary policy.\"\n\nThe Bank’s next interest rate decision is on Jan. 27, 2027, and most economists expect the Bank to hold its key rate steady then, The Canadian Press reported.",
+      "source": "Bank of Canada / The Canadian Press",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://edmonton.citynews.ca/2026/12/23/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada/",
+      "sources": [
+        {
+          "name": "Bank of Canada, \"Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026\", Dec. 23, 2026",
+          "url": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/"
+        },
+        {
+          "name": "CityNews Edmonton (The Canadian Press), \"‘Clear consensus’ for December rate hike despite falling gas prices: Bank of Canada\", Dec. 23, 2026, posted 12:34 PM MT, updated 1:01 PM MT",
+          "url": "https://edmonton.citynews.ca/2026/12/23/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada/"
+        }
+      ],
+      "id": "014-04-bank-of-canada-deliberations-dec-9-rate-hike-2-75",
+      "image": "images/014-04-bank-of-canada-deliberations-dec-9-rate-hike-2-75.jpg",
+      "image_credit": "A cyclist rides past the Bank of Canada in Ottawa, Wednesday, Oct. 28, 2026. THE CANADIAN PRESS/Adrian Wyld"
+    },
+    {
+      "section": "Canada",
+      "tag": "Canada · Economy · GDP · Statistics Canada · Oil and gas",
+      "title": "Canada’s real GDP rises 0.2% in October after 0.3% drop in September, led by oil and gas and manufacturing, StatCan says",
+      "deck": "Statistics Canada’s advance estimate points to a 0.1% decrease in November, and CIBC’s Andrew Grantham says the fourth quarter is tracking for flat growth.",
+      "body": "Canada’s real gross domestic product (GDP) rose 0.2% in October 2026, after falling 0.3% in September, Statistics Canada said Wednesday, Dec. 23.\n\n\"Real gross domestic product (GDP) rose 0.2% in October, as an increase in the goods-producing industries aggregate more than offset a decline in the services-producing industries aggregate,\" the agency said in its release. In September, real GDP fell 0.3%, which Statistics Canada described at the time as the largest monthly contraction since December 2022.\n\n\"The goods-producing industries aggregate rose 1.2% in October, driven by increases in mining, quarrying, and oil and gas extraction and manufacturing,\" the agency said. \"The services-producing industries aggregate declined 0.2%, driven by contractions in wholesale trade and retail trade.\"\n\n\"The mining, quarrying and oil and gas extraction sector rose 3.2% in October, posting the largest growth in the sector since December 2020 and more than offsetting the decline in September,\" Statistics Canada said. Oil and gas extraction rose 4.0%, driven by oil sands extraction, which rose 6.2%. Several upgrading facilities in northern Alberta completed turnaround activities in September and resumed synthetic crude oil production in October, the agency said.\n\nThe manufacturing sector expanded 1.3% in October, its largest increase since April 2026, led by a rebound in machinery manufacturing, Statistics Canada said. The arts, entertainment and recreation sector rebounded 1.0%, driven by gambling industries, which rose 5.2% with an increase in lottery activity that coincided with a record Lotto Max jackpot.\n\nWholesale trade contracted 1.9% in October and retail trade declined 1.3%, the agency said. Construction decreased 0.4%, driven by a decline in residential building construction.\n\n\"Advance information indicates that real GDP decreased 0.1% in November,\" Statistics Canada said. \"Owing to its preliminary nature, this estimate will be updated on January 29, 2027, with the release of the official GDP by industry data for November.\"\n\n\"After moving into high gear over the spring and summer, the Canadian economy appears to be stalling as 2026 draws to a close,\" CIBC senior economist Andrew Grantham said in a note to clients Wednesday, CBC News reported. Grantham said the fourth quarter of the year is now tracking for flat growth, which would undershoot the Bank of Canada’s latest forecasts for a 0.8% annualized gain, CBC News reported.",
+      "source": "Statistics Canada · CBC News",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm",
+      "sources": [
+        {
+          "name": "Statistics Canada, The Daily, \"Gross domestic product by industry, October 2026\", Dec. 23, 2026",
+          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm"
+        },
+        {
+          "name": "Statistics Canada, The Daily, \"Gross domestic product by industry, September 2026\", Nov. 30, 2026",
+          "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130b-eng.htm"
+        },
+        {
+          "name": "CBC News (The Canadian Press), \"Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast\", Dec. 23, 2026, 7:10 AM MT",
+          "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883"
+        },
+        {
+          "name": "CityNews Edmonton (The Canadian Press), \"Real GDP up 0.2 per cent in October as resource extraction surges: StatCan\", Dec. 23, 2026, posted 7:46 AM MT, updated 8:07 AM MT (image source)",
+          "url": "https://edmonton.citynews.ca/2026/12/23/real-gdp-up-0-2-per-cent-in-october-as-resource-extraction-surges-statcan/"
+        }
+      ],
+      "id": "014-05-statcan-october-2026-real-gdp-up-0-2-per-cent",
+      "image": "images/014-05-statcan-october-2026-real-gdp-up-0-2-per-cent.jpg",
+      "image_credit": "A pumpjack draws oil from a well head with the Canadian Rockies in the background near Longview, Alta., Monday, Nov. 2, 2026. THE CANADIAN PRESS/Jeff McIntosh"
     },
     {
       "section": "Edmonton",
-      "tag": "Edmonton · Urban forest · Trees · Canopy · Parks",
-      "title": "Edmonton plants record 403,433 trees and shrubs in 2026 as urban canopy reaches 14.5 per cent",
-      "deck": "The city says recent data shows the canopy has grown from 13 per cent in 2019 and 10.3 per cent in 2012, toward a target of 20 per cent by 2071.",
-      "body": "The City of Edmonton planted a record-breaking 403,433 trees and shrubs in 2026, the city said Tuesday, Dec. 22, 2026, making substantial progress toward its long-term tree planting targets.\n\n\"Since 2021, Edmonton has planted 1,081,203 net new trees toward the City Plan goal of two million new trees,\" the city said in a news release.\n\n\"Recent data shows Edmonton's urban forest canopy has expanded to 14.5 per cent coverage, up from 13 per cent in 2019 and 10.3 per cent in 2012,\" the city said. \"This brings the City closer to the target of 20 per cent canopy coverage by 2071. Reaching 20 per cent is achievable through tree planting, preservation and maintenance on both public and private lands.\"\n\n\"We are excited that the City has passed the halfway mark of our two million tree planting goal. These initiatives represent an investment in our shared health and well-being, fostering climate resilience, enhancing air quality and promoting biodiversity to enrich our quality of life,\" said Nicole Fraser, Acting Director, Parks and Urban Forestry.\n\nThe city's Root for Trees program drew thousands of volunteers, who helped plant more than 35,000 trees and shrubs and 1,412 wildflowers across the city, and distributed 3,000 trees, shrubs and wildflowers for residents to plant on private property, the city said. Naturalization planting took place at 78 locations in 2026, up from 45 in 2025, and the city said it implemented a new restoration program to help fully recover native ecosystems.\n\n\"We are grateful for the efforts of thousands of dedicated participants who helped Root for Trees plant more than 35,000 trees and shrubs and 1,412 wildflowers throughout the city,\" said Lindsay Vander Hoek, Program Lead, Root for Trees. \"By incorporating invasive plant removal, wildflower planting and tailored community programming into our tree planting events, we are actively enhancing biodiversity and building ecosystem resilience,\" she said.\n\nBy program, the city listed 269,682 trees and 110,541 shrubs planted through its Naturalization Program in 2026, and 14,880 trees and 1,320 shrubs through its Restoration Program. It listed 3,034 trees through the Boulevard and Open Space Tree Renewal Program, 3,001 through the Boulevard and Open Space Backlog Renewal Program, 878 through Boulevard and Open Space Growth Tree Planting, and 97 through the Boulevard and Open Space Community-driven Planting Program.\n\n\"Funding for these initiatives includes $47.8 million from the Government of Canada's 2 Billion Trees program alongside approximately $66 million in municipal capital budget funding spanning 2022 to 2031,\" the city said. The programs are also supported through other city funds, the release said.",
-      "source": "City of Edmonton · CTV News Edmonton",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://data.edmonton.ca/resource/r9z6-7mh8.json?headline=City%20makes%20progress%20towards%20tree%20planting%20goal%20as%20tree%20canopy%20expands",
+      "tag": "Edmonton · Architecture · Awards · Prix Versailles · Coronation Park",
+      "title": "Coronation Park Sports and Recreation Centre wins international interior design prize, the only Canadian project on the 2026 Prix Versailles lists",
+      "deck": "The centre, which opened Jan. 27, 2026, received the \"Special prize for an Interior\" on the World’s Most Beautiful Arenas List 2026 at a ceremony at UNESCO Headquarters in Paris on Dec. 10.",
+      "body": "The Coronation Park Sports and Recreation Centre in central-north Edmonton has received the \"Special prize for an Interior\" on the Prix Versailles World’s Most Beautiful Arenas List 2026, according to a Prix Versailles press release dated Dec. 11, 2026.\n\nThe release lists \"Coronation Park Centre, Edmonton, Canada\" as the recipient of the interior special prize in the Sports category. The top \"Prix Versailles\" title in that category went to the Unipol Dome in Milan, Italy, and the \"Special prize for an Exterior\" went to the Prince Moulay Abdellah Stadium in Rabat, Morocco.\n\n\"The Prix Versailles World Ceremony was held on 10 December 2026 at UNESCO Headquarters,\" the release said.\n\nThe centre is the only Canadian project among the 2026 laureates across the eight Prix Versailles categories: museums, emporiums, hotels, restaurants, airports, campuses, passenger stations and sports. CTV News Edmonton reported that the centre is the only Canadian building to be awarded a Prix Versailles prize this year in all categories.\n\nThe centre was one of seven facilities named to the World’s Most Beautiful Arenas List 2026 on Oct. 19, 2026, according to Prix Versailles and the City of Edmonton. \"Coronation Park Sports and Recreation Centre is not just a facility. It is a destination, a community connector,\" Mayor Andrew Knack said in the city’s Oct. 19 news release.\n\nThe centre opened Jan. 27, 2026, serving as a social and recreational hub for central-north Edmonton, the city said. It is connected to the Peter Hemingway Aquatic Centre and includes a 250-metre Category A indoor cycling track, the city said. The facility is the only Category A indoor cycling track in western Canada and one of three in the country, and it was designed by hcma architecture + design and Dub Architects in collaboration with velodrome specialists FaulknerBrowns, CTV News Edmonton reported.",
+      "source": "Prix Versailles · City of Edmonton · CTV News Edmonton",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.prix-versailles.com/_files/ugd/a1118c_671473235ca749ad8b4f1703bf0c27e4.pdf",
       "sources": [
         {
-          "name": "City of Edmonton, news release, \"City makes progress towards tree planting goal as tree canopy expands\", Dec. 22, 2026, full text in the City of Edmonton Open Data \"Media Releases\" dataset",
-          "url": "https://data.edmonton.ca/resource/r9z6-7mh8.json?headline=City%20makes%20progress%20towards%20tree%20planting%20goal%20as%20tree%20canopy%20expands"
+          "name": "Prix Versailles, press release, \"Prix Versailles 2026: Celebration of the World’s Most Beautiful Lists and World Titles Announcement\", Paris, Dec. 11, 2026 (PDF)",
+          "url": "https://www.prix-versailles.com/_files/ugd/a1118c_671473235ca749ad8b4f1703bf0c27e4.pdf"
         },
         {
-          "name": "CTV News Edmonton, \"Why 2026 was a record-breaking year for Edmonton’s urban forest\", Dec. 22, 2026, 10:29 AM MT (image source)",
-          "url": "https://www.ctvnews.ca/edmonton/article/why-2026-was-a-record-breaking-year-for-edmontons-urban-forest/"
+          "name": "City of Edmonton, news release, \"Coronation Park Recreation Centre recognized on World’s Most Beautiful Arenas List\", Oct. 19, 2026, full text in the City of Edmonton Open Data \"Media Releases\" dataset",
+          "url": "https://data.edmonton.ca/resource/r9z6-7mh8.json?headline=Coronation%20Park%20Recreation%20Centre%20recognized%20on%20World%E2%80%99s%20Most%20Beautiful%20Arenas%20List"
+        },
+        {
+          "name": "CTV News Edmonton, \"Edmonton sports centre only Canadian project to earn international architecture award\", Dec. 23, 2026, 11:12 AM MT",
+          "url": "https://www.ctvnews.ca/edmonton/article/edmonton-sports-centre-only-canadian-project-to-earn-international-architecture-award/"
         }
       ],
-      "id": "013-07-edmonton-403433-trees-shrubs-planted-2026-canopy-14-5-per-cent",
-      "image": "images/013-07-edmonton-403433-trees-shrubs-planted-2026-canopy-14-5-per-cent.jpg",
-      "image_credit": "Edmonton has a goal of planting two million trees to reach 20 per cent forest canopy coverage by 2071. (Evan Klippenstein/CTV News Edmonton)"
-    },
-    {
-      "section": "Canada",
-      "tag": "Canada · Trade · U.S. tariffs · Autos · Steel",
-      "title": "U.S. tariffs on some Canadian-made vehicles and parts could rise to 50 per cent on Jan. 1 if Trump follows through",
-      "deck": "The threat dates from an Aug. 24, 2026, Truth Social post by President Donald Trump, and no executive order has followed it.",
-      "body": "U.S. tariffs on some Canadian-made vehicles and parts could increase to 50 per cent on Jan. 1, 2027, if President Donald Trump follows through on a threat he made in August 2026, after trade negotiations with Canada fell apart.\n\nThe threat came in a post on Trump's social media platform, Truth Social, on Aug. 24, 2026, two days after the U.S. imposed Section 338 tariffs of up to 50 per cent on hundreds of Canadian items ranging from cement to hockey sticks. \"On January First, 2027, Tariffs on all Cars, Trucks, both large and small, Automotive Parts, and Steel, will be increased to 50 per cent. Build in the U.S. and there are ZERO TARIFFS,\" Trump wrote, as quoted by Global News. Canada then put in place \"dollar-for-dollar\" counter-tariffs on U.S. goods in September 2026, Global News reported.\n\nThe post has not been followed by an executive order or further specifics, Global News reported on Tuesday, Dec. 22, 2026. CBC News reported on Thursday, Dec. 17, that \"Despite making the very public threat, Trump has not taken any administrative action to ensure those new tariffs actually roll out.\"\n\nCanadian-built cars, trucks and some parts have already been tariffed at a rate of about 25 per cent since 2025, Global News reported. Under a White House proclamation signed March 26, 2025 (Proclamation 10908), the 25 per cent tariff applies to automobiles from April 3, 2025, and to automobile parts no later than May 3, 2025. For automobiles that qualify for preferential treatment under the Canada-United States-Mexico Agreement (CUSMA), the proclamation allows the 25 per cent to be applied \"exclusively to the value of the non-U.S. content of the automobile.\" It also says the 25 per cent \"shall not apply to automobile parts that qualify for preferential treatment under the USMCA\" until the U.S. Commerce Department sets up a process to apply it only to their non-U.S. content.\n\nMany auto parts are exempt from tariffs or face lower rates under CUSMA, and it isn't clear how a 50 per cent tariff on auto parts would work given those exemptions, Global News reported. Trump also threatened 50 per cent tariffs on steel products on Jan. 1, \"but it's unclear what that would look like considering almost all Canadian steel products are already subject to 50 per cent tariffs,\" Global News reported.\n\nU.S. Ambassador to Canada Pete Hoekstra said in a statement emailed to CBC News, which CBC News reported on Thursday, Dec. 17: \"In regards to President Trump's statement on 50 per cent auto tariffs beginning on Jan. 1, 2027, I would take the president very, very seriously.\" \"We're hoping that we will have a deal or enough progress made that says we're going to extend this deadline for a short period of time. The ultimate decision will be made by the president and his team,\" he said.\n\nPrime Minister Mark Carney said in a year-end interview with Radio-Canada on Friday, Dec. 18, that Canada has nearly reached a trade agreement with the U.S. \"Everything needs to be settled. We're almost there, but we're not there yet,\" Carney said, in CBC News's translation from French. \"I'm sure I'll be working on this over the holidays,\" he said. Although Canada-U.S. trade negotiations are ongoing, neither side has signalled much progress has been made, Global News reported on Tuesday, Dec. 22.\n\n\"The odds of the threat being executed and lasting for any significant period are low. Not zero, given observed appetite for doing silly things, but low,\" said Derek Holt, vice-president and head of Capital Markets Economics at Scotiabank, in a note from Dec. 18, as quoted by Global News.\n\n\"If he was to follow through, it would be going from 25 to 50 percent on autos, and then possibly on auto parts by actually getting rid of that [CUSMA] exemption and implementing a 50 per cent tariff on auto parts—but that's not clear right now,\" said John Boscariol, a trade lawyer at McCarthy Tétrault, as quoted by Global News. \"I think the more likely outcome is either a deal between the two countries or at least an agreement to keep on talking without implementing additional duties,\" he said.",
-      "source": "Global News · The White House · CBC News",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://globalnews.ca/news/12198682/donald-trump-tariffs-jan-1/",
-      "sources": [
-        {
-          "name": "Global News, \"Another U.S. tariff increase is looming for Jan. 1 for Canada\", Dec. 22, 2026, 12:18 PM MT (image source)",
-          "url": "https://globalnews.ca/news/12198682/donald-trump-tariffs-jan-1/"
-        },
-        {
-          "name": "The White House, \"ADJUSTING IMPORTS OF AUTOMOBILES AND AUTOMOBILEPARTS INTO THE UNITED STATES\" (Proclamation 10908), March 26, 2025",
-          "url": "https://www.whitehouse.gov/presidential-actions/2025/03/adjusting-imports-of-automobiles-and-autombile-parts-into-the-united-states/"
-        },
-        {
-          "name": "CBC News, \"Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador\", Dec. 17, 2026, 10:50 AM MT",
-          "url": "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697"
-        },
-        {
-          "name": "CBC News, \"Carney says he will be working on U.S. trade deal over the holidays\", Dec. 18, 2026, 3:00 PM MT",
-          "url": "https://www.cbc.ca/news/politics/carney-trump-trade-negotiations-interview-9.7467811"
-        }
-      ],
-      "id": "013-09-us-tariff-increase-vehicles-parts-could-come-jan-1-2027",
-      "image": "images/013-09-us-tariff-increase-vehicles-parts-could-come-jan-1-2027.webp",
-      "image_credit": "Shipping containers are seen at the Atlantic Hub container terminal in Halifax on Monday, February 3, 2025."
-    },
-    {
-      "section": "Canada",
-      "tag": "Canada · Immigration · India · Students · Business visitors",
-      "title": "Canada and India sign Migration and Mobility Partnership Arrangement during Modi's visit",
-      "deck": "The federal government says it intends to pilot streamlined study permit processing for eligible students at select institutions, while Conservative and NDP critics say the unpublished details leave the impact unclear.",
-      "body": "Canada and India signed a Migration and Mobility Partnership Arrangement (MMPA) and a complementary Letter of Intent during Indian Prime Minister Narendra Modi's visit to Canada on Dec. 11 and 12, 2026. A Prime Minister's Office news release dated Saturday, Dec. 12, describes them as intended \"to strengthen collaboration on migration – combatting fraud and irregular migration, improving processing efficiency, and facilitating legitimate migration within Canada's planned immigration levels.\"\n\nThe date of the signing differs between accounts. CBC News reported that India's high commissioner to Canada, Shri Dinesh Patnaik, posted on Dec. 11 that he had signed the arrangement with Canada's deputy immigration minister, Ted Gallivan, the same day Modi landed in Canada. The PIE News reported that it was \"Signed in Toronto on December 11\". CTV News, in a story published Dec. 13, wrote that the agreement \"was also signed that day\", referring to Modi's visit on Saturday, Dec. 12. The joint statement by the two prime ministers, dated Dec. 12, welcomed \"the signing\".\n\nIn the joint statement, the leaders \"welcomed the signing of the Canada-India Migration and Mobility Partnership Arrangement, establishing a framework for sustained practical cooperation on lawful mobility pathways, protection of nationals, removals, immigration integrity, and efforts to combat irregular migration and associated criminal networks.\" It added: \"India welcomed Canada's intention to streamline visa processing for eligible students attending a select group of designated learning institutions and to establish a trusted business visitors pilot recognising the contribution of mobility to stronger people-to-people ties, knowledge exchange, and business opportunities in both countries.\"\n\nThe federal immigration minister's office said in a statement, as quoted by CBC News, that \"Canada intends to pilot a new approach to streamline study permit processing for eligible international students, including Indian nationals, attending a select group of designated learning institutions.\" The office also said the arrangement would \"help facilitate business travel for employees of eligible companies operating in India,\" working with Global Affairs Canada to \"select businesses … based on set criteria, including their reputation, economic benefit to Canada and demonstrated compliance with immigration requirements.\" The office said most visitors would receive a decision within two weeks, CBC News reported.\n\nA spokesperson for Immigration, Refugees and Citizenship Canada (IRCC) told The PIE News: \"It's important to note that the MMPA is a framework for cooperation and does not create new work permit categories or provide a pathway to permanent residency.\" A spokesperson for Immigration Minister Lena Metlege Diab told CTV News that \"Closer co-operation with India does not change Canada's immigration levels plan tabled in the fall,\" and added, \"More details will be shared in due course.\"\n\nNeither Canada nor India has publicly released the texts of the partnership arrangement or the letter of intent, CBC News reported. CBC News said it asked the Immigration Department for copies and was referred to Global Affairs Canada, which requested more time to reply.\n\nIn a statement, Conservative immigration critic Michelle Rempel Garner said, \"Canadians deserve to immediately see the details and understand the impact Mark Carney's new immigration deal with India will have on the resources they rely on,\" as quoted by CBC News. CBC News reported that she questioned the agreement's effect on housing, hospitals, jobs, wages and social services, and wanted to know exactly how many people would be admitted.\n\nIn an open letter to Diab, NDP immigration critic Jenny Kwan said \"significant questions remain about the implications of its immigration and temporary labour mobility provisions for Canadian workers, employers and our broader immigration system,\" as quoted by CBC News. She said Canadians should know \"precisely what the government has negotiated,\" including \"any commitments that affect work permits, employer mobility, occupational categories or labour market assessments.\"\n\nAt a news conference Monday, Dec. 21, in Halifax, CBC News asked Diab what the government's overall goal was with the arrangement, and she responded by referring to the immigration levels plan tabled in Parliament in November, CBC News reported. \"The trade agreement will have no significant impact whatsoever,\" Diab said. \"It will still all be part of our immigration levels plan … we're keeping absolutely nothing under wraps.\" CBC News reported that the levels plan would see 220,000 new temporary workers, 150,000 international students and 380,000 new permanent residents in 2027.",
-      "source": "Prime Minister of Canada · CBC News · CTV News · The PIE News",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security",
-      "sources": [
-        {
-          "name": "Prime Minister of Canada, news release, \"Prime Minister Carney deepens partnership with India across trade, security, energy, and culture\", Dec. 12, 2026",
-          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
-        },
-        {
-          "name": "Prime Minister of Canada, \"Joint statement by Prime Minister Carney and Prime Minister Modi: Transforming Canada-India relations to strategically shape our shared future\", Dec. 12, 2026",
-          "url": "https://www.pm.gc.ca/en/news/statements/2026/12/12/joint-statement-prime-minister-carney-and-prime-minister"
-        },
-        {
-          "name": "CBC News, \"Feds insist new Canada-India immigration pact fast-tracks applications. Opposition MPs want the details\", Dec. 22, 2026, 3:00 AM MT, updated 6:29 AM MT",
-          "url": "https://www.cbc.ca/news/politics/modi-carney-9.7470827"
-        },
-        {
-          "name": "CTV News, \"Canada, India sign agreement to streamline visas. What does it mean for Canada’s immigration cap?\", Dec. 13, 2026 (image source)",
-          "url": "https://www.ctvnews.ca/canada/article/canada-india-sign-agreement-to-streamline-visas-what-does-it-mean-for-canadas-immigration-cap/"
-        },
-        {
-          "name": "The PIE News, \"Canada and India sign mobility pact as Modi backs branch campuses\", Dec. 17, 2026",
-          "url": "https://thepienews.com/canada-and-india-sign-mobility-pact-as-modi-backs-branch-campuses/"
-        }
-      ],
-      "id": "013-10-canada-india-immigration-pact",
-      "image": "images/013-10-canada-india-immigration-pact.jpg",
-      "image_credit": "Prime Minister Mark Carney and Indian Prime Minister Narendra Modi make joint statements on Parliament Hill, during a visit to Ottawa, on Saturday, Dec. 12, 2026. THE CANADIAN PRESS/Justin Tang"
-    },
-    {
-      "section": "Canada",
-      "tag": "Canada · Justice · Conviction review · Welland · New trial",
-      "title": "Justice Minister Sean Fraser orders new trial for John Brady Dovak in 1988 Welland manslaughter case",
-      "deck": "The Department of Justice Canada says the decision is not about guilt or innocence and returns the case to the courts so new information can be considered.",
-      "body": "Justice Minister Sean Fraser has ordered a new trial for John Brady Dovak, who was convicted of manslaughter in 1988, the Department of Justice Canada said Monday, Dec. 21, 2026. Dovak was convicted in Welland, Ont., in the death of his nine-week-old son, Jeremy, Innocence Canada said.\n\n\"The Honourable Sean Fraser, Minister of Justice and Attorney General of Canada, has ordered a new trial following a criminal conviction review in the case of John Brady Dovak under the conviction review provisions of the Criminal Code,\" the department said in a news release. \"After an in-depth review, the Minister found reasonable grounds to conclude that a miscarriage of justice likely occurred in John Brady Dovak's 1988 conviction. This is the result of the identification of new information that was not before the courts at the time of his trial or appeal. The order returns the case to the courts for the new information to be considered.\"\n\n\"The decision to order a new trial is not a decision about the guilt or innocence of the applicants. It is a decision to return the matter to the courts where the new relevant legal issues may be determined according to the law,\" the department said. \"My decision does not decide guilt or innocence, as that will rest with the courts,\" Fraser said in the release. The department said conviction reviews are conducted under section 696.1 of the Criminal Code, which allows the minister to order a new trial or appeal once rights of appeal have been exhausted.\n\nThe release did not describe the facts of the 1988 case or the nature of the new information.\n\nDovak was convicted and sentenced to four years in prison on Oct. 20, 1988, after a jury trial in Welland, Innocence Canada said. The Court of Appeal of Ontario dismissed his appeal in 1989, and the Supreme Court of Canada declined to hear his case in 1990, The Canadian Press reported.\n\nInnocence Canada said that in the early morning hours of Saturday, Feb. 21, 1987, Dovak picked up his nine-week-old son, Jeremy, from his crib in their Welland home and realized he was not breathing, and that Jeremy died the next day. Innocence Canada said then Dr. Charles Smith carried out Jeremy's autopsy and concluded that Jeremy had been shaken to death, and that Smith was the main prosecution witness at the trial. The Canadian Press reported that the case is the latest connected to Smith, a pediatric pathologist who was discredited and had his licence stripped more than a decade ago, and that Smith was stripped of his medical licence in 2011.\n\nInnocence Canada said that after obtaining reports on the case from a forensic pathologist and a biomechanical engineer, it adopted Dovak's case and filed an application on his behalf with the minister on Feb. 7, 2025. The Globe and Mail reported that a forensic pathologist concluded natural causes could have been behind the baby's death, and that the Innocence Canada file stated the 1988 jury was never presented with the possibility of a death by natural causes.\n\nInnocence Canada said in its release that the minister had \"QUASHED THE 1988 MANSLAUGHTER CONVICTION\", and that he \"further directed a new trial for Mr. Dovak since he does not have the power to order an acquittal.\" In a statement released by Innocence Canada, Dovak said: \"After all these years, it is hard to believe that my wrongful conviction has been quashed at the stroke of the Minister's pen.\" \"Nothing can make up for the last 40 years during which I have lived with the shame of people thinking I killed my 9-week-old son, but at long last I can hold my head high. I loved Jeremy and never did anything to hurt him,\" he said.\n\nInnocence Canada said it expects the new trial to occur early in 2027.",
-      "source": "Department of Justice Canada · Innocence Canada · CBC News · The Globe and Mail",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://www.canada.ca/en/department-justice/news/2026/12/minister-of-justice-orders-new-trial-in-ontario-case-following-conviction-review.html",
-      "sources": [
-        {
-          "name": "Department of Justice Canada, news release, \"Minister of Justice orders new trial in Ontario case following conviction review\", Dec. 21, 2026",
-          "url": "https://www.canada.ca/en/department-justice/news/2026/12/minister-of-justice-orders-new-trial-in-ontario-case-following-conviction-review.html"
-        },
-        {
-          "name": "Innocence Canada, \"Manslaughter Conviction Quashed After 39 Years by the Minister of Justice, Sean Fraser\", Dec. 21, 2026, 10:14 AM MT",
-          "url": "https://innocencecanada.com/manslaughter-conviction-quashed-after-39-years-by-the-minister-of-justice-sean-fraser/"
-        },
-        {
-          "name": "CBC News / The Canadian Press, \"Justice minister orders new trial for Welland, Ont., man's 1988 'shaken baby' conviction\", Dec. 21, 2026, 8:35 PM MT",
-          "url": "https://www.cbc.ca/news/canada/hamilton/john-brady-dovak-welland-9.7471255"
-        },
-        {
-          "name": "The Globe and Mail, \"B.C. man on verge of exoneration in shaken baby case\", Dec. 21, 2026, 3:00 PM MT, updated 8:14 PM MT",
-          "url": "https://www.theglobeandmail.com/canada/article-bc-man-verge-of-exoneration-shaken-baby-case/"
-        },
-        {
-          "name": "CTV News / The Canadian Press, \"Justice minister orders new trial for man in 1988 manslaughter conviction in Ontario\", Dec. 21, 2026 (image source)",
-          "url": "https://www.ctvnews.ca/toronto/article/justice-minister-orders-new-trial-for-man-in-1988-manslaughter-conviction-in-ontario/"
-        }
-      ],
-      "id": "013-11-fraser-orders-new-trial-1988-welland-case",
-      "image": "images/013-11-fraser-orders-new-trial-1988-welland-case.jpg",
-      "image_credit": "Minister of Justice Sean Fraser speaks with reporters before cabinet on Parliament Hill in Ottawa, Tuesday, Dec. 1, 2026. THE CANADIAN PRESS/Adrian Wyld"
-    },
-    {
-      "section": "Alberta",
-      "tag": "Alberta · Health · COVID-19 · Influenza · Respiratory viruses",
-      "title": "Alberta's weekly COVID-19 cases rise to 699 as flu season death toll reaches 112",
-      "deck": "The province's respiratory virus dashboard shows 12.1 per cent of COVID-19 tests were positive in the week of Dec. 6 to 12, and 57 of the 112 flu deaths this season were in the Calgary zone.",
-      "body": "Alberta recorded 699 laboratory-confirmed COVID-19 cases in the week of Dec. 6 to 12, 2026, up from 504 the week before and 241 in the week starting Nov. 1, according to the province's respiratory virus dashboard. The dashboard was updated Dec. 18, 2026, and says updates \"will be paused on December 22, 2026 and resume the week of January 4, 2027.\"\n\nCOVID-19 test positivity was 12.1 per cent in the week of Dec. 6 to 12, the dashboard shows. There were 153 people in hospital with COVID-19 and 9 in intensive care on the last day of the reporting period, and 3 COVID-19 deaths were recorded that week. Since the season began on Aug. 30, 2026, Alberta has recorded 3,344 COVID-19 cases and 32 COVID-19 deaths.\n\nInfluenza accounted for 829 cases in the week of Dec. 6 to 12, down from a peak of 1,597 in the week starting Nov. 8, according to the dashboard. Flu test positivity was 14.4 per cent that week, with 286 people in hospital and 31 in intensive care. Alberta has recorded 9,339 flu cases and 112 flu deaths this season, including 57 deaths in the Calgary zone, where 1,076 people have been hospitalized with the flu this season. The Edmonton zone has recorded 43 flu deaths this season.\n\nThe dashboard notes that information on the reason for hospitalization may be delayed and numbers are subject to change.\n\nCTV News Calgary reported that COVID-19 cases have been climbing since early November, and that the province says it's not uncommon to see infection rates climb this time of year, as more people spend time together indoors.\n\n\"COVID now is an endemic virus in Alberta—it's not going away,\" said Dr. Craig Jenne, a University of Calgary infectious-disease expert, as quoted by CTV News Calgary. \"It's going to be here every respiratory virus season, and it's something we have to treat seriously just as we do influenza and RSV,\" Jenne said.",
-      "source": "Government of Alberta · CTV News",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://www.alberta.ca/stats/dashboard/respiratory-virus-dashboard.htm",
-      "sources": [
-        {
-          "name": "Government of Alberta, \"Respiratory virus dashboard\", data up to Dec. 12, 2026, updated Dec. 18, 2026",
-          "url": "https://www.alberta.ca/stats/dashboard/respiratory-virus-dashboard.htm"
-        },
-        {
-          "name": "CTV News Calgary, \"‘Something we have to treat seriously’: COVID-19 cases climb ahead of Christmas\", Dec. 22, 2026, 6:53 AM MT (image source)",
-          "url": "https://www.ctvnews.ca/calgary/article/something-we-have-to-treat-seriously-covid-19-cases-climb-ahead-of-christmas/"
-        }
-      ],
-      "id": "013-12-alberta-covid-19-cases-climb-flu-season-112-deaths",
-      "image": "images/013-12-alberta-covid-19-cases-climb-flu-season-112-deaths.jpg",
-      "image_credit": "Alberta’s COVID-19 cases continue to climb ahead of Christmas. It comes as the province grapples with a flu season that’s already claimed more than 110 lives. (File image)"
-    },
-    {
-      "section": "Canada",
-      "tag": "Canada · Canadian Blood Services · Cybersecurity · Blood donation",
-      "title": "Canadian Blood Services responding to cybersecurity incident involving unauthorized network access",
-      "deck": "Online services and future appointment booking are temporarily unavailable, but donor centres remain open and appointments are proceeding as scheduled.",
-      "body": "Canadian Blood Services says it is responding to a cybersecurity incident involving unauthorized access to its network.\n\n“On December 21, Canadian Blood Services became aware of technical issues, which we have since determined were the result of a cybersecurity incident involving unauthorized access to our network,” the organization says in a frequently asked questions section on its website. “We immediately took steps to contain the incident and secure our IT environment, including taking a number of systems offline.”\n\n“Canadian Blood Services is responding to a cybersecurity incident. We have taken immediate steps to contain the incident and are working to restore affected services as quickly and safely as possible,” a notice on its website says. The organization’s online services were “temporarily unavailable” Tuesday afternoon, Dec. 22, The Canadian Press reported. News outlets have described the incident as a cybersecurity breach.\n\n“Future appointment booking is temporarily unavailable,” Canadian Blood Services says. “Donors may experience difficulties booking or rescheduling appointments while systems are offline. We are working urgently to restore this functionality and exploring alternative arrangements to support donations. Some services may take longer than usual.”\n\n“Donor centres remain open and appointments are proceeding as scheduled. Our collection and distribution operations remain operational,” the organization says. “Patients continue to rely on donors, and we strongly encourage everyone with an existing appointment to attend as scheduled.” “Walk-ins are also welcome and will be accommodated to the best of our ability,” it says in a media statement, and donors are encouraged to drop in to any donor centre during opening hours.\n\nAsked whether any donor or personal information has been compromised, Canadian Blood Services says: “Our investigation is ongoing, and at this early stage, we have no evidence that any information has been misused.” “If our investigation identifies any misuse of information, we will ensure that all necessary notifications are provided,” it says, and it says it has informed the appropriate authorities about the incident. “We have engaged leading cybersecurity experts to support our response,” the media statement says.\n\n“Our ability to ensure that giving and receiving blood, plasma, platelets, stem cells, organs and tissues has not been compromised – it remains safe and top of mind in everything we do,” the media statement says.\n\nCanadian Blood Services says people who need assistance can call 1-888-2 DONATE (1-888-236-6283).",
-      "source": "Canadian Blood Services · The Canadian Press",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://at.blood.ca/updates/",
-      "sources": [
-        {
-          "name": "Canadian Blood Services, “Our online services are temporarily unavailable”",
-          "url": "https://at.blood.ca/updates/"
-        },
-        {
-          "name": "Canadian Blood Services, “Cybersecurity Incident: Media Statement and External FAQ”",
-          "url": "https://at.blood.ca/updates/media-statement/"
-        },
-        {
-          "name": "CityNews Edmonton / The Canadian Press, “Canadian Blood Services responding to cybersecurity breach, donor centres still open”, Dec. 22, 2026, posted 1:20 PM MT, updated 1:36 PM MT (image source)",
-          "url": "https://edmonton.citynews.ca/2026/12/22/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/"
-        }
-      ],
-      "id": "013-13-canadian-blood-services-cybersecurity-breach",
-      "image": "images/013-13-canadian-blood-services-cybersecurity-breach.jpg",
-      "image_credit": "A blood donor clinic pictured at a shopping mall in Calgary, Alta., Friday, March 27, 2020. THE CANADIAN PRESS/Jeff McIntosh"
+      "id": "014-06-coronation-sports-centre-prix-versailles-architecture-award",
+      "image": "images/014-06-coronation-sports-centre-prix-versailles-architecture-award.jpg",
+      "image_credit": "The Coronation Park Sports and Recreation Centre is seen on Oct. 15, 2025. (CTV News Edmonton/Cam Wiebe)"
     },
     {
       "section": "Edmonton",
-      "tag": "Edmonton · Spruce Grove · Tri-Leisure Centre · Threat · Shelter-in-place · RCMP",
-      "title": "Tri-Leisure Centre in Spruce Grove placed under shelter-in-place order after another threat",
-      "deck": "RCMP swept the building, all patrons were accounted for, and the order was lifted and the facility reopened; it was the third threat at the centre since Nov. 30.",
-      "body": "The Tri-Leisure Centre in Spruce Grove was placed under a shelter-in-place order Tuesday afternoon, Dec. 22, 2026, “following another threat,” the centre said in a Facebook post. “The RCMP attended the facility and conducted a sweep of the building. All patrons were accounted for throughout the situation,” the post reads, as quoted by CityNews Edmonton.\n\nThe shelter-in-place order has since been lifted and the facility has reopened, CityNews reported. CTV News Edmonton reported that officials received the all-clear, the lockdown was lifted and regular operations resumed. The centre was locked down on Tuesday afternoon, witnesses told CTV News Edmonton. The doors were locked and people were temporarily kept inside, one customer said, according to CTV.\n\n“The safety and well-being of our patrons and staff remain our top priority,” the centre’s post continues. “We appreciate everyone’s patience, cooperation and understanding.” CityNews said police have not confirmed the latest threat.\n\nSpruce Grove’s Tri-Leisure Centre received two threats in two days, and Tuesday’s was the third threat against the facility in just over three weeks, CityNews reported.\n\nOn Monday, Dec. 21, an unsubstantiated threat led to the facility’s full evacuation, CityNews reported. Staff at the centre called 911 at 6:58 AM MT, and the threat was ultimately deemed unfounded, but the recreation centre remained closed all day, CTV News Edmonton reported on Dec. 21. The nearby Holiday Inn also received a bomb threat at 2:15 AM MT Monday morning that was also deemed unfounded, RCMP said, according to CTV. CityNews reported that a hotel near Jennifer Heil Way in Spruce Grove was also threatened Monday, and that both establishments received the threats by phone call.\n\nOn Nov. 30, 2026, at approximately 5:47 PM MT, Parkland RCMP responded to a report of a bomb threat at the Tri-Leisure Centre, the detachment said in a release dated Dec. 1. Members, with assistance from RCMP Police Dog Services, worked with facility staff to evacuate the building, and Spruce Grove Fire Services also attended. “A thorough search of the facility was conducted, and the threat was determined to be unfounded,” the release said.\n\n“Parkland RCMP reminds the public that threats of this nature can cause significant disruptions to businesses and divert emergency services from other calls for assistance,” Mounties said in a news release Tuesday, as quoted by CityNews.",
-      "source": "CityNews Edmonton · CTV News Edmonton · Parkland RCMP",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://edmonton.citynews.ca/2026/12/22/back-to-back-threats-tri-leisure-centre-spruce-grove/",
+      "tag": "Edmonton · New Year’s Eve · Fireworks · Churchill Square · Events",
+      "title": "Edmonton’s free New Year’s Eve Downtown Festival & Fireworks set for Thursday, Dec. 31, with fireworks at 8:30 PM MT and midnight MT",
+      "deck": "The City of Edmonton says the festival runs from 6:00 PM MT to 12:15 AM MT at City Hall, Sir Winston Churchill Square and City Hall Plaza, with headliner Cadence Weapon and a midnight countdown with Mayor Andrew Knack.",
+      "body": "Edmonton’s free New Year’s Eve Downtown Festival & Fireworks will take place Thursday, Dec. 31, 2026, from 6:00 PM MT to 12:15 AM MT at City Hall, Sir Winston Churchill Square and City Hall Plaza, the City of Edmonton said in a news release Wednesday, Dec. 23.\n\n\"This year’s New Year’s Eve celebration features an early fireworks show at 8:30 p.m. for families and attendees of the World Juniors Canada vs. Czechia game, a traditional midnight fireworks display and an exciting musical lineup,\" the city said. \"Each fireworks display will last approximately 10 minutes and light up the skies over City Hall.\"\n\nFireworks will be deployed on 103A Avenue between 99 Street and 100 Street, with pyrotechnics on the City Hall roof, and the best views are from Sir Winston Churchill Square and City Hall Plaza, the city’s New Year’s Eve event page says.\n\nOn the Churchill Square main stage, the music starts at 6:15 PM MT with a Sharon, Lois and Bram singalong with Sharon and Randi, followed by local singer-songwriter Kaeley Jade from 7:30 to 8:15 PM MT and the early fireworks at 8:30 PM MT, according to the city. Local punk rock band Calling All Captains is scheduled for 9:45 to 10:30 PM MT, and \"former Edmonton Poet Laureate and award-winning hip-hop lyricist Cadence Weapon will headline this year’s festival\" from 11:00 to 11:50 PM MT. At midnight MT, Mayor Andrew Knack will lead the countdown, followed by fireworks.\n\nDJ Denise Acorda will keep the energy up between performances, the city said. Visitors can also enjoy free skate rentals at the City Hall Plaza skating rink, courtesy of the Edmonton Arts Council, along with roving entertainers, interactive activities and food trucks throughout the night.\n\nIn the Arts District, the Stanley A. Milner Library will offer free activities and storytelling from 9:00 AM MT to 5:00 PM MT, with a Sharon and Randi autograph signing from 4:00 to 5:00 PM MT, the city said. The Royal Alberta Museum opens at 10:30 AM MT with regular admission, and the Art Gallery of Alberta will offer free family-friendly activities starting at 4:00 PM MT, with performances by Tom Wilson and Melafrique starting at 9:00 PM MT. The Citadel Theatre opens at 6:00 PM MT, and performances at the Winspear Centre run from 6:05 to 11:10 PM MT.\n\nAt ICE District, World Juniors Fan Fest will open at 2:00 PM MT, and Team Canada will take on Czechia at 5:00 PM MT at Rogers Place to wrap up the preliminary round of the 2027 IIHF World Junior Championship, the city said.\n\nCBC Edmonton will join the celebration in Churchill Square as part of Live Cross-Canada Countdown, the city said.\n\nRiders can board buses and LRT for free from 6:00 PM MT Dec. 31 until the end of service at approximately 3:00 AM MT Jan. 1, the city said. From 7:30 AM MT Dec. 31 to 2:00 AM MT Jan. 1, routes 1A/B, 7, 120X, 523 and 701 will be on detour because of the closure of 103A Avenue, and route 500X will be on detour from 4:30 PM MT to 2:00 AM MT.\n\n\"Enjoy $5 parking starting at 5 p.m. at the Canada Place and Stanley A. Milner Library parkades,\" the release said. The City Hall parkade will be closed to the public starting at 5:00 PM MT Dec. 31 because it falls within the fireworks safety zone, and vehicles already inside must be removed by 4:00 PM MT, the city said.\n\nRoad and sidewalk closures will be in effect until approximately 2:00 AM MT Jan. 1, starting at 7:00 AM MT Dec. 31 with a full closure of 99 Street from 102 Avenue to 102A Avenue, the city said.",
+      "source": "City of Edmonton · CityNews Edmonton",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.edmonton.ca/attractions_events/schedule_festivals_events/new-years-eve",
       "sources": [
         {
-          "name": "Parkland RCMP, news release, “Parkland RCMP respond to bomb-threat complaint in Spruce Grove”, Dec. 1, 2026",
-          "url": "https://www.rcmp.ca/en/alberta/news/2026/12/4359405"
+          "name": "City of Edmonton, news release, \"Ring in the new year at Churchill Square and the Arts District with fireworks, music and more\", Dec. 23, 2026, full text in the City of Edmonton Open Data \"Media Releases\" dataset",
+          "url": "https://data.edmonton.ca/resource/r9z6-7mh8.json?headline=Ring%20in%20the%20new%20year%20at%20Churchill%20Square%20and%20the%20Arts%20District%20with%20fireworks%2C%20music%20and%20more"
         },
         {
-          "name": "CityNews Edmonton, “Back-to-back threats against Tri-Leisure Centre in Spruce Grove”, Dec. 22, 2026, 4:18 PM MT",
-          "url": "https://edmonton.citynews.ca/2026/12/22/back-to-back-threats-tri-leisure-centre-spruce-grove/"
+          "name": "City of Edmonton, \"New Year’s Eve\" event page",
+          "url": "https://www.edmonton.ca/attractions_events/schedule_festivals_events/new-years-eve"
         },
         {
-          "name": "CTV News Edmonton, “Tri-Leisure Centre in Spruce Grove locked down day after bomb threat”, Dec. 22, 2026, published 4:00 PM MT, updated 4:33 PM MT (image source)",
-          "url": "https://www.ctvnews.ca/edmonton/article/tri-leisure-centre-in-spruce-grove-locked-down-day-after-bomb-threat/"
-        },
-        {
-          "name": "CTV News Edmonton, “2nd bomb threat in 3 weeks made against rec centre west of Edmonton”, Dec. 21, 2026",
-          "url": "https://www.ctvnews.ca/edmonton/article/2nd-bomb-threat-in-3-weeks-made-against-rec-centre-west-of-edmonton/"
+          "name": "CityNews Edmonton, \"New Year’s Eve in Edmonton: what to do & where to watch the fireworks\", Dec. 30, 2024 (image source)",
+          "url": "https://edmonton.citynews.ca/2024/12/30/new-years-eve-edmonton-fireworks-2024/"
         }
       ],
-      "id": "013-14-spruce-grove-tri-leisure-centre-lockdown-second-threat",
-      "image": "images/013-14-spruce-grove-tri-leisure-centre-lockdown-second-threat.jpg",
-      "image_credit": "RCMP cruisers in front of the Tri-Leisure Centre in Spruce Grove on Dec. 22, 2026. (CTV News Edmonton)"
+      "id": "014-07-edmonton-new-years-eve-downtown-festival-fireworks-2026",
+      "image": "images/014-07-edmonton-new-years-eve-downtown-festival-fireworks-2026.jpg",
+      "image_credit": "Fireworks over Sir Winston Churchill Square. (Photo Credit: City of Edmonton)"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · RCMP · Wabasca · Search · Officers injured",
+      "title": "RCMP search for Wabasca man wanted on 18 charges after three officers injured by fleeing vehicle",
+      "deck": "An arrest warrant has been issued for Mitchell Noskiye, 25, who police say fled on foot after a vehicle struck and injured three officers during an attempted arrest in Wabasca on Saturday, Dec. 19.",
+      "body": "Alberta RCMP are searching for Mitchell Noskiye, 25, of Wabasca, who is wanted on an arrest warrant for 18 criminal charges after three officers were injured by a fleeing vehicle during an attempted arrest in the northern Alberta hamlet around 8:00 AM MT on Saturday, Dec. 19, 2026.\n\nOfficers in Wabasca came across a vehicle parked outside a home with two occupants who were known to police, RCMP said, according to CTV News Edmonton and CityNews Edmonton. The vehicle was involved in an ongoing police investigation, so officers attempted to arrest the occupants.\n\nWhen officers approached the vehicle, an \"altercation\" occurred, and the suspects fled in the vehicle, striking the three officers in the process, police said, according to CityNews Edmonton. The officers sustained non-serious physical injuries and were treated in hospital, CityNews Edmonton reported, and CTV News Edmonton reported that they have since been released.\n\nPolice found the vehicle a short distance away and arrested a 39-year-old woman who was a passenger without incident. The woman was released from custody without charges, CTV News Edmonton reported. The man driving the vehicle fled on foot and, despite a lengthy search, was still at large on Wednesday, Dec. 23, RCMP said, according to CTV News Edmonton.\n\nAccording to CTV News Edmonton, Noskiye is facing 18 criminal charges, including three counts of assaulting a peace officer, dangerous operation of a motor vehicle, flight from a peace officer, 12 counts of possession of a weapon while prohibited, and resisting arrest. The allegations against him have not been tested in court, CityNews Edmonton reported.\n\nAnyone with information about Noskiye's whereabouts is asked to call Wabasca RCMP at 780-891-3765. Wabasca is 325 kilometres north of Edmonton, CityNews Edmonton reported.",
+      "source": "CTV News Edmonton · CityNews Edmonton",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.ctvnews.ca/edmonton/article/3-mounties-hurt-suspect-at-large-after-man-flees-police-in-northern-alberta/",
+      "sources": [
+        {
+          "name": "CTV News Edmonton, \"3 Mounties hurt, suspect at large after man flees police in northern Alberta\", Dec. 23, 2026, 9:59 AM MT",
+          "url": "https://www.ctvnews.ca/edmonton/article/3-mounties-hurt-suspect-at-large-after-man-flees-police-in-northern-alberta/"
+        },
+        {
+          "name": "CityNews Edmonton, \"Suspect wanted after 3 Mounties struck by vehicle in northern Alberta\", Dec. 23, 2026, 11:54 AM MT",
+          "url": "https://edmonton.citynews.ca/2026/12/23/suspect-wanted-mounties-struck-vehicle-wabasca/"
+        }
+      ],
+      "id": "014-08-rcmp-search-mitchell-noskiye-wabasca-three-officers-injured",
+      "image": "images/014-08-rcmp-search-mitchell-noskiye-wabasca-three-officers-injured.jpg",
+      "image_credit": "An RCMP shoulder patch is seen in Toronto, on Monday, July 27, 2026. THE CANADIAN PRESS/Sammy Kogan"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Calgary · Courts · First-degree murder · Abbeydale",
+      "title": "Four Calgary youths ordered to stand trial for first-degree murder in death of 16-year-old Carter Spivak-Villeneuve",
+      "deck": "Justice Todd LaRochelle issued his decision Wednesday after a preliminary inquiry, and no trial date has been set.",
+      "body": "Four Calgary teenagers accused in the death of 16-year-old Carter Spivak-Villeneuve will stand trial on charges of first-degree murder, Justice Todd LaRochelle ruled Wednesday, Dec. 23, 2026, at the conclusion of a preliminary inquiry.\n\nJustice LaRochelle issued his decision after an inquiry that took just over two weeks, CBC News reported. A preliminary inquiry is a hearing to determine if there is enough evidence to send a case to trial, CBC News reported.\n\nThe hearing's evidence, arguments and Justice LaRochelle's reasons are protected by a publication ban, issued in order to protect the teens' right to a fair trial, CBC News reported.\n\nCarter Spivak-Villeneuve was discovered dead in the early morning hours of Aug. 1, 2025, in the northeast Calgary community of Abbeydale. The Calgary Herald reported that he was discovered at roughly 1:00 AM MT, and that an autopsy later confirmed his death was a homicide.\n\nAt the time of their arrests in 2025, three of the accused teenagers were 15 years old and one was 16. The four accused teenagers cannot be identified because of a publication ban under the Youth Criminal Justice Act.\n\nAt the time of Spivak-Villeneuve's death, police said they believed there was an \"ongoing dispute\" between the victim and the accused. In a Calgary Police Service news release from November 2025, officers said they believed Spivak-Villeneuve knew the suspects and had agreed to meet them that night, the Calgary Herald reported.\n\nIn November 2025, prosecutor Vicki Faulkner gave notice to the court that the Crown intended to seek adult sentences for the four boys if convicted, CBC News reported.\n\nNo trial date has been set, the Calgary Herald reported.",
+      "source": "CBC News · Calgary Herald",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.cbc.ca/news/canada/calgary/carter-spivak-villeneuve-murder-victim-teens-charged-prelim-decision-murder-9.7473259",
+      "sources": [
+        {
+          "name": "CBC News, \"4 youths accused of killing 16-year-old Calgary boy to go on trial for 1st-degree murder\", Dec. 23, 2026, 11:39 AM MT",
+          "url": "https://www.cbc.ca/news/canada/calgary/carter-spivak-villeneuve-murder-victim-teens-charged-prelim-decision-murder-9.7473259"
+        },
+        {
+          "name": "Calgary Herald, \"Four youths will stand trial on first-degree murder charges, accused of killing 16-year-old boy.\", Dec. 23, 2026, 12:49 PM MT",
+          "url": "https://calgaryherald.com/news/trial-ordered-in-carter-spivak-villeneuve-murder/"
+        }
+      ],
+      "id": "014-09-four-calgary-teens-stand-trial-carter-spivak-villeneuve",
+      "image": "images/014-09-four-calgary-teens-stand-trial-carter-spivak-villeneuve.webp",
+      "image_credit": "Carter Spivak-Villeneuve. (Photo courtesy Calgary Police Service)"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Calgary · Courts · Second-degree murder · Skyview Ranch · Fitness",
+      "title": "Psychiatric assessment team believes Michael Lee is unfit to stand trial in Skyview Ranch murder case, court hears",
+      "deck": "A fitness hearing is set for January, when a judge will decide whether Lee, 49, is fit to stand trial; no date has been set.",
+      "body": "The psychiatric assessment team evaluating Michael Lee, 49, believes he is mentally unfit to stand trial, a Calgary court heard Wednesday, Dec. 23, 2026.\n\nMichael Lee and his wife, Helen Lee, 50, are each charged with second-degree murder and indignity to a body after police discovered Rachel Lee's remains inside their Skyview Ranch home in northeast Calgary in October, where the couple lived with their children. The charges have not been proven in court.\n\nOn Wednesday, defence lawyer Andrea Urquhart told the court that the team evaluating her client's psychiatric state believes he is unfit to stand trial, meaning he does not understand the court process and cannot provide instructions to his counsel, CBC News reported. Crown prosecutor Vicky Faulkner, standing in for James Thomas, told the court, \"An initial diagnosis indicated that he's not fit to stand trial,\" the Calgary Herald reported.\n\nThe judge did not rule on Michael Lee's fitness on Wednesday. A fitness hearing will take place in January so that a judge can make a determination whether he is fit to stand trial, and a date has not been set. When someone is found unfit, a trial does not take place until or unless the person's fitness is restored through treatment or other means, CBC News reported.\n\nAt Michael Lee's first court appearance in October, forensic psychiatrist Dr. Ken Hashman told the court that the victim was an adult woman who had been living with Michael and Helen and that she was not related to the couple, CBC News reported.\n\nPolice discovered Rachel Lee's remains on Oct. 27, 2026, when police were called to the home for a check-on-welfare request, CBC News reported. A search of the condo led to the discovery of her remains inside several plastic containers. Police believe Rachel Lee was killed on Oct. 23, 2026, CBC News reported.\n\nThe couple were charged with indignity to a body after the Oct. 27 discovery, and on Dec. 3, 2026, Calgary police laid additional charges, with each of them facing a second-degree murder charge, the Calgary Herald reported.",
+      "source": "CBC News · Calgary Herald",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.cbc.ca/news/canada/calgary/michael-helen-lee-rachel-victim-murder-skyview-ranch-fitness-results-9.7473178",
+      "sources": [
+        {
+          "name": "CBC News, \"Psych assessment team says man accused of murder, storing body parts in bins mentally unfit to stand trial\", Dec. 23, 2026, 11:11 AM MT",
+          "url": "https://www.cbc.ca/news/canada/calgary/michael-helen-lee-rachel-victim-murder-skyview-ranch-fitness-results-9.7473178"
+        },
+        {
+          "name": "Calgary Herald, \"Man accused of murder and dismemberment of body not mentally fit to stand trial, says psychiatrist in initial diagnosis\", Dec. 23, 2026, 12:16 PM MT",
+          "url": "https://calgaryherald.com/news/man-accused-of-murder-and-dismemberment-of-body-not-mentally-fit-to-stand-trial/"
+        }
+      ],
+      "id": "014-10-michael-lee-psychiatric-assessment-unfit-skyview-ranch",
+      "image": "images/014-10-michael-lee-psychiatric-assessment-unfit-skyview-ranch.webp",
+      "image_credit": "Calgary police and fire on scene of a murder at a condo unit in the 200 block of Skyview Ranch N.E. in Calgary on Oct. 27, 2026. The man accused of murder in the case has been found unfit to stand trial in an initial diagnosis by a psychiatrist. (Darren Makowichuk/Postmedia)"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Fort McMurray · RCMP · Fraud · McMurray Métis · Spear phishing",
+      "title": "Ontario man arrested in London, Ont., on Canada-wide warrant over alleged $857,000 spear-phishing fraud against McMurray Métis",
+      "deck": "RCMP say the 58-year-old man was arrested Dec. 9, 2026, released on conditions in Alberta and is scheduled to appear in Fort McMurray court on Jan. 20, 2027.",
+      "body": "A 58-year-old Ontario man has been arrested and charged in connection with a fraud that saw more than $800,000 stolen from the McMurray Métis, RCMP said Wednesday, Dec. 23, 2026.\n\nThe man was arrested on Dec. 9, 2026, in London, Ont., after a Canada-wide warrant was issued for him in October, RCMP said, according to CTV News Edmonton. The warrant followed a multi-year investigation into \"spear phishing,\" which RCMP described as a type of fraud where a fraudster pretends to be a legitimate business to steal money.\n\nAccording to RCMP, the scam led to an estimated loss of $857,000.\n\nThe Ontario man was charged with fraud over $5,000, possession of property obtained by crime over $5,000, and laundering proceeds of crime. The man has not been publicly named, and the charges have not been tested in court.\n\nRCMP said the man was brought to Alberta, where he was released on conditions. He is scheduled to appear in court in Fort McMurray on Jan. 20, 2027.",
+      "source": "CTV News Edmonton",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.ctvnews.ca/edmonton/article/canada-wide-warrant-leads-to-arrest-in-defrauding-of-fort-mcmurray-metis-government/",
+      "sources": [
+        {
+          "name": "CTV News Edmonton, \"Canada-wide warrant leads to arrest in defrauding of Fort McMurray Métis government\", Dec. 23, 2026, 9:40 AM MT",
+          "url": "https://www.ctvnews.ca/edmonton/article/canada-wide-warrant-leads-to-arrest-in-defrauding-of-fort-mcmurray-metis-government/"
+        }
+      ],
+      "id": "014-11-ontario-man-arrested-mcmurray-metis-spear-phishing-fraud",
+      "image": "images/014-11-ontario-man-arrested-mcmurray-metis-spear-phishing-fraud.jpg",
+      "image_credit": "Green light illuminates the keyboard of laptop computer as a man enters the data using the computer keyboard in this arranged photograph in London, U.K. Photographer: Chris Ratcliffe"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Calgary · Fire · Marda Loop · Suspicious fire",
+      "title": "Early-morning fire damages Marda Loop Barber Shop in southwest Calgary and is being investigated as suspicious",
+      "deck": "Firefighters were dispatched at 4:36 AM MT Wednesday, residents of a residential building to the south were temporarily displaced, and no injuries were reported.",
+      "body": "A two-alarm fire tore through Marda Loop Barber Shop in the 1900 block of 33 Avenue S.W. in southwest Calgary early Wednesday, Dec. 23, 2026, and Calgary police say the fire is being investigated as suspicious.\n\nThe Calgary Fire Department was dispatched to the 1900 block of 33 Avenue S.W. for a structure fire at 4:36 AM MT on Dec. 23, the department said in a news release. \"On arrival a single-story commercial structure was fully involved with fire. A second alarm was struck,\" the release said.\n\n\"Crews initiated a rapid interior fire attack significantly reducing the fire size,\" the fire department said. \"The residents of a residential structure to the south of the fire were temporarily displaced.\"\n\n\"17 Apparatus and 50 firefighters attended the incident. No injuries reported,\" the release said. The fire department said at 7:45 AM MT that no cause had been determined at that time and that crews remained on scene looking for hot spots.\n\nPolice confirmed in an email to CBC News that the fire is being investigated as suspicious and said investigators are waiting for firefighters to extinguish remaining hot spots before they enter the building.\n\n\"It is with a heavy heart that we inform you that Marda Loop Barber Shop has suffered significant damage due to a fire,\" the business posted on Instagram, CBC News reported. \"Unfortunately, we will be temporarily closed while we assess the damage and work towards finding a solution. We understand that many of you had appointments scheduled ahead of Christmas, and we sincerely apologize for the inconvenience.\"\n\n33 Avenue S.W. was closed in both directions between 19 Street and 20 Street S.W. during the response, and police said the road had since reopened, CityNews Calgary reported Wednesday morning.",
+      "source": "Calgary Fire Department · CBC News · CityNews Calgary",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://newsroom.calgary.ca/marda-loop-fire/",
+      "sources": [
+        {
+          "name": "Calgary Fire Department, news release, \"Marda Loop Fire\", Dec. 23, 2026, 7:45 AM MT",
+          "url": "https://newsroom.calgary.ca/marda-loop-fire/"
+        },
+        {
+          "name": "CBC News, \"No injuries after major fire at a Marda Loop barbershop\", Dec. 23, 2026, 12:03 PM MT",
+          "url": "https://www.cbc.ca/news/canada/calgary/fire-calgary-marda-loop-barbershop-9.7473219"
+        },
+        {
+          "name": "CityNews Calgary, \"Early-morning Marda Loop fire deemed suspicious: Calgary police\", Dec. 23, 2026, 8:24 AM MT",
+          "url": "https://calgary.citynews.ca/2026/12/23/southwest-calgary-fire-temporarily-displaces-residents-fully-involved-with-fire/"
+        },
+        {
+          "name": "CTV News Calgary, \"Fire at barber shop in Marda Loop being investigated as suspicious: police\", Dec. 23, 2026, 1:03 PM MT (image source)",
+          "url": "https://www.ctvnews.ca/calgary/article/fire-at-barber-shop-in-marda-loop-being-investigated-as-suspicious-police/"
+        }
+      ],
+      "id": "014-12-suspicious-fire-marda-loop-barbershop-calgary",
+      "image": "images/014-12-suspicious-fire-marda-loop-barbershop-calgary.jpg",
+      "image_credit": "Calgary police and fire crews are investigating a suspicious fire in the southwest community of Marda Loop."
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Update · Calgary · Weather · Snowfall · Record",
+      "title": "Calgary’s 37.6 cm of snow Monday breaks city’s daily December record and ranks as fifth snowiest day on record",
+      "deck": "Environment and Climate Change Canada data shows the previous single-day December record was 12 cm on Dec. 22, 2020, and by Tuesday, Dec. 22, Calgary had 38.4 cm for the month, close to the December 2013 monthly record of 43.8 cm.",
+      "body": "Calgary recorded 37.6 centimetres of snow on Monday, Dec. 21, 2026, breaking the city's previous single-day snowfall record for December of 12 cm, set on Dec. 22, 2020, Environment and Climate Change Canada confirmed to Global News.\n\nThe snowfall also ranked among the snowiest days in Calgary's history across all months. Data from Environment and Climate Change Canada shows Calgary recorded 38 centimetres of snow on Monday, \"marking the fifth snowiest day on record for any 24-hour period since weather records have been kept,\" CTV News Calgary reported.\n\nThe record snowfall came as a winter storm moved through southern Alberta from Sunday into Monday, Global News reported.\n\n\"Some parts of Calgary may have received even more snow,\" Global News reported. Environment Canada said that while 30 to 40 cm is officially reported within city limits, there have been reports of 40 to 50 cm in spots, but wind speeds made it difficult for monitors to track totals, according to Global News.\n\nWith so much snow, the agency also said the city is close to breaking its monthly snowfall record, Global News reported. By Tuesday, Dec. 22, Calgary had received a total of 38.4 cm in December, with the record set in December 2013 at 43.8 cm. Average snowfall for the city dating back to 1991 is about 16 cm for December, while March usually sees the highest average, at about 24 cm, Global News reported.\n\nOther parts of Alberta recorded even more snow. Weather stations recorded 65 cm in Dog Pound and 60 cm in Crowsnest Pass, Global News reported, and Airdrie had 41 cm, CTV News Calgary reported. Sundre got about 30 cm, Nordegg 18 cm, Hendrickson Creek 16 cm and Lethbridge Airport 13 cm, Global News reported, and Medicine Hat reported 11 cm, CTV News Calgary reported.\n\nA warmer trend will begin on Wednesday, with daytime highs expected to sit around -7 C in Calgary, and by Christmas Eve and Christmas Day the daytime highs will hover around 0 C, CTV News Calgary reported.",
+      "source": "Global News · CTV News Calgary",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://globalnews.ca/news/12203538/calgary-daily-snowfall-record-broken/",
+      "sources": [
+        {
+          "name": "Global News, \"Calgary breaks daily December snowfall record as winter storm blows through\", Dec. 22, 2026, 5:23 PM MT, updated 5:49 PM MT",
+          "url": "https://globalnews.ca/news/12203538/calgary-daily-snowfall-record-broken/"
+        },
+        {
+          "name": "CTV News Calgary, \"Calgary weather: Monday’s snowstorm was Calgary’s fifth snowiest day on record\", Dec. 22, 2026, 8:12 PM MT",
+          "url": "https://www.ctvnews.ca/calgary/article/calgary-weather-mondays-snowstorm-was-calgarys-fifth-snowiest-day-on-record/"
+        }
+      ],
+      "id": "014-13-calgary-38-cm-snow-fifth-snowiest-day-record",
+      "image": "images/014-13-calgary-38-cm-snow-fifth-snowiest-day-record.webp",
+      "image_credit": "Snow falls on the city of Calgary on Dec. 21, 2026."
+    },
+    {
+      "section": "Canada",
+      "tag": "Canada · British Columbia · Salmon aquaculture · Fisheries and Oceans Canada · Wild salmon",
+      "title": "Ottawa says B.C. salmon farms can keep using current technologies until 2034 instead of 2029",
+      "deck": "Fisheries and Oceans Canada says it will replace the 2024 closed-containment requirement with a new regulatory regime \"focused on outcomes and not technologies,\" while news outlets describe the change as delaying a ban on open-net salmon farming.",
+      "body": "The federal government says salmon aquaculture licence holders in British Columbia, with support from rights-holding First Nations, \"will be permitted to continue operating with current technologies until 2034, rather than 2029,\" Fisheries and Oceans Canada said Wednesday, Dec. 23, 2026.\n\nFisheries Minister Joanne Thompson \"confirmed that the Government of Canada will continue to transition away from traditional open-net pen salmon aquaculture on the West Coast,\" the department said in a news release.\n\n\"The ban announced in 2024 mandated a transition to a specific type of technology: closed containment,\" the release said. \"Canada recognizes other technologies and approaches could achieve the same underlying goal: assuring no harm to wild salmon populations.\"\n\n\"Canada will therefore establish a new, world-class regulatory regime for aquaculture focused on outcomes and not technologies,\" the department said. \"It will regulate impacts on ecosystems, permitting closed containment or alternative technologies that achieve the same goal of protecting wild salmon.\"\n\nThe department said the decision followed feedback gathered through more than 120 meetings and engagements after the release of the draft transition plan in September 2024. \"Recognizing serious concerns of some First Nations in B.C. about the impacts of the transition on their communities and economies,\" it said, the government made the announcement on the 2034 date. Canada will provide supports for communities affected by the transition and will launch consultations early in 2027 to develop long-term, community-led approaches, the release said.\n\n\"The future of salmon aquaculture in British Columbia depends on innovation,\" Thompson said in the release. \"By investing in research, developing new technologies and management approaches, and supporting the communities at the heart of this sector, we can create opportunities while strengthening protections for wild Pacific salmon. I am committed to working closely with First Nations and industry to support a responsible transition.\"\n\nThe Canadian Press described the decision differently, reporting that the government \"is delaying a promised ban on open-net salmon farming along British Columbia’s coast until 2034, and is dropping a requirement that it be replaced with closed containment farms.\" The Canadian Press noted that in 2024, the Liberal government delayed the phaseout until 2029. CBC News reported that about 60 licence holders will be able to continue open-net farming.\n\nSalmon farming in B.C. supports an estimated 3,500 jobs while generating approximately $600 million in overall economic activity each year, Fisheries and Oceans Canada said. Advocates representing salmon farmers say the industry generates $1 billion annually, The Canadian Press reported.\n\nTony Allard, chairman of Wild Salmon Forever, said he would have preferred an earlier deadline, but the focus now is to \"make that transition a success,\" The Globe and Mail reported.",
+      "source": "Fisheries and Oceans Canada · The Canadian Press · CBC News · The Globe and Mail",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.canada.ca/en/fisheries-oceans/news/2026/12/canada-sets-new-standards-for-salmon-aquaculture-in-british-columbia.html",
+      "sources": [
+        {
+          "name": "Fisheries and Oceans Canada, news release, \"Canada sets new standards for salmon aquaculture in British Columbia\", Dec. 23, 2026",
+          "url": "https://www.canada.ca/en/fisheries-oceans/news/2026/12/canada-sets-new-standards-for-salmon-aquaculture-in-british-columbia.html"
+        },
+        {
+          "name": "CTV News Vancouver (The Canadian Press), \"Feds delay salmon net farm ban in B.C., lift ‘closed containment’ rule\", Dec. 23, 2026, 11:27 AM MT",
+          "url": "https://www.ctvnews.ca/vancouver/article/feds-delay-salmon-net-farm-ban-in-bc-lift-closed-containment-rule/"
+        },
+        {
+          "name": "CBC News, \"Feds to delay B.C. open-net salmon farming ban until 2034\", Dec. 23, 2026, 11:43 AM MT",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/open-net-salmon-ban-delay-9.7473395"
+        },
+        {
+          "name": "The Globe and Mail, \"Ottawa allows B.C. open-net salmon farms to continue until 2034\", Dec. 23, 2026, 11:45 AM MT",
+          "url": "https://www.theglobeandmail.com/canada/british-columbia/article-ottawa-allows-bc-open-net-salmon-farms-to-continue/"
+        }
+      ],
+      "id": "014-14-canada-new-standards-bc-salmon-aquaculture",
+      "image": "images/014-14-canada-new-standards-bc-salmon-aquaculture.jpg",
+      "image_credit": "Ryan Wogan examines a salmon during a Fisheries Department fish health audit at the Okisollo fish farm near Campbell River, B.C. Wednesday, Oct. 31, 2018.   THE CANADIAN PRESS /Jonathan Hayward"
+    },
+    {
+      "section": "Canada",
+      "tag": "Canada · Space · Canadian Space Agency · Joshua Kutryk · International Space Station · Spacewalk",
+      "title": "Canadian astronaut Joshua Kutryk set for third spacewalk with NASA’s Anil Menon on Christmas Eve to begin pump replacement",
+      "deck": "The spacewalk is scheduled to begin at 6:00 AM MT Thursday, Dec. 24, according to the Canadian Space Agency, while NASA lists a 6:30 AM MT start.",
+      "body": "Canadian Space Agency astronaut Joshua Kutryk and NASA astronaut Anil Menon are scheduled to conduct their third spacewalk together on Thursday, Dec. 24, 2026, to begin work on replacing a failed pump module in the International Space Station’s cooling system.\n\n\"On December 24th, Canadian Space Agency (CSA) astronaut Joshua Kutryk and NASA astronaut Anil Menon will conduct their third spacewalk together to begin work on replacing a failed pump module,\" the Canadian Space Agency said in a media advisory Wednesday, Dec. 23. \"The spacewalk is scheduled to begin at 7 am EST, with live coverage starting at 5:30 am,\" the advisory said, or 6:00 AM MT and 4:30 AM MT.\n\nNASA lists a later start. In an advisory updated Dec. 22, NASA said the first spacewalk \"is scheduled to begin at 7:30 a.m. EST on Thursday, Dec. 24, with coverage starting at 6 a.m.\", or 6:30 AM MT and 5:00 AM MT. NASA’s space station blog on Dec. 23 also listed a 6:30 AM MT start.\n\nNASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the station’s two external cooling loops, which help regulate temperatures, after one of the loops shut down unexpectedly on Dec. 21, the agency said. \"The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally,\" NASA said.\n\nDuring the Dec. 24 spacewalk, known as U.S. spacewalk 102, the spacewalkers will prepare the faulty pump for replacement by removing fluid connections and electrical cables and installing jumper cables, and will then prepare the spare for installation on the second spacewalk, NASA said. Menon will serve as spacewalk crew member 1 and wear a suit with red stripes, and Kutryk will serve as spacewalk crew member 2 and wear an unmarked suit. NASA’s blog described it as a planned seven-hour spacewalk.\n\nA follow-up spacewalk is currently targeted for Dec. 26, while a third one may be added on Dec. 29 to complete final tasks related to the replacement procedures, the Canadian Space Agency said. Canadarm2 will play an important supporting role, and a team of experts will support the operation from the agency’s headquarters in Longueuil, the advisory said.\n\nKutryk flew to the International Space Station on Oct. 1, 2026, for a long-duration mission as a member of NASA’s SpaceX Crew-13, the Canadian Space Agency says. His first spacewalk, with Menon, was on Oct. 29, and his second, on Nov. 5, officially lasted six hours and 59 minutes, The Canadian Press reported.",
+      "source": "Canadian Space Agency · NASA",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.canada.ca/en/space-agency/news/2026/12/joshua-kutryk-will-head-outside-the-international-space-station-for-a-third-time.html",
+      "sources": [
+        {
+          "name": "Canadian Space Agency, media advisory, \"Joshua Kutryk will head outside the International Space Station for a third time\", Dec. 23, 2026",
+          "url": "https://www.canada.ca/en/space-agency/news/2026/12/joshua-kutryk-will-head-outside-the-international-space-station-for-a-third-time.html"
+        },
+        {
+          "name": "NASA, \"NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module\", Dec. 22, 2026 (updated)",
+          "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+        },
+        {
+          "name": "NASA, space station blog, \"Expedition 75 Crew Prepares for Christmas Eve Spacewalk\", Dec. 23, 2026",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/"
+        },
+        {
+          "name": "Canadian Space Agency, \"Crew-13 International Space Station mission\"",
+          "url": "https://www.asc-csa.gc.ca/eng/missions/crew-13/"
+        },
+        {
+          "name": "CBC News (The Canadian Press), \"Canadian astronaut Joshua Kutryk completes second spacewalk, more than six hours long\", Nov. 5, 2026",
+          "url": "https://www.cbc.ca/news/science/canadian-astronaut-kutryk-second-spacewalk-9.7411168"
+        }
+      ],
+      "id": "014-15-joshua-kutryk-third-iss-spacewalk-dec-24",
+      "image": "images/014-15-joshua-kutryk-third-iss-spacewalk-dec-24.jpg",
+      "image_credit": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station’s Unity module. From left are, NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon. NASA"
+    },
+    {
+      "section": "Community",
+      "tag": "Community · Southwest Edmonton · Greater Windermere · Winterfest · Events",
+      "title": "Greater Windermere Community League plans Winterfest for Sunday, Feb. 7, 2027, at Washburn Park",
+      "deck": "The league’s poster bills the event as \"An Afternoon of Fun\" from 1:00 PM MT to 3:00 PM MT, with sleigh rides, hot chocolate, a maple shack, skating and crafts.",
+      "body": "The Greater Windermere Community League is planning a Winterfest on Sunday, Feb. 7, 2027, from 1:00 PM MT to 3:00 PM MT at Washburn Park, at Washburn Drive and 5A Avenue, according to a poster posted on the league’s website.\n\nThe poster is headed \"Winter Fest\" and says the event is \"Presented by the Greater Windermere Community League.\" It describes the afternoon as \"An Afternoon of Fun\" and lists sleigh rides, hot chocolate, a maple shack, skating and crafts.\n\nThe league’s news page carries the poster under the heading \"Winterfest 2027.\"",
+      "source": "Greater Windermere Community League",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.gwcl.ca/news-article?id=40",
+      "sources": [
+        {
+          "name": "Greater Windermere Community League, news page, \"Winterfest 2027\"",
+          "url": "https://www.gwcl.ca/news-article?id=40"
+        },
+        {
+          "name": "Greater Windermere Community League, Winterfest 2027 poster (image)",
+          "url": "https://www.gwcl.ca/files/news/winterfest-2027.png"
+        }
+      ],
+      "id": "014-16-greater-windermere-winterfest-2027",
+      "image": "images/014-16-greater-windermere-winterfest-2027.png",
+      "image_credit": "Greater Windermere Community League Winterfest 2027 poster. (Greater Windermere Community League)"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Oilsands · Tailings · Environment · Energy",
+      "title": "Alberta releases guidance on treating oilsands mine water, says it does not authorize any release",
+      "deck": "The province says new science-based guidance sets out how oilsands mine water would need to be treated, tested and monitored before any future release could be considered, and that no releases are expected before 2031 at the earliest.",
+      "body": "Alberta’s government released new science-based guidance on Wednesday, Dec. 23, 2026, setting out how oilsands mine water would need to be treated, tested and monitored before any future release could be considered.\n\n\"The guidance does not authorize any release. Any future proposal would still be subject to rigorous, project-specific review and require all necessary provincial approvals,\" the province said in its news release, \"A pathway to clean up tailings ponds.\"\n\nThe province’s Oil sands mine water management page says: \"The guidance does not authorize the future release of treated oil sands mine water. No releases are expected before 2031 at the earliest, and any future proposal would require separate regulatory approvals.\" The page also says companies proposing a release would need to get the necessary provincial and federal approvals. The 36-page guidance document, \"Guidance and standards for treated oil sands mine water releases,\" says the guidance \"does not establish legal rights or obligations, restrict the discretion of decision makers, or alter or override any existing legislation or regulation.\"\n\nOilsands tailings ponds currently hold more than 1.5 billion cubic metres of fluid tailings and about 380 million cubic metres of mine water, the release said.\n\n\"Oilsands mine water and tailings have grown over the past 60 years, and we cannot continue leaving this environmental challenge for future generations to address. That’s why we’re releasing guidance on the treat and release of oilsands mine water, demonstrating that environmental stewardship and responsible energy development can go hand in hand,\" Environment and Protected Areas Minister Grant Hunter said in the release.\n\nThe province said it will complete an industry-funded regional human health risk assessment to inform future decisions, and that Indigenous communities and others will be involved in that work. Monitoring will also be expanded through industry funding, including additional water monitoring stations, with all information made public, the release said.\n\nTreating and releasing water under strict standards is not new, the province said, noting that mining operations, pulp and paper mills and municipalities across Alberta already treat and release water. Treat and release is \"only one of many potential technologies\" for addressing tailings ponds, and other options include deep well disposal, increasing water reuse and sharing, and developing carefully managed pit lakes, the release said.\n\nCTV News Edmonton reported that the federal Fisheries Act prevents treated oilsands water from being released into fish-bearing waterbodies, and that Environment and Climate Change Canada has been examining the possibility for years as a way to manage the accumulation of oilsands tailings. CTV News Edmonton also reported that Suncor has been approved to build a wastewater treatment plant at its base plant north of Fort McMurray to treat tailings and release water into the Athabasca River, pending updated regulations, with construction expected to begin in 2028 and the plant expected to be online in 2030.\n\n\"If the Athabasca River becomes more polluted through oilsands process water releases, the traditional resources relied upon by ACFN members will also be contaminated, affecting the right to hunt, right to trap, right to fish, and right to harvest,\" the Athabasca Chipewyan First Nation said in a letter quoted by CTV News Edmonton.",
+      "source": "Government of Alberta · CTV News Edmonton",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.alberta.ca/release.cfm?xID=983356512106C-DDD1-F5CC-AC01769B5197C0B1",
+      "sources": [
+        {
+          "name": "Government of Alberta, \"A pathway to clean up tailings ponds\", Dec. 23, 2026",
+          "url": "https://www.alberta.ca/release.cfm?xID=983356512106C-DDD1-F5CC-AC01769B5197C0B1"
+        },
+        {
+          "name": "Government of Alberta, Environment and Protected Areas, \"Guidance and standards for treated oil sands mine water releases\" (PDF), December 2026",
+          "url": "https://www.alberta.ca/system/files/epa-guidance-standards-treated-oil-sands-mine-water-releases.pdf"
+        },
+        {
+          "name": "Government of Alberta, \"Oil sands mine water management\"",
+          "url": "https://www.alberta.ca/oil-sands-mine-water-management"
+        },
+        {
+          "name": "CTV News Edmonton, \"Treated oilsands tailings to be released into Athabasca River, pending regulatory changes\", Dec. 23, 2026, 4:34 PM MT, updated 4:48 PM MT (image source)",
+          "url": "https://www.ctvnews.ca/edmonton/article/treated-oilsands-tailings-to-be-released-into-athabasca-river-pending-regulatory-changes/"
+        }
+      ],
+      "id": "014-17-alberta-oilsands-tailings-mine-water-guidance",
+      "image": "images/014-17-alberta-oilsands-tailings-mine-water-guidance.jpg",
+      "image_credit": "Suncor Energy's base plant with upgraders in the oilsands in Fort McMurray Alta., on Monday June 13, 2017. THE CANADIAN PRESS/Jason Franson"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Agriculture · Honey · Parliament · CFIA",
+      "title": "Alberta MP Arnold Viersen proposes Honey Integrity Act to require testing of imported honey and transparent labelling",
+      "deck": "The proposed private member’s bill would amend the Safe Food for Canadians Act, and Viersen said it is expected to be tabled in Parliament in early 2027, CBC News reported.",
+      "body": "Alberta Conservative MP Arnold Viersen, who represents Peace River—Westlock, is proposing a private member’s bill, the Honey Integrity Act, aimed at combating the import of fraudulent honey, CBC News reported Wednesday, Dec. 23, 2026.\n\nThe proposed bill would amend the Safe Food for Canadians Act to require testing of imported honey and transparent labelling for honey sold in Canada, CBC News reported. Viersen said the Honey Integrity Act is expected to be tabled in Parliament in early 2027, CBC News reported. The bill has not yet been introduced.\n\nAccording to the Canadian Food Inspection Agency’s 2024-25 annual Food Fraud Report, 133,420 kilograms of adulterated honey were stopped from sale on the Canadian market in 2024-25, the fiscal year from April 1, 2024, to March 31, 2025, CBC News reported. Adulterated honey can include a percentage of real honey but is blended with foreign sugars, such as those derived from sugar cane, corn syrups or rice syrups, CBC News reported.\n\nThe Canadian Beekeepers Federation took its concerns to Parliament Hill for a two-day event, dubbed Honey on the Hill, built around Viersen’s proposed bill, CBC News reported.\n\n\"Over the past few years, Canadian beekeepers have faced increasing challenges,\" Viersen said at the event, according to CBC News. \"Particularly around fraudulent honey coming into, or fraudulent products calling itself honey coming into Canada, undermining the price for our honey and undermining the market for honey.\"\n\n\"It is a consumer transparency problem,\" said Amber Ozero, president of the Alberta Beekeepers Commission, on CBC Edmonton AM on Wednesday. \"Consumers are having difficulties finding the information on the label to decide whether or not it's real honey. So that's what we're fighting for. We want consumers to be able to pick up a jar of honey and know that it is pure honey and it's not some other kind of syrup.\"\n\n\"This is not a Canadian problem,\" said Peter Awram, co-director of the Canadian Beekeepers Federation. \"It is a worldwide problem and it is acknowledged everywhere. But we have been seeing more and more fake honey coming into the country here, especially the last few years, and we need to deal with that because that depresses the honey prices that beekeepers are using to keep their hives alive.\"\n\nAlberta produced 40 per cent of Canada’s honey, according to a 2025 Statistics Canada report cited by CBC News.",
+      "source": "CBC News · House of Commons",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.cbc.ca/news/canada/edmonton/honey-bill-arnold-viersen-9.7473589",
+      "sources": [
+        {
+          "name": "CBC News, \"Plan bee: Alberta MP proposes private member's bill aimed at protecting Canadian honey industry\", Dec. 23, 2026, 3:32 PM MT, updated 4:38 PM MT (image source)",
+          "url": "https://www.cbc.ca/news/canada/edmonton/honey-bill-arnold-viersen-9.7473589"
+        },
+        {
+          "name": "House of Commons, \"Arnold Viersen - Member of Parliament\"",
+          "url": "https://www.ourcommons.ca/members/en/arnold-viersen(89211)"
+        }
+      ],
+      "id": "014-18-arnold-viersen-honey-testing-labelling-bill",
+      "image": "images/014-18-arnold-viersen-honey-testing-labelling-bill.jpg",
+      "image_credit": "Honey samples are seen in this file photo. Canadian beekeepers are rallying a proposed private member's bill, which would mandate testing of imported honey and require transparent labelling for honey sold in Canada. (Justin Newsom/CBC)"
+    },
+    {
+      "section": "Alberta",
+      "tag": "Alberta · Medicine Hat · Shelter · Housing · Council",
+      "title": "Mustard Seed says it will keep providing emergency shelter in Medicine Hat after council rejected rezoning for proposed new shelter",
+      "deck": "City council voted 6-2 on Dec. 7 to reject a rezoning application for a proposed new shelter and transitional housing facility on South Railway Street, and the organization’s CEO said its focus remains on people who need its services.",
+      "body": "The Mustard Seed says it will continue offering emergency shelter services in Medicine Hat after city council rejected a rezoning application for a proposed new shelter and transitional housing facility, as winter weather sets in.\n\n\"There are vulnerable people in Medicine Hat that need us,\" said Mustard Seed CEO James Gardiner, CBC News reported Wednesday, Dec. 23, 2026. \"Our focus remains on ensuring that those that are experiencing homelessness are not left without the services that they need, regardless of what the building is,\" he said.\n\nFollowing a public hearing, council voted 6-2 on Monday, Dec. 7, 2026, to reject a rezoning application that would have allowed the proposed community hub and overnight shelter operated by The Mustard Seed, CBC News reported on Dec. 9. Council cited \"a need for more clarity on the proposed facility,\" CBC News reported. The Mustard Seed’s proposed site was 514 South Railway Street S.E.\n\nThe organization currently operates a 24-hour emergency shelter at 737 Eighth St. S.E., CBC News reported. While the decision was disappointing, Gardiner said the need for adequate shelter in the city is still great, and the organization remains committed to offering services at its existing shelter, CBC News reported.\n\n\"There are still people that are sleeping rough and are accessing services that are not part of our shelter,\" Gardiner said. \"Our food distribution program … is still continuing on a daily basis, and then donations of warm clothing, winter coats, winter boots — we're still actively called upon to provide those services.\"\n\n\"People in Medicine Hat still need safe places and support,\" Gardiner said, according to the Medicine Hat News. \"Our focus remains on ensuring those experiencing homelessness are not left without the services and care they need, no matter the building.\"\n\nIn a year-end interview with CBC News, Medicine Hat Mayor Linnsie Clark said the city has a winter response plan, which includes connecting people with the appropriate shelter and outreach services. Clark was one of two councillors who voted in favour of the rezoning application, and she noted that a new shelter would not have been operational in time for winter, CBC News reported. \"The goal is to get people housed and that requires appropriate housing,\" she said.\n\n\"The work of the Mustard Seed in making sure people get permanently housed hasn't changed,\" Gardiner said. When it comes to submitting another shelter proposal, he said those discussions remain in the early stages, CBC News reported.\n\nCouncil approved a motion asking city administration to research immediate temporary options for additional homelessness supports and to review potential long-term sites, CBC News reported.",
+      "source": "CBC News · Medicine Hat News · The Mustard Seed",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.cbc.ca/news/canada/calgary/medicine-hat-mustard-seed-shelter-winter-9.7473548",
+      "sources": [
+        {
+          "name": "CBC News, \"Mustard Seed continuing shelter services in Medicine Hat after proposal for new facility rejected\", Dec. 23, 2026, 3:31 PM MT",
+          "url": "https://www.cbc.ca/news/canada/calgary/medicine-hat-mustard-seed-shelter-winter-9.7473548"
+        },
+        {
+          "name": "CBC News, \"Medicine Hat council rejects rezoning application for homeless shelter\", Dec. 9, 2026",
+          "url": "https://www.cbc.ca/news/canada/calgary/medicine-hat-mustard-seed-homeless-shelter-rejected-9.7453419"
+        },
+        {
+          "name": "Medicine Hat News, \"Mustard Seed moving forward with current services following shelter rejection\", Dec. 23, 2026, 4:25 AM MT (image source)",
+          "url": "https://medicinehatnews.com/news/local-news/2026/12/23/mustard-seed-moving-forward-with-current-services-following-shelter-rejection/"
+        },
+        {
+          "name": "The Mustard Seed, Medicine Hat page, last updated Dec. 23, 2026",
+          "url": "https://theseed.ca/medicinehat"
+        }
+      ],
+      "id": "014-19-mustard-seed-medicine-hat-emergency-shelter-winter",
+      "image": "images/014-19-mustard-seed-medicine-hat-emergency-shelter-winter.jpg",
+      "image_credit": "The Mustard Seed's shelter on Eighth Street SE is seen on Tuesday. Following last week's rejection of a proposal for a new permanent shelter on S. Railway, the organization says it is focusing on the services it does provide as winter sets in.--NEWS PHOTO ANNA SMITH"
+    },
+    {
+      "section": "Canada",
+      "tag": "Canada · British Columbia · Richmond · Cowichan · Aboriginal title · Courts",
+      "title": "Cowichan Nation asks B.C. Court of Appeal to reject bid to block enforcement of Aboriginal title in South Richmond",
+      "deck": "In court filings, the Quw’utsun (Cowichan) chiefs say they will not enforce title on private land during the appeal if sales are only to B.C. or Canada, and B.C. Attorney General Caroline Elliott has rejected the proposal as \"not a real solution.\"",
+      "body": "The Cowichan Nation is asking the B.C. Court of Appeal to reject a B.C. government application that seeks an order to prevent enforcement of Aboriginal title over 325 hectares of land in South Richmond, Global News reported. CBC News described the area as \"up to 325 hectares (800 acres)\" of riverside property and submerged land in Richmond, while The Canadian Press described it as \"about 300 hectares.\"\n\nThe chiefs of the Quw’utsun Nation, which includes the Cowichan Tribes, \"say in documents filed with the B.C. Court of Appeal that they will not enforce title on private land in the claim area during an ongoing appeal process, so long as any sale is to British Columbia or Canada, at fair market value determined 'without taking into account' Aboriginal title,\" Global News reported. They \"do not seek to invalidate\" private title on the lands, they add, Global News reported.\n\nThe Quw’utsun filed a series of responses on Dec. 18, 2026, related to multiple applications to stay parts of the decision Justice Barbara Young delivered in the summer of 2025, before it comes into full effect in February 2027, CBC News reported. The filing says, \"The Cowichan chiefs have passed a resolution confirming they will continue to respect the rights of the private fee simple title holders in the Cowichan Title Lands pending determination of this appeal, so long as the Crown agrees that any sale would be only to the Crown,\" CBC News reported. The proposal is a position set out in court filings, and no court has ruled on it.\n\nIn the summer of 2025, a B.C. Supreme Court judge ruled the Cowichan Nation has title to that land, which is now home to farms, golf courses, warehouses and private homes, Global News reported. The ruling declared Crown and city titles on the land are \"defective and invalid,\" and that the granting of private titles on it by the government unjustifiably infringed on the Cowichan title, Global News reported.\n\nLawyer for the Cowichan Tribes Dave Rosenberg said the proposal should \"reassure everyone\" who might want to sell their properties while the appeal plays out, Global News reported. \"And if you’re worried about values, here’s a solution: the Crown can step in and guarantee, if you like, and resolve the issue here because it has the ability and the opportunity to offer a willing seller full value for the property if they’re concerned,\" he said in an interview with The Canadian Press on Tuesday, Dec. 22, Global News reported. If the Crown did not buy properties put up for sale, Rosenberg said the Cowichan would \"have to consider each proposal on a case-by-case basis,\" CBC News reported.\n\n\"But Attorney General Caroline Elliott has rejected last week's submission, saying it's 'not a real solution,'\" CBC News reported. \"The proposal to allow private property owners in the Cowichan title area to sell only to the government is not a real solution. It does not provide certainty about their property rights or allow them to sell freely on the open market,\" Elliott said in a statement on social media on Tuesday, Dec. 22, according to Daily Hive. \"Our government was elected to protect private property rights and provide certainty for British Columbians. We take that responsibility seriously, and we will not back away from it. The recent filing does not change our position or our commitment to pursuing both a stay and an appeal,\" she said.\n\nThe various parties are set to appear in appeal court during the first week of January to argue over applications to temporarily freeze portions of the ruling, CBC News reported. The appeal itself is set for November 2027, CBC News reported.",
+      "source": "Global News · CBC News · Daily Hive",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://globalnews.ca/news/12204920/cowichan-nation-limit-private-property-sales-richmond-land-dispute/",
+      "sources": [
+        {
+          "name": "Global News, \"Cowichan Nation proposes limits on private property sales in Richmond land dispute\", Dec. 23, 2026, 4:28 PM MT",
+          "url": "https://globalnews.ca/news/12204920/cowichan-nation-limit-private-property-sales-richmond-land-dispute/"
+        },
+        {
+          "name": "CBC News, \"Cowichan chiefs say private property owners should only be able to sell to Crown pending appeal\", Dec. 21, 2026, 3:44 PM MT",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/cowichan-private-property-appeal-9.7470313"
+        },
+        {
+          "name": "CBC News (The Canadian Press), \"B.C. attorney general says no to Cowichan proposal limiting private sales in claim area to Crown\", Dec. 22, 2026, 6:34 PM MT",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/b-c-attorney-general-cowichan-proposal-limiting-private-sales-9.7472650"
+        },
+        {
+          "name": "Daily Hive, \"Attorney General rejects Cowichan proposal to limit property sales in disputed Aboriginal title area in Richmond to government\", Dec. 22, 2026, 5:50 PM MT",
+          "url": "https://dailyhive.com/vancouver/cowichan-tribes-richmond-aboriginal-title-private-property-sales-caroline-elliott"
+        }
+      ],
+      "id": "014-20-cowichan-nation-richmond-aboriginal-title-appeal",
+      "image": "images/014-20-cowichan-nation-richmond-aboriginal-title-appeal.webp",
+      "image_credit": "Houses and farmland along No. 6 Road and Country Meadows Golf Course, which fall within the boundaries of a Cowichan Nation Aboriginal title claim, are seen in an aerial view in Richmond, B.C., on Friday, Aug. 22, 2025. THE CANADIAN PRESS/Darryl Dyck."
     },
     {
       "section": "Edmonton",
-      "tag": "Edmonton · Stony Plain · Parkland County RCMP · ASIRT · Police custody · Death",
-      "title": "ASIRT investigating death of 41-year-old man after Parkland County RCMP arrest in Stony Plain",
-      "deck": "The man went into cardiac arrest during a struggle at the Parkland County RCMP detachment and later died at Edmonton’s Misericordia Community Hospital, the police watchdog said.",
-      "body": "The Alberta Serious Incident Response Team (ASIRT) said Tuesday, Dec. 22, 2026, that it is investigating the death of a man following his arrest by RCMP officers in Stony Plain.\n\n“The Alberta Serious Incident Response Team (ASIRT) is investigating the death of a man following his arrest by RCMP officers in Stony Plain,” the release, posted on alberta.ca, said.\n\nOn Dec. 12, 2026, at about 6:30 AM MT, Parkland County RCMP officers responded to a disturbance at an apartment building in Stony Plain, ASIRT said. “When officers arrived, a physical struggle ensued between police and the 41-year-old man. Officers used a conducted energy weapon (CEW) and took the man into custody,” ASIRT said. Paramedics attended the scene and assessed the man, a woman and an RCMP officer, ASIRT said.\n\n“The man was taken to Misericordia Hospital in Edmonton, where he was assessed and released back into police custody,” the release said.\n\n“Officers transported the man to the Parkland County RCMP detachment, where he again became combative. During the struggle, the man went into cardiac arrest,” ASIRT said. “Officers immediately began first aid, including use of an automated external defibrillator (AED), until paramedics arrived.”\n\n“Paramedics transported the man to Misericordia Community Hospital, where he later died,” ASIRT said.\n\n“The information in this release reflects what ASIRT investigators know at this early stage of the investigation and what can be shared without compromising its integrity,” the release said.\n\nASIRT is part of the Police Review Commission, an independent, civilian-led agency responsible for investigating potential criminal offences involving police across Alberta, including incidents in which police actions may have resulted in serious injury or death, the release said.",
-      "source": "ASIRT · CBC News · CTV News Edmonton",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://www.alberta.ca/announcements.cfm?xID=98330303C5EFA-9664-1DDD-B68A9A31B69297EE",
+      "tag": "Edmonton · Update · Police · Homicide · West Edmonton",
+      "title": "Medical examiner rules 40-year-old woman’s death at west Edmonton home a homicide, police say",
+      "deck": "An autopsy on Wednesday, Dec. 23, determined the cause of death was a gunshot wound, and a 13-year-old boy has been charged with second-degree murder.",
+      "body": "The Edmonton Medical Examiner has ruled that the death of the 40-year-old woman who was shot at a home in west Edmonton on Sunday, Dec. 20, 2026, was a homicide, the Edmonton Police Service (EPS) said Wednesday, Dec. 23.\n\n\"The Edmonton Medical Examiner performed an autopsy today, Wednesday, Dec. 23, 2026, determining the cause of death was a gunshot wound and the manner of death was homicide,\" EPS said in a news release posted at 3:12 PM MT.\n\nOn Sunday, Dec. 20, 2026, at approximately 1:15 PM MT, police responded to a firearms complaint in the area of 134 Street and 117A Avenue, EPS said. \"Upon arrival, officers located a 40-year-old woman suffering from a gunshot wound,\" the release said. \"EMS attended and provided medical assistance; however, the woman was pronounced deceased at the scene.\" A 13-year-old male was taken into custody at the time.\n\nOn Tuesday, Dec. 22, 2026, the 13-year-old male was charged with second-degree murder in relation to the death, EPS said.\n\n\"The 13-year-old male and the 40-year-old victim cannot be named because charges have been laid under the YCJA,\" the release said, referring to the Youth Criminal Justice Act.",
+      "source": "Edmonton Police Service",
+      "date": "December 23, 2026 · checked December 23, 5:54 PM MT",
+      "url": "https://www.edmontonpolice.ca/News/MediaReleases/Autopsy117AAveDec23",
       "sources": [
         {
-          "name": "ASIRT / Government of Alberta, news release, “ASIRT investigating man’s death following RCMP arrest in Stony Plain”, Dec. 22, 2026",
-          "url": "https://www.alberta.ca/announcements.cfm?xID=98330303C5EFA-9664-1DDD-B68A9A31B69297EE"
+          "name": "Edmonton Police Service, news release, \"Autopsy complete in west Edmonton death\", Dec. 23, 2026, 3:12 PM MT",
+          "url": "https://www.edmontonpolice.ca/News/MediaReleases/Autopsy117AAveDec23"
         },
         {
-          "name": "CBC News, “Alberta police watchdog to investigate man’s death after RCMP arrest”, Dec. 22, 2026, 2:23 PM MT",
-          "url": "https://www.cbc.ca/news/canada/edmonton/alta-custody-death-9.7472163"
-        },
-        {
-          "name": "CTV News Edmonton, “Death of man in police custody west of Edmonton under investigation”, Dec. 22, 2026, 1:52 PM MT (image source)",
-          "url": "https://www.ctvnews.ca/edmonton/article/death-of-man-in-police-custody-west-of-edmonton-under-investigation/"
+          "name": "CTV News Edmonton, \"Shooting death of woman in west Edmonton a homicide: police\", Dec. 23, 2026, 3:42 PM MT (image source)",
+          "url": "https://www.ctvnews.ca/edmonton/article/shooting-death-of-woman-in-west-edmonton-a-homicide-police/"
         }
       ],
-      "id": "013-15-asirt-investigates-death-man-rcmp-custody-stony-plain",
-      "image": "images/013-15-asirt-investigates-death-man-rcmp-custody-stony-plain.jpg",
-      "image_credit": "The Parkland RCMP detachment in Spruce Grove, Alta. (Amanda Anderson/CTV News Edmonton)"
-    },
-    {
-      "section": "Alberta",
-      "tag": "Alberta · Update · Calgary · Avalanche · Golden, B.C. · Snowmobiling",
-      "title": "Calgary teen killed in B.C. avalanche identified as 14-year-old Kruz Malyk",
-      "deck": "His family, a family friend and his hockey club are paying tribute, and a GoFundMe is raising money to bring him home to Alberta.",
-      "body": "The 14-year-old Calgary boy who died in an avalanche while snowmobiling with his father in the Quartz Creek area near Golden, B.C., on Saturday, Dec. 19, 2026, has been identified as Kruz Malyk.\n\nOn Dec. 19, 14-year-old Kruz Malyk was caught in an avalanche while snowmobiling with his father in the backcountry of Quartz Creek, B.C., his family said in an Instagram post Monday, Dec. 21, the Calgary Herald reported. “Our hearts are shattered, and words cannot begin to express the heartbreak of losing someone so young, with so much life ahead of him,” the post said, as quoted by the Herald. “Fourteen years is simply not long enough.”\n\nGolden-Field RCMP said Sunday, Dec. 20, that the youth was snowmobiling in the backcountry with his father during the early evening hours of Saturday, Dec. 19, when an avalanche was triggered. Members of Golden and District Search and Rescue, including an emergency physician and avalanche dogs, tried to resuscitate the boy, but those efforts were unsuccessful, RCMP said. “The individuals involved were adequately equipped for backcountry travel,” the RCMP release said, and the investigation was turned over to the BC Coroner Service.\n\nThe father and son were in the Area 51 bowl of the Quartz Creek snowmobile riding area along the Purcell Mountains, approximately 29 kilometres northwest of Golden, and were caught in a size three deep persistent slab avalanche caused by an accidental trigger by snowmobile, an Avalanche Canada incident report said, according to the Calgary Herald. “One rider was caught and fully buried,” the report said. “The second rider started a companion rescue search and extricated the victim, but the victim did not survive.”\n\n“Kruz packed an extraordinary amount of living into his 14 years,” a statement from a friend and spokesperson of the Malyk family said, as quoted by the Calgary Herald. “A natural daredevil with a competitive streak, he was happiest chasing adventure on his snowmobile or downhill mountain bike, battling it out on the hockey rink as a Knights Hockey Club forward, or cheering for the Edmonton Oilers.”\n\n“Kruz had a sweet spirit, an unmistakably warm smile and a way of embracing life without hesitation,” the statement said. “His family will forever cherish the memories they made together and the incredible joy he brought into their world.”\n\nThe Knights Hockey Club board of directors said in a Facebook post that he will be remembered for his adventurous spirit, love of sport and the joy he brought to those around him, the Herald reported. “On behalf of the entire Knights Hockey community, we extend our deepest condolences to his parents, Breanne and Paxton, his sister, Racie, and all his family, friends and teammates,” the post said. “The loss of a young member of our hockey community is felt deeply by us all.” Knights leadership asked that people keep the family in their thoughts and respect their privacy, the Herald reported. Hockey players are invited to hang a jersey out for Kruz and share it on social media with #LLK, for Live Like Kruz, the Herald reported. Details on Malyk’s funeral and celebration of life will be confirmed once arrangements have been finalized.\n\nA GoFundMe titled “Honouring Kruz Malyk: Helping His Family Through Tragedy,” organized by Ayn Loeppky, says it hopes to help ease some of the financial burden “with the permission of the family.” “For those wishing to offer financial support, funds raised will go toward bringing Kruz home to Alberta, covering funeral and memorial expenses, and helping his family through the difficult days ahead,” the fundraiser says. It describes Kruz as “a young boy with a love for adventure and a passion for snowmobiling, motocross, and hockey.” The fundraiser aims to raise $50,000, and by Tuesday, Dec. 22, it had raised more than $45,000, the Herald reported.",
-      "source": "Calgary Herald · Golden-Field RCMP · GoFundMe · CTV News Calgary",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://calgaryherald.com/news/family-and-hockey-community-grieve-death-of-calgary-youth-who-died-in-b-c-avalanche/",
-      "sources": [
-        {
-          "name": "Golden-Field RCMP, news release, “Youth dies following avalanche in Quartz Creek snowmobiling area”, Dec. 20, 2026",
-          "url": "https://www.rcmp.ca/en/bc/golden/news/2026/12/4359896"
-        },
-        {
-          "name": "GoFundMe, “❤️ Honouring Kruz Malyk: Helping His Family Through Tragedy”, organized by Ayn Loeppky",
-          "url": "https://www.gofundme.com/f/honouring-kruz-malyk-helping-his-family-through-tragedy"
-        },
-        {
-          "name": "Calgary Herald, “Family and hockey community grieve Calgary youth who died in B.C. avalanche”, Dec. 22, 2026, published 12:42 PM MT, updated 5:37 PM MT",
-          "url": "https://calgaryherald.com/news/family-and-hockey-community-grieve-death-of-calgary-youth-who-died-in-b-c-avalanche/"
-        },
-        {
-          "name": "CTV News Calgary, “Calgary boy killed in avalanche remembered as ‘sweet spirit’”, Dec. 22, 2026, 5:01 PM MT (image source)",
-          "url": "https://www.ctvnews.ca/calgary/article/calgary-boy-killed-in-avalanche-remembered-as-sweet-spirit/"
-        }
-      ],
-      "id": "013-16-calgary-teen-killed-bc-avalanche-identified-kruz-malyk",
-      "image": "images/013-16-calgary-teen-killed-bc-avalanche-identified-kruz-malyk.jpg",
-      "image_credit": "Fourteen-year-old Kruz Malyk pictured in an undated handout photo. Kruz died in an avalanche on Dec. 19, 2026 near Golden, B.C."
-    },
-    {
-      "section": "Alberta",
-      "tag": "Alberta · Calgary · Calgary Police Service · Fraud · AI · Scams",
-      "title": "Calgary police warn of scams using AI-generated voices of officers, including Chief Katie McLellan",
-      "deck": "Since January 2026, the Calgary Police Service has received 61 reports of police impersonation scams, with reported losses of approximately $1.1 million.",
-      "body": "The Calgary Police Service (CPS) said Tuesday, Dec. 22, 2026, that it is warning Calgarians about increasingly sophisticated impersonation scams involving the use of artificial intelligence (AI) to imitate the voices of CPS members, including Chief Katie McLellan, to deceive victims into sending money.\n\n“In early December 2026, police were made aware of an incident where an individual received calls appearing to originate from the CPS non-emergency number,” CPS said in a news release posted at 3:03 PM MT Tuesday. “During the calls, the individual reportedly heard a voice impersonating Chief McLellan and was persuaded to transfer money into a cryptocurrency account.”\n\n“Scams involving AI-generated voices and spoofed telephone numbers can be difficult to recognize,” CPS said. “This incident highlights how scammers are adapting their tactics and using technology to create convincing impersonations of trusted individuals and organizations.”\n\n“Since January 2026, the Calgary Police Service has received 61 reports of police impersonation scams, with reported financial losses totalling approximately $1.1 million,” the release said.\n\n“We want to remind Calgarians that CPS members will never ask for money or request cryptocurrency transfers,” CPS said. “We encourage Calgarians to remain vigilant and verify unexpected requests for money or personal information, even when the caller appears legitimate.”\n\nCPS encouraged Calgarians to be suspicious of unexpected phone calls, emails or text messages requesting personal information or money, and to never provide banking information, passwords or personal identification numbers to an unknown caller. It advised verifying the identity of anyone claiming to represent a police service, financial institution or insurance company by contacting the organization directly, and said caller ID can be manipulated to display legitimate telephone numbers. It also said people should never feel pressured to make immediate payments or financial decisions.\n\n“If you receive a call from someone claiming to be a CPS officer, ask for the officer’s full name, regimental number and a case file number. Then hang up and call the CPS non-emergency line at 403-266-1234, to verify the individual before calling them back to continue the conversation,” CPS said.\n\nAnyone who has suffered a financial loss or who has had their personal information compromised because of fraud can report it to CPS by contacting the non-emergency line at 403-266-1234, police said. People who have received a fraudulent text message, email or phone call but have not suffered a financial loss are asked to report it to the Canadian Anti-Fraud Centre.",
-      "source": "Calgary Police Service · Calgary Herald",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://newsroom.calgary.ca/police-warn-of-evolving-impersonation-scams-using-ai-generated-voices-of-cps-members/",
-      "sources": [
-        {
-          "name": "Calgary Police Service, news release, “Police warn of evolving impersonation scams using AI-generated voices of CPS members”, Dec. 22, 2026, 3:03 PM MT",
-          "url": "https://newsroom.calgary.ca/police-warn-of-evolving-impersonation-scams-using-ai-generated-voices-of-cps-members/"
-        },
-        {
-          "name": "Calgary Herald / Calgary Sun, “AI-generated voice impersonations of Calgary’s police chief used by fraudsters, say CPS”, Dec. 22, 2026, 3:54 PM MT (image source)",
-          "url": "https://calgaryherald.com/news/crime/fraud-ai-generated-voice-calgary-police-chief/"
-        }
-      ],
-      "id": "013-17-calgary-police-warn-ai-voice-cloning-scams",
-      "image": "images/013-17-calgary-police-warn-ai-voice-cloning-scams.webp",
-      "image_credit": "Calgary police Chief Katie McLellan’s voice is being impersonated with AI by fraudsters for scams, the police service is warning the public. (Darren Makowichuk/Postmedia)"
-    },
-    {
-      "section": "Canada",
-      "tag": "Canada · RCAF · Snowbirds · CT-114 Tutor · Escape system · CBC News",
-      "title": "Air force cancelled nearly $3-million Snowbirds escape-system upgrade in 2023, documents show",
-      "deck": "The upgrade was approved about six months after Capt. Jennifer Casey died in a 2020 crash, and just over $192,000 had been spent by the time the project was cancelled.",
-      "body": "The Royal Canadian Air Force cancelled, in October 2023, a project worth almost $3 million to upgrade the escape system of the Snowbirds’ CT-114 Tutor jets, according to internal documents obtained by CBC News through access-to-information requests.\n\nThe Royal Canadian Air Force “tried and failed to fix longstanding safety issues with the Snowbirds’ planes despite being given almost $3 million to address deficiencies after a high-profile death,” CBC News reported Tuesday, Dec. 22, 2026. The upgrade “was supposed to help keep the planes flying until 2030 and improve the odds of aircrew surviving in certain conditions if they eject from the jets during an emergency,” CBC News reported.\n\nThe internal documents reveal the air force flagged issues with the Tutor jets’ escape system in 2003 and 2011 as capability deficiencies affecting aircrew survivability, CBC News reported. The warnings were about difficulties in “harness egress, in the event of aborted takeoffs, or in cases of power loss on final approach,” according to the documents, as quoted by CBC News.\n\nCapt. Jennifer Casey, a public affairs officer with the Snowbirds, died when a Snowbirds jet crashed in Kamloops, B.C., on May 17, 2020. A military flight safety investigation found a bird strike caused an engine compressor failure, and “many factors contributed to what went wrong, including that there wasn’t enough time for the pilot and Casey’s parachutes to properly deploy,” CBC News reported.\n\n“About six months after Casey’s death, the upgrade to the plane’s escape system was approved to install new parachutes and torso harnesses,” CBC News reported. “The integration of a modern parachute with a redesigned torso harness was presented as a cost-effective and efficient programmatic opportunity to address deficiencies within the CT-114 Tutor fleet until its planned End Life Expectancy of 2030,” a Department of National Defence document about the project’s cancellation said in March 2024, as quoted by CBC News.\n\nThe three-stage project stalled in phase one during testing, CBC News reported. The documents cited competing priorities, missed testing windows, workshop capacity limits, technician shortages because of attrition and other scheduling conflicts.\n\n“With all viable options exhausted, the cancellation of the project was approved … [in] October 2023,” Brig.-Gen. Todd Balfe of DND’s fighter capability office wrote in March 2024, as quoted by CBC News. A DND Question Period note posted on the federal open government site also says: “The project was cancelled in 2023.” The air force had spent just over $192,000, about seven per cent of the budget, by 2023, CBC News reported.\n\nDND told CBC News the money spent was used to develop and test a redesigned quick-release harness, but found it couldn’t be adapted to fit all Snowbird members. DND said it did risk assessments after Snowbird crashes in 2019 and 2020 and put restrictions in place to “enhance safety” while operating with the existing escape system, including banning certain manoeuvres and formations, prohibiting storing items near ejection seats, and minimum airspeeds, CBC News reported. DND said the changes were effective and the rest of the risk was “deemed acceptable.”\n\n“It’s very disturbing if they had a fix and it wasn’t put into place,” retired lieutenant-colonel Maryse Carmichael, a former Snowbird commander, told CBC News. The failed upgrade is one reason why the government is retiring the Snowbirds’ fleet three years early, CBC News reported. “The aircraft was 63 years old,” RCAF commander Lt.-Gen. Jamie Speiser-Blanchet said in an interview with CBC News. “It was absolutely time to retire that aircraft.”",
-      "source": "CBC News · Department of National Defence",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://www.cbc.ca/news/politics/snowbird-tutor-fleet-escape-system-upgrade-safety-9.7471215",
-      "sources": [
-        {
-          "name": "Department of National Defence, “Question Period Note: Canadian forces snowbirds”, open.canada.ca, received Jun. 18, 2026",
-          "url": "https://search.open.canada.ca/qpnotes/record/dnd-mdn,DND-2026-QP-00002"
-        },
-        {
-          "name": "CBC News, “Canadian Forces Snowbirds jet crashes in Kamloops, B.C., killing 1, injuring another”, May 17, 2020 (archived)",
-          "url": "https://web.archive.org/web/20200522223712/https://www.cbc.ca/news/canada/british-columbia/plane-crash-kamloops-1.5573930"
-        },
-        {
-          "name": "CBC News, “Military abandoned fix for Snowbirds escape system years after deadly crash”, Dec. 22, 2026, 1:16 PM MT",
-          "url": "https://www.cbc.ca/news/politics/snowbird-tutor-fleet-escape-system-upgrade-safety-9.7471215"
-        },
-        {
-          "name": "CTV News Regina / The Canadian Press, “‘Goodbye to a good friend’: Snowbirds hold final show over Moose Jaw”, Oct. 17, 2026 (image source)",
-          "url": "https://www.ctvnews.ca/regina/article/goodbye-to-a-good-friend-snowbirds-hold-final-show-over-moose-jaw/"
-        }
-      ],
-      "id": "013-18-rcaf-cancelled-snowbirds-escape-system-upgrade",
-      "image": "images/013-18-rcaf-cancelled-snowbirds-escape-system-upgrade.jpg",
-      "image_credit": "The Canadian Forces Snowbirds perform at the Aero Gatineau-Ottawa air show in Gatineau, Que., on Saturday, Sept. 19, 2026. THE CANADIAN PRESS/Patrick Doyle"
-    },
-    {
-      "section": "Canada",
-      "tag": "Canada · Health Canada · Prometrium · Progesterone · Menopause · Drug safety",
-      "title": "Health Canada to release first results in January from investigation into Prometrium",
-      "deck": "The progesterone pill is the subject of nearly 3,000 reports that it may have lost its effectiveness, and manufacturer Organon Canada says its investigation has found no quality issues affecting effectiveness or safety.",
-      "body": "Health Canada says it will release the first results of its investigation into Prometrium, a progesterone pill, in January, following nearly 3,000 reports that the pill may have lost its effectiveness, CBC News reported Tuesday, Dec. 22, 2026.\n\nPrometrium is typically prescribed during menopause and perimenopause for women with a uterus who take estrogen, CBC News reported. Some women say their menopause symptoms have returned despite taking the pill, CBC News reported.\n\nHealth Canada says it is testing samples of the pill to determine whether they contain the active ingredient in the right amount, whether that amount is consistent across capsules and whether the capsules break down as expected, CBC News reported. Those results are expected at the end of January, CBC News reported.\n\n“In parallel to the product quality review, Health Canada is also conducting a clinical assessment to examine other potential contributing factors, particularly those related to dosage,” Health Canada told CBC News in an email. Preliminary results from that assessment are expected in February, CBC News reported.\n\n“The pill’s manufacturer, Organon Canada, is conducting its own investigation but says so far it has found no quality issues or defects that would affect the drug’s effectiveness or patient safety,” CBC News reported. The company says it has shared the available data from its investigation with Health Canada.\n\nIn a statement dated Nov. 30, 2026, Organon Canada said: “The investigation is ongoing and to date it has found no product quality issues or defects that would negatively impact the efficacy of the product or patient safety. We are in communication with Health Canada and are providing them with all required information requested.”\n\nLawyers in Quebec have asked a Superior Court judge to authorize a class-action lawsuit against Organon Canada over allegations that the medication is ineffective, CBC News reported. “The allegations have not been tested in court,” CBC News reported.\n\nDespite reports that the pill may be less effective, the Society of Obstetricians and Gynaecologists of Canada is urging women taking Prometrium not to stop treatment or change their dosage without consulting a health-care professional, CBC News reported.",
-      "source": "CBC News · Organon Canada · La Presse",
-      "date": "December 22, 2026 · checked December 22, 5:58 PM MT",
-      "url": "https://www.cbc.ca/news/health/health-canada-investigates-prometrium-progesterone-pill-9.7472171",
-      "sources": [
-        {
-          "name": "Organon Canada, “Update on PROMETRIUM® (progesterone)”, Nov. 30, 2026",
-          "url": "https://www.organon.com/canada-en/update-on-prometrium-progesterone-2/"
-        },
-        {
-          "name": "CBC News, “Health Canada investigates progesterone pill Prometrium after thousands of complaints”, Dec. 22, 2026, 2:40 PM MT",
-          "url": "https://www.cbc.ca/news/health/health-canada-investigates-prometrium-progesterone-pill-9.7472171"
-        },
-        {
-          "name": "La Presse, “Santé Canada assure avoir les capacités nécessaires pour enquêter sur le Prometrium”, Dec. 19, 2026 (image source)",
-          "url": "https://www.lapresse.ca/actualites/sante/2026-12-19/sante-canada-assure-avoir-les-capacites-necessaires-pour-enqueter-sur-le-prometrium.php"
-        }
-      ],
-      "id": "013-19-health-canada-investigates-prometrium-progesterone-pill",
-      "image": "images/013-19-health-canada-investigates-prometrium-progesterone-pill.jpg",
-      "image_credit": "PHOTO DAVID BOILY, ARCHIVES LA PRESSE Capsules de progestérone de marque Prometrium"
+      "id": "014-21-west-edmonton-shooting-woman-death-ruled-homicide",
+      "image": "images/014-21-west-edmonton-shooting-woman-death-ruled-homicide.jpg",
+      "image_credit": "Police can be seen at a home near 134 Street and 117A Avenue on Dec. 21, 2026, the day after a 40-year-old woman was shot and killed. A 13-year-old was arrested, police said. (Sean McClune/CTV News Edmonton)"
     }
   ],
-  "date_line": "TUESDAY, DECEMBER 22, 2026",
-  "issue": "No. 013",
-  "footer_date": "Tuesday, December 22, 2026",
-  "illustration_caption": "Editorial illustration · December 22 evening edition",
+  "date_line": "WEDNESDAY, DECEMBER 23, 2026",
+  "issue": "No. 014",
+  "footer_date": "Wednesday, December 23, 2026",
+  "illustration_caption": "Editorial illustration · December 23 evening edition",
   "layout": {
     "Front page": [
-      "013-03-alberta-cyberattack-services-offline-upgrades-azur",
-      "013-01-13-year-old-boy-charged-second-degree-murder-west-edmonton-shooting",
-      "013-13-canadian-blood-services-cybersecurity-breach"
+      "014-01-alberta-cyberattack-breach-details-dec-23-update",
+      "014-21-west-edmonton-shooting-woman-death-ruled-homicide",
+      "014-03-russian-strikes-damage-canadian-diplomatic-building-kyiv"
     ],
     "World": [],
     "US": [],
     "Canada": [
-      "013-13-canadian-blood-services-cybersecurity-breach",
-      "013-09-us-tariff-increase-vehicles-parts-could-come-jan-1-2027",
-      "013-18-rcaf-cancelled-snowbirds-escape-system-upgrade",
-      "013-19-health-canada-investigates-prometrium-progesterone-pill",
-      "013-10-canada-india-immigration-pact",
-      "013-11-fraser-orders-new-trial-1988-welland-case"
+      "014-03-russian-strikes-damage-canadian-diplomatic-building-kyiv",
+      "014-04-bank-of-canada-deliberations-dec-9-rate-hike-2-75",
+      "014-05-statcan-october-2026-real-gdp-up-0-2-per-cent",
+      "014-20-cowichan-nation-richmond-aboriginal-title-appeal",
+      "014-14-canada-new-standards-bc-salmon-aquaculture",
+      "014-15-joshua-kutryk-third-iss-spacewalk-dec-24"
     ],
     "Alberta": [
-      "013-03-alberta-cyberattack-services-offline-upgrades-azur",
-      "013-02-alberta-winter-storm-four-dead-193-crashes-qeii-tow-ban-lifted",
-      "013-16-calgary-teen-killed-bc-avalanche-identified-kruz-malyk",
-      "013-04-westjet-encore-flight-attendants-strike-mandate",
-      "013-12-alberta-covid-19-cases-climb-flu-season-112-deaths",
-      "013-05-alberta-new-food-safety-standards-jan-1-2027",
-      "013-17-calgary-police-warn-ai-voice-cloning-scams"
+      "014-01-alberta-cyberattack-breach-details-dec-23-update",
+      "014-17-alberta-oilsands-tailings-mine-water-guidance",
+      "014-08-rcmp-search-mitchell-noskiye-wabasca-three-officers-injured",
+      "014-09-four-calgary-teens-stand-trial-carter-spivak-villeneuve",
+      "014-13-calgary-38-cm-snow-fifth-snowiest-day-record",
+      "014-11-ontario-man-arrested-mcmurray-metis-spear-phishing-fraud",
+      "014-10-michael-lee-psychiatric-assessment-unfit-skyview-ranch",
+      "014-12-suspicious-fire-marda-loop-barbershop-calgary",
+      "014-18-arnold-viersen-honey-testing-labelling-bill",
+      "014-19-mustard-seed-medicine-hat-emergency-shelter-winter"
     ],
     "Edmonton": [
-      "013-01-13-year-old-boy-charged-second-degree-murder-west-edmonton-shooting",
-      "013-14-spruce-grove-tri-leisure-centre-lockdown-second-threat",
-      "013-15-asirt-investigates-death-man-rcmp-custody-stony-plain",
-      "013-06-23-year-old-man-dies-lodged-under-ambulance-bonnie-doon",
-      "013-07-edmonton-403433-trees-shrubs-planted-2026-canopy-14-5-per-cent"
+      "014-21-west-edmonton-shooting-woman-death-ruled-homicide",
+      "014-02-gary-allan-nadeau-charged-sexual-assault-senior-south-edmonton",
+      "014-06-coronation-sports-centre-prix-versailles-architecture-award",
+      "014-07-edmonton-new-years-eve-downtown-festival-fireworks-2026"
     ],
-    "Community": [],
+    "Community": [
+      "014-16-greater-windermere-winterfest-2027"
+    ],
     "Sports": [],
     "Business": []
   }
